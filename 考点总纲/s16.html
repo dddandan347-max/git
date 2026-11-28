@@ -1,0 +1,57 @@
+<h3 class="k3">第 3 章　多维随机变量及其分布</h3>
+
+<p class="small"><b>这是概率解答题的最高频考位。</b>近十年几乎每年一道 11—12 分的大题，题型高度固定：
+"给联合密度 → 求边缘密度 → 判独立 → 求某事件的概率"。<b>这道题是全卷最"可预期"的 12 分</b>，必须拿满。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">3.1</td><td class="kp">联合分布函数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$F(x,y)=P(X\le x,\,Y\le y)$。<b>四条性质：</b>关于 $x,y$ 分别单调不减；关于 $x,y$ 分别右连续；
+$F(-\infty,y)=F(x,-\infty)=0$，$F(+\infty,+\infty)=1$；<b>矩形公式</b> $P(x_1&lt;X\le x_2,\ y_1&lt;Y\le y_2)=F(x_2,y_2)-F(x_2,y_1)-F(x_1,y_2)+F(x_1,y_1)\ge0$。<br>
+<b>陷阱：</b>"边缘分布能确定联合分布"是错的（除非独立）。反向"联合能定边缘"才是对的。</td></tr>
+
+<tr><td class="num">3.2</td><td class="kp">二维离散型</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>联合分布律 $p_{ij}=P(X=x_i,Y=y_j)$，满足 $\sum\sum p_{ij}=1$。<br>
+<b>边缘：</b>$p_{i\cdot}=\sum_j p_{ij}$（<b>按行求和</b>得 $X$ 的分布），$p_{\cdot j}=\sum_i p_{ij}$（按列求和）。<br>
+<b>条件：</b>$P(X=x_i\mid Y=y_j)=\dfrac{p_{ij}}{p_{\cdot j}}$。</td></tr>
+
+<tr><td class="num">3.3</td><td class="kp">二维连续型与边缘密度</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f_X(x)=\int_{-\infty}^{+\infty}f(x,y)\,dy$，$f_Y(y)=\int_{-\infty}^{+\infty}f(x,y)\,dx$。<br>
+<b>核心动作是定积分限</b>：若联合密度只在区域 $D$ 上非零，则积分限由"$D$ 在该方向上被穿过的范围"决定——<b>必须画出 $D$ 的图</b>。<br>
+<b>求概率：</b>$P((X,Y)\in G)=\iint_{D\cap G}f(x,y)\,dxdy$。<br>
+<b>陷阱（最高频）：</b>把"区域面积"直接当概率（只有在均匀分布时才成立）；或积分限写成常数而漏掉变量上界。</td></tr>
+
+<tr><td class="num">3.4</td><td class="kp">条件分布</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>连续型：$f_{X\mid Y}(x\mid y)=\dfrac{f(x,y)}{f_Y(y)}$（$f_Y(y)&gt;0$）。<br>
+<b>记忆法：</b>与条件概率 $P(A\mid B)=\frac{P(AB)}{P(B)}$ 完全同构，只是换成"密度之比"。<br>
+<b>常考：</b>给定 $Y=y$ 时求 $P(X&lt;a\mid Y=y)=\int_{-\infty}^{a}f_{X\mid Y}(x\mid y)dx$。</td></tr>
+
+<tr><td class="num">3.5</td><td class="kp">独立性</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>判据（三选一）：</b>①$F(x,y)=F_X(x)F_Y(y)$；②$f(x,y)=f_X(x)f_Y(y)$（连续型）；③$p_{ij}=p_{i\cdot}p_{\cdot j}$（离散型）。<br>
+<b>重要结论：</b>若 $f(x,y)$ 的<b>非零区域是矩形</b>且能分解成 $g(x)h(y)$ 的乘积，则独立；<b>若非零区域是三角形等非矩形区域，则一定不独立</b>（这条判据能秒杀大量选择题）。<br>
+<b>陷阱：</b>"不相关"与"独立"不是一回事——见第 4 章。</td></tr>
+
+<tr><td class="num">3.6</td><td class="kp">两个重要二维分布</td><td class="req">掌握·了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>二维均匀分布</b>：$f=\frac{1}{S_D}$（在 $D$ 上），概率＝面积比。<b>必须掌握。</b><br>
+<b>二维正态分布</b> $N(\mu_1,\mu_2;\sigma_1^2,\sigma_2^2;\rho)$：<b>了解</b>密度形式即可，但<b>必须记住三条结论</b>：<br>
+　① 边缘分布仍是正态，且<b>参数只由各自的 $\mu,\sigma$ 决定，与 $\rho$ 无关</b>；<br>
+　② <b>$X,Y$ 独立 $\iff \rho=0 \iff X,Y$ 不相关</b>（<b>这条只在二维正态下成立！</b>）；<br>
+　③ 条件分布也是正态，$E(X\mid Y=y)=\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)$（线性回归）。</td></tr>
+
+<tr><td class="num">3.7</td><td class="kp">两个随机变量函数的分布</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>$Z=X+Y$（独立时的卷积公式）：</b>$f_Z(z)=\int_{-\infty}^{+\infty}f_X(x)f_Y(z-x)\,dx$。<br>
+<b>常用结论（必背）：</b>正态＋正态仍是正态（参数相加）；泊松＋泊松仍是泊松（参数相加）；二项＋二项（同 $p$）仍是二项；$\chi^2$ 可加。<br>
+<b>极值分布：</b>$F_{\max}(z)=[F(z)]^n$；$F_{\min}(z)=1-[1-F(z)]^n$（独立同分布情形）。<br>
+<b>陷阱：</b>卷积公式要求 $X,Y$ <b>独立</b>且 $f_X,f_Y$ 已知；积分限由"$f_X(x)$ 与 $f_Y(z-x)$ 同时非零"共同决定，<b>这是本考点的唯一难点</b>，必须画数轴分段。</td></tr>
+</table>
+
+<div class="warn">
+<b>把这道"必考 12 分"的流程背下来：</b><br>
+① 读题：区域 $D$ 是什么？联合密度有没有待定常数？（用 $\iint_D f=1$ 定常数）<br>
+② 画 $D$ 的图（<b>不画图的后果是积分限必错</b>）。<br>
+③ 求 $f_X(x)=\int f\,dy$（注意 $y$ 的上下限是 $x$ 的函数）。<br>
+④ 判断独立：看 $f(x,y)$ 是否等于 $f_Xf_Y$，或看 $D$ 是否为矩形。<br>
+⑤ 求事件的概率：$\iint_{D\cap G}$，注意把 $G$ 也画进同一张图。<br>
+这五步走完，这道题就是满分。<b>它不值得"临场发挥"，只值得"背熟流程"。</b>
+</div>

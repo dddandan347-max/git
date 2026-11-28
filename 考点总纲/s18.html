@@ -1,0 +1,81 @@
+<h3 class="k3">第 6 章　数理统计的基本概念</h3>
+
+<p class="small">统计四章（6—8）是一条流水线：<b>抽样分布 → 点估计 → 区间估计 → 假设检验</b>。
+本章是流水线的第一道工序，<b>三大抽样分布是整个统计部分唯一的"工具库"</b>，后面所有公式都从这里出发。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.1</td><td class="kp">总体、样本、统计量</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>简单随机样本：$X_1,\dots,X_n$ <b>独立同分布</b>，且与总体同分布。<br>
+<b>统计量：</b>不含任何未知参数的样本函数（含未知参数就不是统计量——这是常考判别）。</td></tr>
+
+<tr><td class="num">6.2</td><td class="kp">样本均值与样本方差</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\bar X=\dfrac1n\sum\limits_{i=1}^{n}X_i$，<b>$E(\bar X)=\mu$，$D(\bar X)=\dfrac{\sigma^2}{n}$</b>（分式的 $n$ 必须记牢）。<br>
+$S^2=\dfrac{1}{n-1}\sum\limits_{i=1}^{n}(X_i-\bar X)^2$，<b>$E(S^2)=\sigma^2$</b>。<br>
+<b>为什么除以 $n-1$？</b>因为 $\sum(X_i-\bar X)^2$ 用掉了一个自由度（$\bar X$ 由样本算出），除以 $n-1$ 才是无偏估计。
+<b>这是"无偏性"最经典的例子，也可能被直接问。</b><br>
+<b>陷阱：</b>分母是 $n-1$ 不是 $n$；若题目给的是 $\frac1n\sum(X_i-\bar X)^2$，它<b>不是</b>无偏的。</td></tr>
+
+<tr><td class="num">6.3</td><td class="kp">三大抽样分布</td><td class="req">了解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>$\chi^2(n)$：</b>$n$ 个独立标准正态变量的平方和。$E=n$，$D=2n$。<b>可加性：</b>$\chi^2(n_1)+\chi^2(n_2)=\chi^2(n_1+n_2)$（独立时）。<br>
+<b>$t(n)$：</b>$T=\dfrac{X}{\sqrt{Y/n}}$，$X\sim N(0,1)$，$Y\sim\chi^2(n)$ 且独立。<b>关于 0 对称</b>，$n\to\infty$ 时趋近 $N(0,1)$。<br>
+<b>$F(n_1,n_2)$：</b>$F=\dfrac{U/n_1}{V/n_2}$，$U\sim\chi^2(n_1),V\sim\chi^2(n_2)$ 独立。<b>重要性质：</b>$\dfrac{1}{F}\sim F(n_2,n_1)$（<b>自由度互换</b>）。<br>
+<b>构造口诀：</b>"平方和 → $\chi^2$；标准正态 ÷ 根号下卡方比自由度 → $t$；两个卡方各自除自由度之比 → $F$"。</td></tr>
+
+<tr><td class="num">6.4</td><td class="kp">正态总体的抽样分布定理</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四条必须背熟（统计部分的核心引擎）：</b><br>
+① $\bar X\sim N\!\left(\mu,\dfrac{\sigma^2}{n}\right)$，标准化后 $\dfrac{\bar X-\mu}{\sigma/\sqrt n}\sim N(0,1)$；<br>
+② $\dfrac{(n-1)S^2}{\sigma^2}=\dfrac{\sum(X_i-\bar X)^2}{\sigma^2}\sim\chi^2(n-1)$，且 <b>$\bar X$ 与 $S^2$ 相互独立</b>；<br>
+③ $\dfrac{\bar X-\mu}{S/\sqrt n}\sim t(n-1)$（<b>$\sigma$ 未知时用它</b>）；<br>
+④ 两总体：$\dfrac{S_1^2/\sigma_1^2}{S_2^2/\sigma_2^2}\sim F(n_1-1,\,n_2-1)$。<br>
+<b>陷阱：</b>②中自由度是 $n-1$（因为用了 $\bar X$）；③的分子分母都是"样本量"版本，注意 $S$ 在分母上。</td></tr>
+
+<tr><td class="num">6.5</td><td class="kp">分位数</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>上 $\alpha$ 分位数 $u_\alpha$ 满足 $P(X&gt;u_\alpha)=\alpha$。<b>常用值：</b>$u_{0.025}=1.96$，$u_{0.05}=1.645$，$u_{0.005}=2.58$。<br>
+<b>对称性：</b>$u_{1-\alpha}=-u_\alpha$；$t_{1-\alpha}(n)=-t_\alpha(n)$；<b>$F_{1-\alpha}(n_1,n_2)=\dfrac{1}{F_\alpha(n_2,n_1)}$</b>（这条在区间估计里必用）。</td></tr>
+</table>
+
+<h3 class="k3">第 7 章　参数估计</h3>
+
+<p class="small"><b>这是统计部分的第一大考位</b>，几乎每年一道解答题（求矩估计与极大似然估计）。
+本章的题型极其固定，属于"必须满分"的部分。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">7.1</td><td class="kp">矩估计法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>原理：用样本矩代替总体矩。</b>步骤：<br>
+① 算总体的一阶矩 $E(X)$（含未知参数）；② 令 $E(X)=\bar X$，解出参数。<br>
+<b>两参数情形：</b>需用一阶矩与二阶矩，令 $E(X)=\bar X$、$E(X^2)=\frac1n\sum X_i^2$，联立求解。<br>
+<b>陷阱：</b>解出的估计量必须写成"$\hat\theta=$ 关于 $\bar X$ 的表达式"，不能留参数。</td></tr>
+
+<tr><td class="num">7.2</td><td class="kp">极大似然估计（MLE）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四步流程：</b><br>
+① 写似然函数 $L(\theta)=\prod\limits_{i=1}^{n}f(x_i;\theta)$（离散型用 $\prod p(x_i;\theta)$）；<br>
+② 取对数 $\ln L$；<br>
+③ 对 $\theta$ 求导并令其为 0，解出 $\hat\theta$；<br>
+④ <b>若 $\ln L$ 关于 $\theta$ 单调（无法求导得零）</b>，则 $\hat\theta$ 取 $\theta$ 的取值范围的端点——<b>这是最容易漏的情形</b>（如均匀分布 $U(0,\theta)$ 的 $\hat\theta=\max X_i$）。<br>
+<b>陷阱：</b>①密度函数的分段范围要写进似然函数（决定 $\theta$ 的可行域）；②极大似然估计具有"不变性"：若 $\hat\theta$ 是 $\theta$ 的 MLE，则 $g(\hat\theta)$ 是 $g(\theta)$ 的 MLE。</td></tr>
+
+<tr><td class="num">7.3</td><td class="kp">估计量的评选标准</td><td class="req">了解·会验证</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>无偏性：</b>$E(\hat\theta)=\theta$（$\bar X$ 是 $\mu$ 的无偏估计，$S^2$ 是 $\sigma^2$ 的无偏估计）。<br>
+<b>有效性：</b>两个无偏估计中方差小的更有效。<br>
+<b>一致性（相合性）：</b>$\hat\theta\xrightarrow{P}\theta$。<br>
+<b>常考：</b>给出 $\hat\theta_1=c_1\bar X+c_2 S^2$ 之类，问怎样取系数才无偏（令期望等于参数）。
+或问 $k\bar X$ 何时无偏（$k=1$）。</td></tr>
+
+<tr><td class="num">7.4</td><td class="kp">区间估计</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>单正态总体（四个必背公式）：</b><br>
+① $\mu$ 的置信区间（$\sigma^2$ 已知）：$\bar X\pm u_{\alpha/2}\dfrac{\sigma}{\sqrt n}$；<br>
+② $\mu$ 的置信区间（$\sigma^2$ 未知）：$\bar X\pm t_{\alpha/2}(n-1)\dfrac{S}{\sqrt n}$；<br>
+③ $\sigma^2$ 的置信区间：$\left(\dfrac{(n-1)S^2}{\chi^2_{\alpha/2}(n-1)},\ \dfrac{(n-1)S^2}{\chi^2_{1-\alpha/2}(n-1)}\right)$；<br>
+④ 两总体均值差、方差比：用 $t$ 与 $F$ 分布。<br>
+<b>陷阱：</b>③ 中两个分位数的下标是<b>反的</b>（大的在分母下、小的在分子上），这是全章最容易写反的地方。</td></tr>
+</table>
+
+<div class="warn">
+<b>统计部分的"三张表要背"：</b><br>
+① 四大抽样分布定理（6.4）；② 四个区间估计公式（7.4）；③ 常见分布的期望方差表（4.3）。<br>
+这三张表串起了统计四章的全部计算。<b>它们的共同特点是：不背就写不出，背了就是套公式。</b>
+</div>

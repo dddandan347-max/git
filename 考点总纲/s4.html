@@ -1,0 +1,86 @@
+<h3 class="k1">第 3 章　一元函数积分学</h3>
+
+<p class="small">本章分值约 15—20 分，是<b>纯计算的双高发区</b>（不定积分在前段、定积分应用在解答题）。
+本章没有太多"思路难"的题，失分几乎全部来自计算与公式记错——这类失分最不该发生。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">3.1</td><td class="kp">原函数与不定积分</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>若 $F'(x)=f(x)$，则 $\int f(x)dx=F(x)+C$。<b>结论：</b>连续函数必有原函数（连续 $\Rightarrow$ 可积 $\Rightarrow$ 有原函数）；
+有第一类间断点的函数<b>没有</b>原函数。$f$ 连续 $\iff$ $f$ 有原函数，此判据常出选择题。</td></tr>
+
+<tr><td class="num">3.2</td><td class="kp">基本积分公式表</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必须默写到条件反射：</b>$\int x^\alpha dx=\frac{x^{\alpha+1}}{\alpha+1}+C\,(\alpha\neq-1)$，$\int\frac{dx}{x}=\ln|x|+C$，
+$\int\frac{dx}{1+x^2}=\arctan x+C$，$\int\frac{dx}{\sqrt{1-x^2}}=\arcsin x+C$，$\int\sec^2x\,dx=\tan x+C$，
+$\int\frac{dx}{\cos x}=\ln|\sec x+\tan x|+C$，$\int\frac{dx}{a^2+x^2}=\frac1a\arctan\frac xa+C$，
+$\int\frac{dx}{\sqrt{a^2-x^2}}=\arcsin\frac xa+C$，$\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+a}\right|+C$。<br>
+<b>陷阱：</b>$\int\frac{dx}{x}=\ln|x|$ 中的绝对值不能丢——这是阅卷的固定扣分点。</td></tr>
+
+<tr><td class="num">3.3</td><td class="kp">第一类换元法（凑微分）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>核心是识别 $f[\varphi(x)]\varphi'(x)dx=f[\varphi(x)]d\varphi(x)$。<b>识别信号：</b>被积函数中出现"某函数的导数"。
+典型：$\int\frac{f'(x)}{f(x)}dx=\ln|f(x)|+C$。</td></tr>
+
+<tr><td class="num">3.4</td><td class="kp">第二类换元法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>三种根式代换：$\sqrt{a^2-x^2}\to x=a\sin t$；$\sqrt{a^2+x^2}\to x=a\tan t$；$\sqrt{x^2-a^2}\to x=a\sec t$。
+<b>陷阱：</b>换元后必须换回原变量（定积分则要同步换上下限）；求三角代换的反函数时要借助辅助直角三角形，注意 $t$ 的取值范围决定符号。</td></tr>
+
+<tr><td class="num">3.5</td><td class="kp">分部积分法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\int u\,dv=uv-\int v\,du$。<b>选 $u$ 的口诀（反对幂指三）：</b>反三角 → 对数 → 幂 → 指数 → 三角，排在前面的做 $u$。
+<b>循环积分：</b>$\int e^{ax}\sin bx\,dx$ 型经两次分部后回到原式，移项解出即可。</td></tr>
+
+<tr><td class="num">3.6</td><td class="kp">有理函数与三角有理式积分</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>有理函数：真分式拆部分分式（分母的每个因式对应一项）；假分式先做多项式除法。
+三角有理式：万能代换 $t=\tan\frac x2$ 理论可行但计算量大，<b>实际优先用"分子拆分母的导数"</b>，
+如 $\int\frac{A\sin x+B\cos x}{\sin x+\cos x}dx$ 用待定系数拆成 $\lambda(\text{分母})+\mu(\text{分母}')$。
+<b>结论：</b>有理函数、三角有理式、$\sqrt{ax+b}$ 型无理函数的原函数都是初等函数——这条常出判断。</td></tr>
+
+<tr><td class="num">3.7</td><td class="kp">定积分的概念与性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>定义是黎曼和的极限。性质中<b>最常用两条：</b>①$\int_{-a}^{a}$：奇函数为 $0$，偶函数为 $2\int_0^a$；
+②<b>保序性</b>（$f\le g\Rightarrow\int f\le\int g$）用于比较大小。<br>
+<b>陷阱：</b>定积分是<b>数</b>（与积分变量记号无关），不定积分是<b>函数族</b>。$\int_a^b f$ 中 $a&gt;b$ 时为负。</td></tr>
+
+<tr><td class="num">3.8</td><td class="kp">变限积分与求导</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\dfrac{d}{dx}\int_a^{\varphi(x)}f(t)dt=f[\varphi(x)]\varphi'(x)$。
+<b>三重陷阱（几乎每题都踩）：</b>①上限是 $x$ 的函数 → 乘 $\varphi'(x)$；②下限也含 $x$ → 两项相减；
+③被积函数含 $x$ → 必须先把 $x$ 提到积分号外或作变量代换，<b>绝不能直接求导</b>。<br>
+<b>常见题型：</b>给 $\int_0^x tf(x-t)dt$ 之类，先令 $u=x-t$ 化简再求导。</td></tr>
+
+<tr><td class="num">3.9</td><td class="kp">牛顿–莱布尼茨公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\int_a^b f(x)dx=F(b)-F(a)$，前提 $f$ 在 $[a,b]$ 连续、$F$ 是其原函数。
+<b>陷阱：</b>被积函数有瑕点（如 $\int_{-1}^{1}\frac{dx}{x^2}$）时不能直接用，必须拆成反常积分分别判敛——这是历年最高频的"假动作"。</td></tr>
+
+<tr><td class="num">3.10</td><td class="kp">定积分的换元与分部</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>换元时<b>上下限同步更换</b>（这是定积分的优势：不必换回原变量）。
+<b>必备对称结论：</b>$\int_0^\pi xf(\sin x)dx=\frac{\pi}{2}\int_0^\pi f(\sin x)dx$；
+$\int_0^{\pi/2}f(\sin x)dx=\int_0^{\pi/2}f(\cos x)dx$。</td></tr>
+
+<tr><td class="num">3.11</td><td class="kp">积分中值定理</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\int_a^b f(x)dx=f(\xi)(b-a)$，$\xi\in[a,b]$（$f$ 连续）；$\xi\in(a,b)$ 需 $f$ 连续开区间。
+也常以"$\frac{1}{b-a}\int_a^bf$ 是 $f$ 的平均值"形式出现。</td></tr>
+
+<tr><td class="num">3.12</td><td class="kp">反常积分（广义积分）</td><td class="req">了解·会算</td><td class="frq"><span class="star">★★★★</span></td>
+<td>两类：无穷限、无界函数（瑕点）。<b>两个判敛标尺必须背：</b><br>
+$\int_a^{+\infty}\frac{dx}{x^p}$ 当 $p&gt;1$ 收敛、$p\le1$ 发散；$\int_a^b\frac{dx}{(x-a)^p}$ 当 $p&lt;1$ 收敛、$p\ge1$ 发散。<br>
+<b>解题套路：</b>①先找瑕点（无定义点、无穷限）；②在瑕点处拆开；③每段都用 $p$ 判据比阶（找同阶的 $\frac{1}{x^p}$）。<b>陷阱：</b>多个瑕点时须每段都收敛才算收敛。</td></tr>
+
+<tr><td class="num">3.13</td><td class="kp">定积分的几何应用</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>面积：</b>直角 $\int_a^b|f-g|dx$；极坐标 $\frac12\int_\alpha^\beta r^2(\theta)d\theta$。<br>
+<b>弧长：</b>直角 $\int\sqrt{1+y'^2}dx$；参数 $\int\sqrt{x'^2+y'^2}dt$；极坐标 $\int\sqrt{r^2+r'^2}d\theta$。<br>
+<b>旋转体体积：</b>绕 $x$ 轴 $V=\pi\int y^2dx$；绕 $y$ 轴用柱壳 $V=2\pi\int x|y|dx$。<br>
+<b>侧面积：</b>$S=2\pi\int|y|\sqrt{1+y'^2}dx$。<b>平行截面已知的立体：</b>$V=\int A(x)dx$。<br>
+<b>陷阱：</b>旋转体侧面积公式里的 $\sqrt{1+y'^2}$ 常被漏写成 $1$。</td></tr>
+
+<tr><td class="num">3.14</td><td class="kp">物理应用与平均值</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>变力做功 $W=\int F(x)dx$；水压力 $P=\rho g\int y\cdot l(y)dy$；质心/形心
+$\bar x=\dfrac{\int x\,dA}{\int dA}$；函数的平均值 $\bar f=\dfrac{1}{b-a}\int_a^b f$。<br>
+<b>通用思路：</b>取微元 → 写出该微元的贡献量 → 积分。所有物理应用题都是这一个模型。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章的"三个不许"：</b><br>
+① 不许在含瑕点的区间上直接用牛顿–莱布尼茨公式（先判敛、再拆段）。<br>
+② 不许漏掉变限积分求导时的 $\varphi'(x)$ 与"被积函数含 $x$"的处理。<br>
+③ 不许在 $\int\frac{dx}{x}$ 的结果里丢掉绝对值符号。<br>
+这三条是本章失分的前三名，且都不是"不会"，而是"没注意"。
+</div>

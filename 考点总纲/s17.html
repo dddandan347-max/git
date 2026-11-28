@@ -1,0 +1,76 @@
+<h3 class="k3">第 4 章　随机变量的数字特征</h3>
+
+<p class="small">本章分值约 10—15 分，是<b>"不算分布也能算答案"的地方</b>。它的价值在于：很多题根本不需要求分布，
+直接用期望、方差的性质就能出结果——<b>会用性质比会求分布更省时间</b>。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">4.1</td><td class="kp">数学期望</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>离散：$E(X)=\sum x_kp_k$；连续：$E(X)=\int_{-\infty}^{+\infty}xf(x)dx$。<br>
+<b>核心公式（"无意识统计学家公式"）：</b>$E[g(X)]=\int g(x)f(x)dx$ —— <b>求 $E(X^2)$、$E(e^X)$ 时直接用，不必先求 $Y=g(X)$ 的分布。</b><br>
+<b>性质：</b>$E(aX+b)=aE(X)+b$；$E(X\pm Y)=E(X)\pm E(Y)$（<b>无独立性要求</b>）；$X,Y$ 独立时 $E(XY)=E(X)E(Y)$。</td></tr>
+
+<tr><td class="num">4.2</td><td class="kp">方差</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>计算公式（最常用）：</b>$D(X)=E(X^2)-[E(X)]^2$。<br>
+<b>性质：</b>$D(aX+b)=a^2D(X)$（<b>常数项直接消失</b>）；$D(X\pm Y)=D(X)+D(Y)\pm2\mathrm{Cov}(X,Y)$，独立时 $D(X\pm Y)=D(X)+D(Y)$。<br>
+<b>陷阱：</b>$D(X-Y)=D(X)+D(Y)$（<b>是加不是减</b>，因为方差无方向）——这是每年都有人错的地方。</td></tr>
+
+<tr><td class="num">4.3</td><td class="kp">常见分布的数字特征</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>这张表必须默写：</b><br>
+0-1 分布：$E=p,\ D=pq$；二项 $B(n,p)$：$E=np,\ D=npq$；泊松 $P(\lambda)$：$E=\lambda,\ D=\lambda$；<br>
+几何 $G(p)$：$E=\frac1p,\ D=\frac{q}{p^2}$；均匀 $U(a,b)$：$E=\frac{a+b}{2},\ D=\frac{(b-a)^2}{12}$；<br>
+指数 $E(\lambda)$：$E=\frac1\lambda,\ D=\frac{1}{\lambda^2}$；正态 $N(\mu,\sigma^2)$：$E=\mu,\ D=\sigma^2$；<br>
+$\chi^2(n)$：$E=n,\ D=2n$；$t(n)$：$E=0,\ D=\frac{n}{n-2}\ (n&gt;2)$。<br>
+<b>记忆要点：</b>泊松的期望＝方差＝$\lambda$（唯一一个）；指数分布的标准差＝期望（也都是 $1/\lambda$）。</td></tr>
+
+<tr><td class="num">4.4</td><td class="kp">协方差</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\mathrm{Cov}(X,Y)=E(XY)-E(X)E(Y)=E[(X-E X)(Y-E Y)]$。<br>
+<b>性质：</b>$\mathrm{Cov}(X,X)=D(X)$；$\mathrm{Cov}(aX+b,cY+d)=ac\,\mathrm{Cov}(X,Y)$；双线性（可展开）。<br>
+<b>常考：</b>求 $\mathrm{Cov}(X+Y,X-Y)=D(X)-D(Y)$（交叉项抵消）——这个结果很漂亮，也常出现在选择题里。</td></tr>
+
+<tr><td class="num">4.5</td><td class="kp">相关系数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\rho_{XY}=\dfrac{\mathrm{Cov}(X,Y)}{\sqrt{D(X)}\sqrt{D(Y)}}$，$|\rho_{XY}|\le1$。<br>
+<b>含义：</b>$|\rho|=1$ $\iff$ $X,Y$ 以概率 1 满足线性关系 $Y=aX+b$。<br>
+<b>核心关系链（必背）：</b><b>独立 $\Rightarrow$ 不相关（$\rho=0$）；不相关 $\not\Rightarrow$ 独立。</b><br>
+　<b>唯一的例外：二维正态分布下，独立 $\iff$ 不相关 $\iff \rho=0$。</b><br>
+<b>陷阱：</b>"$X,Y$ 不相关"只说明没有线性关系，仍可能有非线性关系（如 $Y=X^2$，$X\sim N(0,1)$ 时 $\rho=0$ 但显然不独立）。</td></tr>
+
+<tr><td class="num">4.6</td><td class="kp">矩</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>$k$ 阶原点矩 $E(X^k)$；$k$ 阶中心矩 $E[(X-EX)^k]$。二阶中心矩即方差。<br>
+主要用于第 7 章"矩估计法"的理论表述。</td></tr>
+</table>
+
+<h3 class="k3">第 5 章　大数定律与中心极限定理</h3>
+
+<p class="small">本章分值约 5 分（多为一个选择或填空），但<b>概念的辨析度很高</b>，是"知道就会、不知道就蒙"的典型。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">5.1</td><td class="kp">切比雪夫不等式</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$P(|X-E(X)|\ge\varepsilon)\le\dfrac{D(X)}{\varepsilon^2}$，等价形式 $P(|X-E(X)|&lt;\varepsilon)\ge1-\dfrac{D(X)}{\varepsilon^2}$。<br>
+<b>用途：</b>已知 $E,D$ 而<b>不知分布</b>时估计概率下界。<br>
+<b>陷阱：</b>它是"上界/下界"而不是精确值——题目问"至少"，用这个；问"恰好"，必须用分布。</td></tr>
+
+<tr><td class="num">5.2</td><td class="kp">大数定律</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>三个定律的条件差异是考点：</b><br>
+<b>切比雪夫大数定律：</b>要求 $X_i$ <b>相互独立</b>、方差<b>一致有界</b>（不要求同分布）；<br>
+<b>伯努利大数定律：</b>专门针对<b>频率稳定于概率</b>（$n$ 重伯努利试验）；<br>
+<b>辛钦大数定律：</b>要求<b>独立同分布</b>且<b>期望存在</b>（不要求方差存在）。<br>
+<b>结论统一形式：</b>$\frac1n\sum X_i\xrightarrow{P}E(X)$（依概率收敛）。</td></tr>
+
+<tr><td class="num">5.3</td><td class="kp">中心极限定理</td><td class="req">了解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>列维–林德伯格定理（独立同分布）：</b>$X_1,\dots,X_n$ 独立同分布、$E=\mu,D=\sigma^2&gt;0$，则
+$\dfrac{\sum X_i-n\mu}{\sqrt{n}\sigma}\xrightarrow{d}N(0,1)$。<br>
+<b>棣莫弗–拉普拉斯定理（二项分布的正态近似）：</b>$X\sim B(n,p)$，$n$ 大时 $\dfrac{X-np}{\sqrt{npq}}\sim N(0,1)$。<br>
+<b>标准解法（三步）：</b>①把要求的概率写成 $\sum X_i$ 的范围；②标准化；③查 $\Phi$ 表。<br>
+<b>陷阱：</b>①<b>必须做连续性修正</b>（离散用正态近似时，$P(X\le k)\approx\Phi\!\left(\frac{k+0.5-np}{\sqrt{npq}}\right)$）；
+②中心极限定理说的是"分布趋近正态"，<b>不是"$X_i$ 趋于正态"</b>。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章两个最容易混的点，用一句话记住：</b><br>
+<b>大数定律管"值"</b>——样本均值趋近于期望（说的是收敛）；<br>
+<b>中心极限定理管"形"</b>——大量独立随机变量之和的分布趋近正态（说的是形状）。
+</div>

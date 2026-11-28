@@ -1,0 +1,83 @@
+<h2 class="pb">三、线性代数（约 20%，32 分）</h2>
+
+<p class="legend">共 6 章。<b>线代的特点与高数完全不同：高数是"方法多"，线代是"概念链密"。</b>
+线代的六章不是并列关系，而是一条单向依赖链——行列式 → 矩阵 → 向量 → 方程组 → 特征值 → 二次型。
+前一环不牢，后面全部悬空。所以线代复习<b>不能跳章</b>，这是它和高数最大的区别。</p>
+
+<div class="box">
+<b>为什么很多人"线代看了三遍还是不会做题"？</b><br>
+因为线代的题目几乎不考"单一知识点"，而是考<b>知识点之间的等价关系</b>。举一个几乎每年都考的例子：<br>
+"$A$ 可逆" $\iff$ "$|A|\neq0$" $\iff$ "$r(A)=n$" $\iff$ "$A$ 的列向量组线性无关" $\iff$ "$Ax=0$ 只有零解" $\iff$ "$Ax=b$ 有唯一解" $\iff$ "$0$ 不是 $A$ 的特征值"。<br>
+这七个说法是同一件事。考试就是把其中一个当条件、另一个当结论来问你。所以线代的正确学法不是"背定理"，
+而是<b>把这些等价的链条串成一串</b>——这也是下面每章我都会给一张"等价链"的原因。
+</div>
+
+<h3 class="k2">第 1 章　行列式</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">1.1</td><td class="kp">行列式的概念与性质</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td><b>六条性质必须熟练：</b>①转置不变 $|A^T|=|A|$；②互换两行变号；③某行乘 $k$，行列式乘 $k$；
+④某行加上另一行的 $k$ 倍，值不变；⑤两行成比例则为 $0$；⑥$|kA|=k^n|A|$（<b>$n$ 次方，最易错</b>）。<br>
+<b>陷阱：</b>$|A+B|\neq|A|+|B|$；$|A+B|$ 一般无法拆开。这是选择题的固定陷阱。</td></tr>
+
+<tr><td class="num">1.2</td><td class="kp">按行（列）展开定理</td><td class="req">会应用</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$|A|=\sum\limits_{j=1}^na_{ij}A_{ij}$（$A_{ij}$ 为代数余子式，带符号 $(-1)^{i+j}$）。<br>
+<b>关键结论（极高频）：</b>$\sum\limits_{j}a_{ij}A_{kj}=|A|\cdot\delta_{ik}$，即"<b>本行元素乘本行余子式＝$|A|$，本行元素乘他行余子式＝$0$</b>"。
+这条直接推出伴随矩阵的核心性质 $AA^*=|A|E$。</td></tr>
+
+<tr><td class="num">1.3</td><td class="kp">行列式的计算</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>三条主路线：<br>
+<b>①化三角：</b>用行变换消成上三角，对角线相乘（最通用）。<br>
+<b>②造零展开：</b>把某行（列）消到只剩一个非零元，再展开降阶。<br>
+<b>③特殊结构：</b>"爪型""箭型"用"制造行和相等"的手法；范德蒙德行列式直接套公式 $\prod_{i&lt;j}(x_j-x_i)$。<br>
+<b>陷阱：</b>行变换用"倍加"没问题，但用"互换"或"倍乘"时必须记录对值的改变。</td></tr>
+
+<tr><td class="num">1.4</td><td class="kp">抽象行列式</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>已知 $|A|$ 求 $|A^*|$、$|A^{-1}|$、$|kA|$、$|A^T|$、$|A^n|$、$|(A^*)^*|$。<br>
+<b>公式链：</b>$|A^{-1}|=\frac{1}{|A|}$；$|A^*|=|A|^{n-1}$；$|A^k|=|A|^k$；$|kA|=k^n|A|$。<br>
+<b>常考：</b>$|A+B|$ 型无法直接算时，用 $A+B=A(E+A^{-1}B)$ 拆成乘积。</td></tr>
+</table>
+
+<h3 class="k2">第 2 章　矩阵</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">2.1</td><td class="kp">矩阵运算与特殊矩阵</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>加法、数乘、乘法、转置。特殊矩阵：单位、数量、对角、三角、对称（$A^T=A$）、反对称（$A^T=-A$，<b>其主对角元必为 0</b>）。<br>
+<b>陷阱：</b>①$AB\neq BA$（一般不交换）；②$AB=0$ <b>推不出</b> $A=0$ 或 $B=0$；③$AB=AC$ 且 $A\neq0$ <b>推不出</b> $B=C$（除非 $A$ 可逆）。这三条是选择题的常客。</td></tr>
+
+<tr><td class="num">2.2</td><td class="kp">方阵的幂与行列式</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$|AB|=|A||B|$（<b>最重要的一条</b>）；$A^k$ 的计算：找规律（对角矩阵直接取幂）、用 $A=\lambda E+B$ 且 $B$ 幂零展开。</td></tr>
+
+<tr><td class="num">2.3</td><td class="kp">逆矩阵</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>可逆的等价链（必背全套）：</b>$A$ 可逆 $\iff |A|\neq0$ $\iff r(A)=n$ $\iff$ $A$ 的列（行）向量组线性无关
+$\iff Ax=0$ 只有零解 $\iff$ $A$ 与 $E$ 等价 $\iff$ $A$ 可表示为初等矩阵之积 $\iff$ $0$ 不是特征值。<br>
+<b>性质：</b>$(AB)^{-1}=B^{-1}A^{-1}$（<b>顺序反转</b>）；$(A^T)^{-1}=(A^{-1})^T$；$(kA)^{-1}=\frac1kA^{-1}$。<br>
+<b>陷阱：</b>$(A+B)^{-1}\neq A^{-1}+B^{-1}$。</td></tr>
+
+<tr><td class="num">2.4</td><td class="kp">伴随矩阵</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>核心公式：</b>$AA^*=A^*A=|A|E$，故 $A^{-1}=\frac{1}{|A|}A^*$。<br>
+<b>秩的结论（必考）：</b>$r(A^*)=\begin{cases}n,&r(A)=n\\ 1,&r(A)=n-1\\ 0,&r(A)&lt;n-1\end{cases}$<br>
+<b>其他：</b>$|A^*|=|A|^{n-1}$，$(A^*)^*=A$ 的反号理解、$(A^*)^{-1}=(A^{-1})^*=\frac{A}{|A|}$。<br>
+<b>陷阱：</b>$r(A)=n-1$ 时 $r(A^*)=1$（不是 $n-1$），这是最易错的一格。</td></tr>
+
+<tr><td class="num">2.5</td><td class="kp">初等变换与初等矩阵</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>三种初等变换对应三类初等矩阵（对 $E$ 做一次同种变换）。<b>核心结论：</b>对 $A$ 作初等行变换 ＝ 左乘相应初等矩阵；
+列变换 ＝ 右乘。<br>
+<b>求逆的实用方法：</b>$(A\mid E)\xrightarrow{\text{行变换}}(E\mid A^{-1})$。<br>
+<b>陷阱：</b>初等矩阵的逆仍是同类初等矩阵，但"倍乘"的逆取倒数、"倍加"的逆取相反数。</td></tr>
+
+<tr><td class="num">2.6</td><td class="kp">矩阵的秩</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>定义：最高阶非零子式的阶数（等价于行阶梯形中非零行的行数）。<br>
+<b>必记不等式：</b>$r(A+B)\le r(A)+r(B)$；$r(AB)\le\min\{r(A),r(B)\}$；$r(A)+r(B)-n\le r(AB)$（<b>西尔维斯特不等式</b>，常考）；
+$A$ 可逆时 $r(AB)=r(B)$。<br>
+<b>陷阱：</b>$r(A)=r(A^T)=r(A^TA)=r(AA^T)$——这个等式经常用来"把抽象问题转成可算的"。</td></tr>
+
+<tr><td class="num">2.7</td><td class="kp">分块矩阵</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>分块后按普通矩阵法则运算。常用：分块对角矩阵的逆、分块三角矩阵的逆、分块乘法的"行×列"特征。<br>
+<b>常考：</b>$\begin{pmatrix}A&0\\0&B\end{pmatrix}^{-1}=\begin{pmatrix}A^{-1}&0\\0&B^{-1}\end{pmatrix}$；
+$\begin{pmatrix}0&A\\B&0\end{pmatrix}^{-1}=\begin{pmatrix}0&B^{-1}\\A^{-1}&0\end{pmatrix}$（<b>位置互换</b>）。</td></tr>
+</table>

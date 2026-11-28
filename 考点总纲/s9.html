@@ -1,0 +1,74 @@
+<h3 class="k1">第 7 章　无穷级数</h3>
+
+<p class="small">本章分值约 15—20 分，<b>数一专属，且几乎年年出解答题</b>（幂级数求和或傅里叶展开）。
+本章的特点是"结论多、方法杂、但套路极其固定"，属于投入产出比很高的章节。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">7.1</td><td class="kp">级数的概念与基本性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>收敛 $\iff$ 部分和数列 $\{S_n\}$ 有极限。<b>收敛的必要条件：</b>$\lim\limits_{n\to\infty}u_n=0$——
+只能用来<b>判发散</b>（$u_n\not\to0$ 必发散），<b>不能判收敛</b>。<br>
+<b>性质：</b>线性组合保持收敛；收敛级数任意加括号仍收敛；<b>但去括号不一定</b>（如 $\sum(-1)^n$）。</td></tr>
+
+<tr><td class="num">7.2</td><td class="kp">两个基准级数</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>几何级数</b> $\sum\limits_{n=0}^\infty aq^n$：$|q|&lt;1$ 收敛（和为 $\frac{a}{1-q}$），$|q|\ge1$ 发散。<br>
+<b>$p$ 级数</b> $\sum\limits_{n=1}^\infty\frac{1}{n^p}$：$p&gt;1$ 收敛，$p\le1$ 发散。<br>
+这两个是所有比较判别法的"标尺"，<b>必须条件反射级熟练</b>。</td></tr>
+
+<tr><td class="num">7.3</td><td class="kp">正项级数判别法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>比较法（极限形式，最常用）：</b>找 $v_n$ 使 $\lim\frac{u_n}{v_n}=c\in(0,+\infty)$，则同敛散。<br>
+<b>比值法：</b>$\lim\frac{u_{n+1}}{u_n}=\rho$：$\rho&lt;1$ 收敛，$\rho&gt;1$ 发散，$\rho=1$ 失效（<b>如 $p$ 级数在 $\rho=1$，故比值法对 $p$ 级数无效</b>）。<br>
+<b>根值法：</b>$\lim\sqrt[n]{u_n}=\rho$，判定同上。<br>
+<b>积分判别法（数一要求）：</b>若 $f$ 单调减且非负，$\sum f(n)$ 与 $\int_1^\infty f(x)dx$ 同敛散——
+专治 $\sum\frac{1}{n\ln n}$ 这类"选不出 $p$"的级数。<br>
+<b>选择顺序：</b>含 $n!$ 或 $a^n$ → 比值法；含 $n$ 次幂 → 根值法；含 $p$ 次方/对数 → 比较法或积分法。</td></tr>
+
+<tr><td class="num">7.4</td><td class="kp">交错级数与莱布尼茨判别法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\sum(-1)^{n-1}u_n$（$u_n&gt;0$）收敛的两个条件：<b>①$u_n$ 单调递减；②$\lim u_n=0$</b>。<br>
+<b>陷阱：</b>两条缺一不可。$u_n=\frac{1}{n}$ 型满足；$u_n=\frac{1}{\sqrt n}$ 满足递减趋于0，收敛；
+但 $u_n=\frac{2+(-1)^n}{n}$ 不单调，即使 $u_n\to0$ 也不能用莱布尼茨（且实际发散）。<br>
+<b>常考：</b>用单调性（作差或求导）证明 $u_{n+1}\le u_n$——这一步是解题的主体工作量。</td></tr>
+
+<tr><td class="num">7.5</td><td class="kp">绝对收敛与条件收敛</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>核心关系：</b>绝对收敛 $\Rightarrow$ 收敛；反之不成立（如 $\sum\frac{(-1)^{n-1}}{n}$ 条件收敛）。<br>
+<b>判定流程：</b>先看 $\sum|u_n|$ 是否收敛 → 收敛即绝对收敛；不收敛再用莱布尼茨判 $\sum u_n$ → 收敛即条件收敛。<br>
+<b>重要结论：</b>绝对收敛级数可任意重排求和不变；条件收敛级数重排可得到任意和（黎曼定理）。</td></tr>
+
+<tr><td class="num">7.6</td><td class="kp">幂级数的收敛半径与收敛域</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>对 $\sum a_n(x-x_0)^n$：$R=\lim\limits_{n\to\infty}\left|\dfrac{a_n}{a_{n+1}}\right|$ 或 $R=\dfrac{1}{\lim\sqrt[n]{|a_n|}}$。<br>
+收敛区间为 $(x_0-R,\,x_0+R)$（开）；<b>收敛域必须单独检验两个端点</b> $x=x_0\pm R$——端点代入后变成一个数项级数，用第 7.2—7.5 条的方法判。<br>
+<b>陷阱：</b>①缺项级数（如 $\sum a_n x^{2n}$）不能直接套公式，须先作变量代换 $t=x^2$；②端点必检，不检直接扣分。</td></tr>
+
+<tr><td class="num">7.7</td><td class="kp">幂级数的性质（逐项求导与积分）</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>在收敛区间内，和函数连续、可逐项求导、可逐项积分，且<b>收敛半径不变</b>（但端点敛散性可能改变）。<br>
+这条性质是"求和函数"的理论依据：$\sum na_nx^{n-1}=\left(\sum a_nx^n\right)'$。</td></tr>
+
+<tr><td class="num">7.8</td><td class="kp">幂级数求和函数</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四步套路（几乎覆盖所有题）：</b><br>
+<b>①</b> 求收敛域；<b>②</b> 通过<b>提取公因子</b>把通项凑成标准形式（如把 $x^{n+1}$ 提成 $x\cdot x^n$）；
+<b>③</b> 设法消去系数：分母有 $n$ → 求导；分子有 $n$ → 积分；<b>④</b> 化成已知和函数（几何级数 $\sum x^n=\frac{1}{1-x}$ 是所有推导的源头），再往回积/求导。<br>
+<b>必记：</b>$\sum\limits_{n=0}^\infty x^n=\frac{1}{1-x}$，$\sum\limits_{n=1}^\infty nx^{n-1}=\frac{1}{(1-x)^2}$，$\sum\limits_{n=0}^\infty\frac{x^n}{n!}=e^x$。</td></tr>
+
+<tr><td class="num">7.9</td><td class="kp">函数展开成幂级数</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>五个必背麦克劳林展开式：</b><br>
+$e^x=\sum\frac{x^n}{n!}$；$\sin x=\sum\frac{(-1)^n x^{2n+1}}{(2n+1)!}$；$\cos x=\sum\frac{(-1)^nx^{2n}}{(2n)!}$；
+$\ln(1+x)=\sum\frac{(-1)^{n-1}x^n}{n}$（$-1&lt;x\le1$）；$(1+x)^\alpha=1+\alpha x+\frac{\alpha(\alpha-1)}{2!}x^2+\cdots$（$|x|&lt;1$）。<br>
+$\frac{1}{1-x}=\sum x^n$（$|x|&lt;1$）。<br>
+<b>间接展开法（考场上唯一实用的方法）：</b>通过变量代换、四则运算、求导积分，把目标函数化到上面五个之一。<b>不要用直接法（求 $f^{(n)}(0)$）。</b></td></tr>
+
+<tr><td class="num">7.10</td><td class="kp">傅里叶级数</td><td class="req">了解·会展开</td><td class="frq"><span class="star">★★★★</span></td>
+<td>周期 $2l$ 的函数：$f(x)\sim\dfrac{a_0}{2}+\sum\limits_{n=1}^\infty\left(a_n\cos\frac{n\pi x}{l}+b_n\sin\frac{n\pi x}{l}\right)$，
+其中 $a_n=\dfrac1l\int_{-l}^{l}f(x)\cos\frac{n\pi x}{l}dx$，$b_n=\dfrac1l\int_{-l}^{l}f(x)\sin\frac{n\pi x}{l}dx$。<br>
+<b>奇函数 → 只含正弦项（$a_n=0$）；偶函数 → 只含余弦项（$b_n=0$）。</b>这是最省力的切入点。<br>
+<b>狄利克雷定理：</b>级数在连续点收敛于 $f(x)$，在间断点收敛于 $\dfrac{f(x^-)+f(x^+)}{2}$，在端点收敛于 $\dfrac{f(-l^+)+f(l^-)}{2}$。<br>
+<b>常考：</b>给出 $f(x)$ 求某点处级数的和——不必求和函数，直接用狄利克雷定理代值即可（这是最省时的解法）。<br>
+<b>[0,l] 上的正弦/余弦级数：</b>先作奇延拓或偶延拓，再套公式。正弦级数对应奇延拓，余弦级数对应偶延拓。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章三条保命结论：</b><br>
+① <b>比值法在 $\rho=1$ 时失效</b>——遇到 $p$ 级数、含 $n$ 的多项式之比，必须改用比较法。<br>
+② <b>幂级数收敛域必须检验端点</b>——只写 $(x_0-R,x_0+R)$ 是半成品答案，端点不判直接失分。<br>
+③ <b>傅里叶级数求某点和，用狄利克雷定理代值</b>，不要真的去算 $a_n,b_n$ 再求和——那是 20 分钟和 2 分钟的区别。
+</div>

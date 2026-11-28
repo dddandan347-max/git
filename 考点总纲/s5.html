@@ -1,0 +1,57 @@
+<h3 class="k1">第 4 章　向量代数与空间解析几何</h3>
+
+<p class="small">本章单独命题约 5 分（多数年份是一个填空或选择），<b>但它是第 6、7 章的坐标系基础</b>。
+曲线曲面积分里"取外侧/上侧"的法向量、斯托克斯公式的定向，都建立在本章的向量积上。所以不能只当 5 分看。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">4.1</td><td class="kp">向量的概念与线性运算</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>坐标表示 $\vec a=(a_x,a_y,a_z)$；模 $|\vec a|=\sqrt{a_x^2+a_y^2+a_z^2}$；方向余弦
+$\cos\alpha=\frac{a_x}{|\vec a|}$，且 $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$（此式常考）。
+单位向量 $\vec e_a=\frac{\vec a}{|\vec a|}$。</td></tr>
+
+<tr><td class="num">4.2</td><td class="kp">数量积、向量积、混合积</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>数量积</b> $\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta$：垂直判据 $\vec a\cdot\vec b=0$。<br>
+<b>向量积</b> $\vec a\times\vec b$：模＝平行四边形面积，方向右手系；<b>平行判据</b> $\vec a\times\vec b=\vec 0$。
+它同时是"求法向量"的唯一通用工具——平面、切平面、法平面全靠它。<br>
+<b>混合积</b> $[\vec a\vec b\vec c]=(\vec a\times\vec b)\cdot\vec c$：绝对值＝平行六面体体积；<b>共面判据</b> $=0$。<br>
+<b>陷阱：</b>$\vec a\times\vec b=-\vec b\times\vec a$（反交换），符号错是本章最常见失分。</td></tr>
+
+<tr><td class="num">4.3</td><td class="kp">平面方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>点法式 $A(x-x_0)+B(y-y_0)+C(z-z_0)=0$；一般式 $Ax+By+Cz+D=0$，法向量 $\vec n=(A,B,C)$。
+截距式 $\frac xa+\frac yb+\frac zc=1$。<b>求平面 = 找一个点 + 一个法向量</b>（法向量由两个方向向量叉乘得到）。</td></tr>
+
+<tr><td class="num">4.4</td><td class="kp">直线方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>对称式 $\frac{x-x_0}{l}=\frac{y-y_0}{m}=\frac{z-z_0}{n}$，方向向量 $\vec s=(l,m,n)$；两平面交线为一般式。
+<b>求直线 = 找一个点 + 一个方向向量</b>（方向向量常由两平面法向量叉乘得到）。</td></tr>
+
+<tr><td class="num">4.5</td><td class="kp">夹角与位置关系</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>面面角、线面角、线线角统一用"<b>法向量与方向向量</b>"算：$\cos\theta=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1||\vec n_2|}$。
+平行 $\iff$ 向量共线（叉乘为零）；垂直 $\iff$ 点乘为零。<br>
+<b>陷阱：</b>直线与平面的夹角是方向向量与法向量夹角的<b>余角</b>，公式里要用 $\sin$ 而不是 $\cos$。</td></tr>
+
+<tr><td class="num">4.6</td><td class="kp">距离公式</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>点到平面：$d=\dfrac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}$；<br>
+点到直线：$d=\dfrac{|\vec s\times\overrightarrow{M_0P}|}{|\vec s|}$。
+<b>陷阱：</b>平面方程必须化为标准形式再代公式，系数未归一化直接套会算错。</td></tr>
+
+<tr><td class="num">4.7</td><td class="kp">曲面方程（柱面、旋转曲面）</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★★</span></td>
+<td><b>柱面：</b>方程缺哪个变量，母线就平行哪个轴（$x^2+y^2=R^2$ 是母线平行 $z$ 轴的圆柱面）。<br>
+<b>旋转曲面：</b>$yOz$ 平面上的曲线 $f(y,z)=0$ 绕 $z$ 轴旋转 → $f(\pm\sqrt{x^2+y^2},\,z)=0$。
+口诀"<b>绕谁转，谁不变；另一个变量换成 $\pm\sqrt{\text{另两变量平方和}}$</b>"。<br>
+<b>二次曲面必须能默画：</b>椭球面、抛物面、双曲抛物面（马鞍面）、圆锥面、单/双叶双曲面。</td></tr>
+
+<tr><td class="num">4.8</td><td class="kp">空间曲线及其投影</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★</span></td>
+<td>一般式＝两曲面联立；参数式 $(x(t),y(t),z(t))$。<br>
+<b>投影到 $xOy$ 面：</b>从方程组中消去 $z$，得柱面方程，再与 $z=0$ 联立即为投影曲线。
+<b>陷阱：</b>投影曲线必须注明"在 $xOy$ 面上"（即附上 $z=0$），只写柱面方程是错的。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章与后续的接口（比本章本身更重要）：</b><br>
+① <b>第 5 章</b>的"曲面切平面法向量"＝ $\nabla F$；"曲线切线方向"＝ 两曲面法向量叉乘。<br>
+② <b>第 6 章</b>的曲线积分、曲面积分中"取上侧/外侧"的定向，本质是法向量的符号选择（$\cos\gamma$ 的正负）。<br>
+③ <b>第 7 章</b>的斯托克斯公式需要"右手法则"定向，与向量积方向一致。<br>
+换句话说：向量积算错方向，后面三道大题会连锁出错。<b>这一章的分数少，权重不低。</b>
+</div>

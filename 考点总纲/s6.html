@@ -1,0 +1,84 @@
+<h3 class="k1">第 5 章　多元函数微分学</h3>
+
+<p class="small">本章分值约 15 分，是<b>概念辨析（可微性）＋计算（链式法则、隐函数）＋极值应用</b>三块拼起来的。
+其中"可微 / 偏导存在 / 连续"三者的关系是数一选择题的<b>固定考点，几乎年年出现</b>。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">5.1</td><td class="kp">二元函数的概念与几何意义</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>定义域是平面点集；图像是空间曲面。定义域求解需联立所有约束（根号、对数、分母）。</td></tr>
+
+<tr><td class="num">5.2</td><td class="kp">二重极限与连续</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\lim\limits_{(x,y)\to(x_0,y_0)}f(x,y)=A$ 要求<b>沿任意路径</b>趋近都等于 $A$。<br>
+<b>判不存在的唯一实用方法：</b>取两条不同路径（常用 $y=kx$、$y=x^2$、$y=0$）得到不同极限值，即可断言不存在。
+<b>陷阱：</b>"沿所有直线趋近相等"仍<b>不能</b>证明极限存在（还有抛物线路径），这是概念题的标准陷阱。</td></tr>
+
+<tr><td class="num">5.3</td><td class="kp">偏导数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>对 $x$ 求偏导时把 $y$ 视为常数。<b>分界点处必须用定义：</b>$f_x(0,0)=\lim\limits_{\Delta x\to0}\frac{f(\Delta x,0)-f(0,0)}{\Delta x}$。
+<b>陷阱：</b>混合偏导 $f_{xy}$ 与 $f_{yx}$ 一般不等，相等的条件是"二阶偏导连续"。</td></tr>
+
+<tr><td class="num">5.4</td><td class="kp">全微分与可微性判定</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>可微定义：$\Delta z=A\Delta x+B\Delta y+o(\rho)$，$\rho=\sqrt{\Delta x^2+\Delta y^2}$，且 $A=f_x,B=f_y$。<br>
+<b>逻辑链（必须背下来）：</b><br>
+　偏导<b>连续</b> $\Rightarrow$ <b>可微</b> $\Rightarrow$ <b>偏导存在</b> 且 <b>连续</b>；<br>
+　但所有反向箭头<b>全部不成立</b>。<br>
+<b>反例必须能默写：</b>$f=\sqrt{x^2+y^2}$ 在原点连续、偏导不存在；$f=\frac{xy}{\sqrt{x^2+y^2}}$ 偏导存在但不可微；
+$f=\frac{xy}{x^2+y^2}$（原点补 0）偏导存在但不连续。<br>
+<b>判可微的标准做法：</b>验证 $\lim\limits_{\rho\to0}\dfrac{\Delta z-f_x\Delta x-f_y\Delta y}{\rho}=0$。</td></tr>
+
+<tr><td class="num">5.5</td><td class="kp">多元复合函数链式法则</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$z=f(u,v)$，$u=u(x,y)$，$v=v(x,y)$：
+$\dfrac{\partial z}{\partial x}=\dfrac{\partial f}{\partial u}\dfrac{\partial u}{\partial x}+\dfrac{\partial f}{\partial v}\dfrac{\partial v}{\partial x}$。<br>
+<b>画树状图定项数：</b>从 $z$ 到 $x$ 有几条路径就有几项相加，每条路径相乘。<br>
+<b>抽象函数二阶偏导是高频难点：</b>求 $f_1,f_2$ 的偏导时要注意 $f_1$ <b>仍是 $u,v$ 的函数</b>，必须再走一遍链式法则；
+记号 $f_{12}$ 与 $f_{21}$ 在二阶连续时可互换。</td></tr>
+
+<tr><td class="num">5.6</td><td class="kp">隐函数求导</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>由 $F(x,y,z)=0$ 确定 $z=z(x,y)$：$\dfrac{\partial z}{\partial x}=-\dfrac{F_x}{F_z}$，$\dfrac{\partial z}{\partial y}=-\dfrac{F_y}{F_z}$（$F_z\neq0$）。<br>
+<b>公式的记忆法：</b>"负号 + 分子换成本变量 + 分母是 $z$ 的偏导"。<br>
+<b>方程组情形用雅可比行列式：</b>$\dfrac{\partial u}{\partial x}=-\dfrac{\partial(F,G)}{\partial(x,v)}\Big/\dfrac{\partial(F,G)}{\partial(u,v)}$。
+<b>陷阱：</b>对 $x$ 求导时，$y$ 视为常数但 $z$ 是 $x,y$ 的函数，必须写成 $z_x$。</td></tr>
+
+<tr><td class="num">5.7</td><td class="kp">方向导数与梯度</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\dfrac{\partial f}{\partial \vec l}=f_x\cos\alpha+f_y\cos\beta+f_z\cos\gamma=\nabla f\cdot\vec e_l$，
+其中 $\vec e_l=(\cos\alpha,\cos\beta,\cos\gamma)$ 必须是<b>单位向量</b>。<br>
+$\mathrm{grad}\,f=(f_x,f_y,f_z)$。<b>三个结论：</b>①梯度方向是函数增长最快的方向；②沿梯度方向方向导数取最大值 $|\nabla f|$；
+③梯度与等值面（线）垂直。<br>
+<b>陷阱：</b>题目给的向量若不单位化，必须先除以模——这是本章最高频的计算错误。</td></tr>
+
+<tr><td class="num">5.8</td><td class="kp">空间曲线的切线与法平面</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>参数式 $(x(t),y(t),z(t))$：切向量 $\vec T=(x'(t_0),y'(t_0),z'(t_0))$；<br>
+一般式（两曲面交线）$\begin{cases}F=0\\G=0\end{cases}$：切向量 $\vec T=\vec n_F\times\vec n_G$。<br>
+切线：$\frac{x-x_0}{x'(t_0)}=\frac{y-y_0}{y'(t_0)}=\frac{z-z_0}{z'(t_0)}$；法平面用点法式。</td></tr>
+
+<tr><td class="num">5.9</td><td class="kp">曲面的切平面与法线</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>隐式 $F(x,y,z)=0$：法向量 $\vec n=(F_x,F_y,F_z)\big|_{P_0}$；<br>
+显式 $z=f(x,y)$：法向量 $\vec n=(f_x,f_y,-1)$。<br>
+切平面：$F_x(x-x_0)+F_y(y-y_0)+F_z(z-z_0)=0$；法线：$\frac{x-x_0}{F_x}=\frac{y-y_0}{F_y}=\frac{z-z_0}{F_z}$。<br>
+<b>常考综合：</b>求曲面上某点使切平面平行于给定平面（令 $\vec n$ 与给定法向量共线）。</td></tr>
+
+<tr><td class="num">5.10</td><td class="kp">无条件极值</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>必要：</b>极值点处 $f_x=f_y=0$（或偏导不存在）。<br>
+<b>充分（$AC-B^2$ 判别）：</b>令 $A=f_{xx},B=f_{xy},C=f_{yy}$ 在驻点处取值：<br>
+　$AC-B^2&gt;0$ 且有极值（$A&lt;0$ 极大，$A&gt;0$ 极小）；$AC-B^2&lt;0$ 无极值（鞍点）；$AC-B^2=0$ 失效，需另法。<br>
+<b>陷阱：</b>$AC-B^2=0$ 时不能下结论——这是固定考法。</td></tr>
+
+<tr><td class="num">5.11</td><td class="kp">条件极值与拉格朗日乘数法</td><td class="req">会·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>求 $f(x,y,z)$ 在约束 $\varphi=0$ 下的极值：令 $L=f+\lambda\varphi$，解
+$\begin{cases}L_x=0\\L_y=0\\L_z=0\\\varphi=0\end{cases}$。<br>
+<b>关键技巧（能省一半时间）：</b>解方程组时不要死解，先做比：由 $\frac{f_x}{f_y}=\frac{\varphi_x}{\varphi_y}$ 消去 $\lambda$。<br>
+<b>多个约束：</b>引入多个乘数 $\lambda,\mu$。<b>陷阱：</b>乘数法只给"可能点"，必须结合实际问题意义判定是最大还是最小（应用题通常只有一个候选，直接断言）。</td></tr>
+
+<tr><td class="num">5.12</td><td class="kp">最大值最小值与几何应用</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>有界闭区域上：比较<b>内部驻点</b>＋<b>边界上的最值</b>（边界通常化为一元问题或用拉格朗日）。<br>
+<b>几何应用高频题型：</b>求椭球面内接长方体的最大体积、求点到曲面的最短距离、求平面与坐标面围成的四面体体积最小。
+这类题的标准模型都是"目标函数 + 约束条件 → 拉格朗日"。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章的三条铁律：</b><br>
+① <b>可微 $\not\Leftarrow$ 偏导存在</b>——不要因为算出 $f_x,f_y$ 就断定可微。<br>
+② <b>方向导数里的方向向量必须先单位化</b>——不单位化直接代，答案必错。<br>
+③ <b>抽象函数二阶偏导要"再链一次"</b>——$f_1$ 是关于 $u,v$ 的函数，不是常数。
+</div>

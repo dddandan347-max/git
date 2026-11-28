@@ -1,0 +1,45 @@
+<h3 class="k3">第 2 章　一维随机变量及其分布</h3>
+
+<p class="small">本章是概率论的"坐标系"——后面所有内容（多维、数字特征、统计）都以这里的分布为标准构件。
+其中<b>正态分布</b>是重中之重（统计部分几乎全部建立在正态假设上）。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">2.1</td><td class="kp">随机变量与分布函数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$F(x)=P(X\le x)$。<b>四条性质：</b>①单调不减；②<b>右连续</b>；③$F(-\infty)=0$，$F(+\infty)=1$；④$P(a&lt;X\le b)=F(b)-F(a)$。<br>
+<b>陷阱（高频）：</b>$F(x)$ 表示的是 $X\le x$，所以 $P(X&lt;a)=F(a^-)$（带左极限），
+$P(a&lt;X\le b)=F(b)-F(a)$，<b>而 $P(a\le X\le b)=F(b)-F(a^-)$</b>。端点开闭在选择题里几乎是必设的坑。</td></tr>
+
+<tr><td class="num">2.2</td><td class="kp">离散型随机变量</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>分布律 $P(X=x_k)=p_k$，满足 $p_k\ge0$，$\sum p_k=1$。<br>
+<b>五种必掌握分布：</b><br>
+<b>0-1 分布</b> $B(1,p)$；<b>二项分布</b> $B(n,p)$：$P(X=k)=C_n^kp^kq^{n-k}$；<br>
+<b>几何分布</b> $G(p)$：$P(X=k)=q^{k-1}p$（首次成功所需次数，<b>无记忆性</b>）；<br>
+<b>超几何分布</b>（不放回抽样）；<b>泊松分布</b> $P(\lambda)$：$P(X=k)=\frac{\lambda^k}{k!}e^{-\lambda}$。<br>
+<b>泊松定理：</b>$n$ 很大、$p$ 很小、$np\to\lambda$ 时，二项分布可用泊松分布近似（取 $\lambda=np$）。</td></tr>
+
+<tr><td class="num">2.3</td><td class="kp">连续型随机变量与密度</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\int_{-\infty}^{x}f(t)dt=F(x)$，满足 $f(x)\ge0$，$\int_{-\infty}^{+\infty}f(x)dx=1$。<br>
+<b>关键结论：</b>连续型随机变量在<b>任一点</b>的概率为 $0$，即 $P(X=a)=0$，故 $P(a&lt;X&lt;b)=P(a\le X\le b)$（端点开闭无所谓）。<br>
+<b>陷阱：</b>①<b>$f(x)$ 不是概率</b>，可以大于 1（只要积分为 1）；②$f(x)$ 在个别点的值不影响分布（可改）。</td></tr>
+
+<tr><td class="num">2.4</td><td class="kp">三种必掌握连续分布</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>均匀分布</b> $U(a,b)$：$f=\frac{1}{b-a}$（$a&lt;x&lt;b$），概率＝长度比。<br>
+<b>指数分布</b> $E(\lambda)$：$f=\lambda e^{-\lambda x}$（$x&gt;0$），$F=1-e^{-\lambda x}$。<b>无记忆性：</b>$P(X&gt;s+t\mid X&gt;s)=P(X&gt;t)$——
+这一条几乎每年考。<br>
+<b>正态分布</b> $N(\mu,\sigma^2)$：$f=\frac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$。<br>
+　<b>标准化：</b>$Z=\frac{X-\mu}{\sigma}\sim N(0,1)$，$P(X\le a)=\Phi\!\left(\frac{a-\mu}{\sigma}\right)$。<br>
+　<b>对称性：</b>$\Phi(-x)=1-\Phi(x)$；$P(|X-\mu|&lt;\sigma)=0.6826$，$&lt;2\sigma$ 为 $0.9544$，$&lt;3\sigma$ 为 $0.9974$。</td></tr>
+
+<tr><td class="num">2.5</td><td class="kp">随机变量函数的分布</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>通用方法（分布函数法，永远可用）：</b>先求 $F_Y(y)=P(g(X)\le y)$，把不等式解成 $X$ 的范围，再用 $F_X$ 表示，最后求导得 $f_Y$。<br>
+<b>公式法（仅当 $g$ 严格单调可导时）：</b>$f_Y(y)=f_X[h(y)]\cdot|h'(y)|$，$h$ 为 $g$ 的反函数。<b>绝对值不能丢。</b><br>
+<b>高频结论：</b>$X\sim N(\mu,\sigma^2)$ 时 $aX+b\sim N(a\mu+b,a^2\sigma^2)$；$X\sim U(0,1)$ 时 $-\ln X\sim E(1)$。<br>
+<b>陷阱：</b>$g$ 非单调时（如 $Y=X^2$）必须用分布函数法并<b>分段</b>，直接套公式必错。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章的"记忆锚点"：把五种离散＋三种连续共八个分布的"参数、期望、方差、可加性"做成一张卡片背下来。</b><br>
+第 4 章数字特征、第 6 章抽样分布、第 7 章区间估计都会反复用到这张卡片。它值 5 分左右，花的记忆成本极低。
+</div>

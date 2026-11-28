@@ -1,0 +1,53 @@
+<h3 class="k1">第 6 章　多元函数积分学</h3>
+
+<p class="small"><b>这是数学一的分水岭。</b>本章分值约 20—25 分，几乎每年一道解答题（重积分或曲线曲面积分）＋选择填空若干。
+数二不考曲线曲面积分，这正是数一最难的地方，也是拉开差距的主要战场。建议本章至少读两遍。</p>
+
+<h4>6.1　重积分（二重、三重）</h4>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.1</td><td class="kp">二重积分的概念与性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>几何意义：曲顶柱体体积（$f\ge0$ 时）。性质：线性、区域可加、保序、中值定理 $\iint_D f\,d\sigma=f(\xi,\eta)\cdot S_D$。<br>
+<b>陷阱：</b>$\iint_D 1\,d\sigma=S_D$（面积）——这个"用面积反推"的技巧在化简时极有用。</td></tr>
+
+<tr><td class="num">6.2</td><td class="kp">直角坐标下二重积分</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>X 型区域</b>（先 $y$ 后 $x$）：$\int_a^b dx\int_{y_1(x)}^{y_2(x)}f\,dy$；<b>Y 型</b>反之。<br>
+<b>核心动作是定限：</b>画出区域草图 → 判断是 X 型、Y 型还是必须分割 → 穿线定内限（含变量），投影定外限（常数）。<br>
+<b>交换积分次序</b>是必考技能：当内层积不出（如 $\int e^{x^2}dx$、$\int\frac{\sin x}{x}dx$）时，换序是唯一出路。</td></tr>
+
+<tr><td class="num">6.3</td><td class="kp">极坐标下二重积分</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$x=r\cos\theta,\ y=r\sin\theta$，<b>$d\sigma=r\,dr\,d\theta$（这个 $r$ 绝不能漏）</b>。<br>
+<b>用极坐标的三个信号：</b>①区域含 $x^2+y^2$（圆、扇形、环）；②被积函数含 $x^2+y^2$；③被积函数形如 $f\!\left(\frac yx\right)$。<br>
+<b>陷阱：</b>圆心不在原点的圆（如 $x^2+y^2\le2x$）需写成 $r\le2\cos\theta$，$\theta$ 范围是 $[-\frac\pi2,\frac\pi2]$——极角范围随圆心偏移而变，是最易错处。</td></tr>
+
+<tr><td class="num">6.4</td><td class="kp">对称性简化</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>关于 $x$ 轴对称：</b>若 $f(x,-y)=-f(x,y)$，则积分为 $0$；若 $f$ 关于 $y$ 为偶，则为 $2\iint_{D_{上}}$。<br>
+<b>关于 $y=x$ 对称：</b>$\iint_D f(x,y)d\sigma=\iint_D f(y,x)d\sigma$（"轮换对称性"）——这是化简 $x+y$ 型被积函数的利器。<br>
+<b>陷阱：</b>用对称性前<b>必须先验证区域本身的对称性</b>，区域不对称时套用必错。</td></tr>
+
+<tr><td class="num">6.5</td><td class="kp">三重积分：投影法与截面法</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>投影法（先一后二）：</b>$\iiint_\Omega f\,dV=\iint_{D_{xy}}d\sigma\int_{z_1}^{z_2}f\,dz$，适合"上下曲面明确"。<br>
+<b>截面法（先二后一）：</b>$\int_{c}^{d}dz\iint_{D_z}f\,d\sigma$，适合"截面形状规则且被积函数只含 $z$"。<br>
+<b>选法依据：</b>看被积函数与区域的"哪个方向更简单"，不是看习惯。</td></tr>
+
+<tr><td class="num">6.6</td><td class="kp">柱面坐标与球面坐标</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>柱面坐标：</b>$dV=r\,dr\,d\theta\,dz$，适合"绕 $z$ 轴的旋转体"（含 $x^2+y^2$ 但 $z$ 简单）。<br>
+<b>球面坐标：</b>$x=\rho\sin\varphi\cos\theta,\ y=\rho\sin\varphi\sin\theta,\ z=\rho\cos\varphi$，
+<b>$dV=\rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta$</b>，$\varphi\in[0,\pi]$（极角，从 $z$ 轴正向量起），$\theta\in[0,2\pi]$。<br>
+<b>适用信号：</b>区域是球、锥、球壳，或被积函数含 $x^2+y^2+z^2$。<br>
+<b>陷阱：</b>$\sin\varphi$ 漏写、$\varphi$ 与 $\theta$ 的范围写反（把 $\varphi$ 当成"经度"）——两个错误都极其常见。</td></tr>
+
+<tr><td class="num">6.7</td><td class="kp">重积分的应用</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>体积 $\iiint 1\,dV$；曲面面积 $S=\iint_D\sqrt{1+z_x^2+z_y^2}\,d\sigma$；质量 $\iiint\rho\,dV$；
+质心 $\bar z=\frac{\iiint z\rho\,dV}{\iiint\rho\,dV}$；转动惯量 $I_z=\iiint(x^2+y^2)\rho\,dV$。<br>
+<b>通用模型：</b>取微元 → 写出微元贡献 → 积分。所有应用题都是这一条。</td></tr>
+</table>
+
+<div class="tip">
+<b>重积分的"定限三步法"（背下来能省大量时间）：</b><br>
+<b>①</b> 画区域图（哪怕很粗糙，必须画）；<b>②</b> 选坐标系（看到 $x^2+y^2$ 就想极坐标/柱坐标，看到 $x^2+y^2+z^2$ 就想球坐标）；
+<b>③</b> 定限——"穿过区域的线，进点出点给内限（含变量），投影范围给外限（常数）"。<br>
+定限错了，后面算得再准也是零分。所以本章的时间应该大量花在"画图和定限"上，而不是花在积分技巧上。
+</div>

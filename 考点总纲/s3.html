@@ -1,0 +1,97 @@
+<h3 class="k1">第 2 章　一元函数微分学</h3>
+
+<p class="small">本章分值约 15—20 分，是<b>导数定义与中值定理</b>两条主线的战场。选择题爱考"可导 vs 连续 vs 可微"的关系，解答题爱考罗尔定理构造函数。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">2.1</td><td class="kp">导数定义</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f'(x_0)=\lim\limits_{\Delta x\to0}\dfrac{f(x_0+\Delta x)-f(x_0)}{\Delta x}$。
+<b>最常考：</b>给出 $\lim\frac{f(x_0+a h)-f(x_0+b h)}{h}$ 求 $f'(x_0)$——注意分子必须是"同一点增量之差的比"，系数为 $(a-b)f'(x_0)$。
+<b>陷阱：</b>极限存在 $\neq$ 该点可导（分母必须与分子中的增量严格对应同一变量的同一增量）。</td></tr>
+
+<tr><td class="num">2.2</td><td class="kp">左右导数与可导充分必要条件</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>可导 $\iff$ 左导数与右导数存在且相等。分段函数分界点求导<b>必须用定义</b>，不能直接求导后代入。
+<b>典型：</b>$f(x)=|x|$ 在 $0$ 处左导 $-1$、右导 $1$，不可导；$f(x)=x|x|$ 在 $0$ 处可导且 $f'(0)=0$。</td></tr>
+
+<tr><td class="num">2.3</td><td class="kp">可导与连续的关系</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>可导 $\Rightarrow$ 连续，反之不成立</b>（$y=|x|$ 在 $0$ 处）。这是年度必考的成对概念。
+<b>陷阱变形：</b>"连续且左右导数存在"仍不一定可导（跳跃）；"$|f(x)|$ 可导"推不出 $f(x)$ 可导（反例 $f=|x|$ 的变体）。</td></tr>
+
+<tr><td class="num">2.4</td><td class="kp">求导法则与基本公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>四则法则＋复合函数链式法则（"由外向内，逐层乘"）＋基本初等函数导数表。<b>这是本书最基础也最不该失分的一格。</b>
+<b>必记：</b>$(\tan x)'=\sec^2x$，$(\cot x)'=-\csc^2x$，$(\sec x)'=\sec x\tan x$，$(\arcsin x)'=\frac{1}{\sqrt{1-x^2}}$，$(\arctan x)'=\frac{1}{1+x^2}$。</td></tr>
+
+<tr><td class="num">2.5</td><td class="kp">隐函数求导</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>对方程两边同时对 $x$ 求导，把 $y$ 视为 $x$ 的函数（$y'$ 乘出来），再解出 $y'$。
+<b>技巧：</b>求某点导数值时，先把该点坐标代入再解，比整理出 $y'$ 的表达式再代快得多。</td></tr>
+
+<tr><td class="num">2.6</td><td class="kp">参数方程求导</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\dfrac{dy}{dx}=\dfrac{y'(t)}{x'(t)}$；二阶 $\dfrac{d^2y}{dx^2}=\dfrac{d}{dt}\!\left(\dfrac{y'(t)}{x'(t)}\right)\Big/ x'(t)$。
+<b>陷阱（最高频）：</b>二阶导<b>不能</b>直接对 $\frac{y'}{x'}$ 再除以 $x'$ 的导数——必须先对 $t$ 求导再除一次 $x'(t)$。这一处每年都有人错。</td></tr>
+
+<tr><td class="num">2.7</td><td class="kp">反函数求导</td><td class="req">会</td><td class="frq"><span class="star">★★</span></td>
+<td>$[f^{-1}(y)]'=\dfrac{1}{f'(x)}$，其中 $y=f(x)$。常与"$f'(x)\neq0$"的条件一起考。</td></tr>
+
+<tr><td class="num">2.8</td><td class="kp">对数求导法</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>适用两类：<b>幂指函数</b> $u(x)^{v(x)}$、<b>多因子连乘除</b>。做法：两边取 $\ln$ 再求导。
+也可直接用 $u^v=e^{v\ln u}$ 求导，两者等价。</td></tr>
+
+<tr><td class="num">2.9</td><td class="kp">高阶导数</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>常考两种：①归纳出通项（如 $(\sin x)^{(n)}=\sin(x+\frac{n\pi}{2})$，$(e^{ax})^{(n)}=a^ne^{ax}$，$\left(\frac{1}{x+a}\right)^{(n)}=\frac{(-1)^nn!}{(x+a)^{n+1}}$）；
+②用莱布尼茨公式 $(uv)^{(n)}=\sum C_n^k u^{(k)}v^{(n-k)}$ 求 $x^2e^x$ 型的高阶导。</td></tr>
+
+<tr><td class="num">2.10</td><td class="kp">微分概念与形式不变性</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$dy=f'(x)dx$。<b>可微 $\iff$ 可导</b>（一元函数特有，多元函数不成立！）。
+用微分做近似：$f(x_0+\Delta x)\approx f(x_0)+f'(x_0)\Delta x$。
+<b>陷阱：</b>概念题常把一元的"可微＝可导"错误地迁移到多元，这是数一选择题的经典设伏。</td></tr>
+
+<tr><td class="num">2.11</td><td class="kp">罗尔定理</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>三个条件缺一不可：</b>闭区间连续、开区间可导、两端点函数值相等 $\Rightarrow$ 存在 $\xi$ 使 $f'(\xi)=0$。<br>
+<b>证明题的标准构造法（必须形成条件反射）：</b>要证"存在 $\xi$ 使含 $f(\xi),f'(\xi)$ 的式子成立"，
+就把式子往 $\big[\,\cdot\,\big]'=0$ 的形式凑，凑出的括号内函数就是辅助函数 $F$。
+例：证 $f'(\xi)+f(\xi)=0$ → 取 $F(x)=e^xf(x)$；证 $f'(\xi)-\lambda f(\xi)=0$ → 取 $F=e^{-\lambda x}f$。</td></tr>
+
+<tr><td class="num">2.12</td><td class="kp">拉格朗日中值定理</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f(b)-f(a)=f'(\xi)(b-a)$，$\xi\in(a,b)$。<br>
+<b>三个高频用途：</b>①证明不等式（把 $f(b)-f(a)$ 换成 $f'(\xi)(b-a)$ 再放缩）；
+②证明"存在 $\xi$ 使 $f'(\xi)=k$"（化为 $\frac{f(b)-f(a)}{b-a}=k$）；
+③估计函数增量上界。<b>陷阱：</b>$\xi$ 的具体位置不可知，只能估计范围，不能求值。</td></tr>
+
+<tr><td class="num">2.13</td><td class="kp">柯西中值定理</td><td class="req">了解·会用</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\dfrac{f(b)-f(a)}{g(b)-g(a)}=\dfrac{f'(\xi)}{g'(\xi)}$。<b>使用信号：</b>结论中同时出现两个函数的增量之比，
+或需要证"两个 $\xi$ 的函数值相等"。<b>条件：</b>$g'(x)\neq0$。</td></tr>
+
+<tr><td class="num">2.14</td><td class="kp">泰勒定理</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>带拉格朗日余项：$f(x)=\sum\limits_{k=0}^{n}\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-x_0)^{n+1}$。<br>
+<b>三大用途：</b>求极限（加减型）、证明不等式（展开到合适阶数后比较余项符号）、证明中值命题（在极值点或中点展开）。
+<b>选择展开阶数的原则：</b>展开到"恰好能抵消低阶项、保留第一个非零项"为止。</td></tr>
+
+<tr><td class="num">2.15</td><td class="kp">单调性与极值</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f'&gt;0$ 增、$f'&lt;0$ 减。<b>极值第一充分条件：</b>$f'$ 在 $x_0$ 两侧变号（左正右负为极大）。
+<b>第二充分条件：</b>$f'(x_0)=0$ 且 $f''(x_0)\neq0$（$f''&lt;0$ 极大）。
+<b>陷阱：</b>$f'(x_0)=0$ 只是驻点，不一定是极值点（如 $x^3$ 在 $0$ 处）；极值点也未必是驻点（如 $|x|$ 在 $0$ 处）。</td></tr>
+
+<tr><td class="num">2.16</td><td class="kp">凹凸性与拐点</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$f''&gt;0$ 为凹（下凸、开口向上），$f''&lt;0$ 为凸。拐点要求<b>凹凸性改变</b>，且 $f''(x_0)=0$ 或不存在。
+<b>陷阱：</b>$f''(x_0)=0$ 不一定是拐点（$x^4$ 在 $0$ 处）；拐点是曲线上的点，要写成坐标 $(x_0,f(x_0))$ 而不是单独的 $x_0$。</td></tr>
+
+<tr><td class="num">2.17</td><td class="kp">最值与应用题</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>闭区间：比较驻点、不可导点、端点的函数值。实际问题：先建目标函数并<b>写出定义域</b>，再求导。
+<b>陷阱：</b>应用题忘写定义域是最常见的扣分点；若驻点唯一且问题本身有最优解，可直接断言该驻点为最值点。</td></tr>
+
+<tr><td class="num">2.18</td><td class="kp">方程的根（零点个数）</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>标准三步：<b>①</b>令 $F(x)=$ 原式，求 $F'$ 得单调区间；<b>②</b>在每个单调区间上用零点定理判存在（算端点值符号）；
+<b>③</b>由单调性保证唯一。或用"$f(x)=g(x)$ 的根的个数 $=$ 两曲线交点个数"转化为图像问题。</td></tr>
+
+<tr><td class="num">2.19</td><td class="kp">曲率与曲率半径</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td><b>数一专属。</b>直角坐标：$\kappa=\dfrac{|y''|}{(1+y'^2)^{3/2}}$；参数方程：$\kappa=\dfrac{|x'y''-y'x''|}{(x'^2+y'^2)^{3/2}}$。
+曲率半径 $R=1/\kappa$。<b>常考：</b>求曲线上某点处的曲率圆方程（圆心在法线上，距该点 $R$）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章最容易踩的三个坑：</b><br>
+① <b>参数方程二阶导</b>——忘记再除一次 $x'(t)$，直接对 $y'/x'$ 求导。<br>
+② <b>可导 $\Rightarrow$ 连续，但连续 $\not\Rightarrow$ 可导</b>——反向推理是选择题的标准陷阱。<br>
+③ <b>罗尔定理三条件</b>——写证明时漏验"闭区间连续 / 开区间可导 / 端点等值"中任一条，直接扣分。
+</div>

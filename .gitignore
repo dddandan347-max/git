@@ -1,0 +1,18 @@
+# OS & editor / tool metadata
+.DS_Store
+Thumbs.db
+.workbuddy/
+__pycache__/
+*.py[cod]
+
+# Large PDFs (>100MB GitHub limit)
+25李艳芳《900题》解析册（数一）.pdf
+25李艳芳《900题》试题册（数一）.pdf
+27大雪深埋强化讲义书.pdf
+27张宇《概率9讲》强化.pdf
+27张宇《线代9讲》强化.pdf
+27张宇《高数18讲》强化.pdf
+27张宇基础30讲线代.pdf
+27张宇基础30讲高数.pdf
+（09-23）李艳芳真题数学一.pdf
+2025/25最新李艳芳数学一真题及答案解析.pdf

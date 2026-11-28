@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>考研数学（一）考点总纲</title>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         tags: 'none',
+         packages: {'[+]': ['ams','boldsymbol','textmacros','noerrors','color','html']} },
+  svg: { fontCache: 'local', scale: 1.0 },
+  options: { enableMenu: false },
+  startup: { typeset: true }
+};
+</script>
+<script src="assets/tex-svg-full.js" id="MathJax-script"></script>
+<style>
+  @page { size: A4; margin: 14mm 12mm; }
+  body { font-family: "Times New Roman","SimSun","Microsoft YaHei",serif;
+         font-size: 10.2pt; line-height: 1.6; color:#1a1a1a; margin:0; }
+  h1 { font-size: 21pt; text-align:center; margin:0 0 4px; letter-spacing:2px; color:#12355b; }
+  h2 { font-size: 13.4pt; color:#12355b; border-left:4px solid #1e5aa8; padding-left:8px;
+       margin:17px 0 7px; }
+  h3 { font-size: 11.2pt; color:#1e5aa8; margin:12px 0 5px; }
+  h4 { font-size: 10.4pt; color:#234; margin:9px 0 4px; }
+  p  { margin:5px 0; text-align:justify; }
+  ul, ol { margin:4px 0 6px; padding-left:20px; }
+  li { margin:2px 0; }
+  table { width:100%; border-collapse:collapse; font-size:8.8pt; margin:6px 0 11px; line-height:1.45; }
+  th { background:#e8f0fa; color:#12355b; font-weight:bold; border:0.5px solid #b9cbe0;
+       padding:4px 4px; text-align:left; }
+  td { border:0.5px solid #cfdae8; padding:3px 4px; vertical-align:top; }
+  tr:nth-child(even) td { background:#fafcff; }
+  .cov { text-align:center; margin-top:14mm; }
+  .cov .sub { font-size:12pt; color:#456; letter-spacing:1px; }
+  .cov .line { width:110mm; height:2px; background:#1e5aa8; margin:10px auto 14px; }
+  .box { border:0.8px solid #b9cbe0; background:#f7fafd; padding:8px 11px; margin:9px 0; border-radius:3px; }
+  .warn { border-left:4px solid #c0392b; background:#fdf6f5; padding:7px 10px; margin:8px 0; }
+  .tip  { border-left:4px solid #2e8b57; background:#f5fbf7; padding:7px 10px; margin:8px 0; }
+  .star { color:#c0392b; letter-spacing:-0.5px; font-size:9.2pt; }
+  .n    { color:#888; }
+  .num  { width:5%; text-align:center; color:#7a8a9a; }
+  .kp   { width:16%; font-weight:bold; color:#12355b; }
+  .req  { width:7%; text-align:center; }
+  .frq  { width:9%; text-align:center; white-space:nowrap; }
+  .pt   { width:63%; }
+  .k1 { color:#1e5aa8; } .k2 { color:#1a7a4a; } .k3 { color:#b8541a; }
+  .legend { font-size:9pt; color:#556; margin:6px 0 10px; }
+  .pb { page-break-before: always; }
+  h2, h3, h4 { page-break-after: avoid; }
+  tr, .box, .warn, .tip { page-break-inside: avoid; }
+  p, li { orphans:2; widows:2; }
+  .small { font-size:9.2pt; color:#556; }
+  .sm-t td, .sm-t th { padding:2.5px 4px; }
+</style>
+</head>
+<body>
+
+<div class="cov">
+  <h1>考研数学（一）考点总纲</h1>
+  <div class="line"></div>
+  <div class="sub">高等数学 · 线性代数 · 概率论与数理统计</div>
+  <div class="sub" style="font-size:10.5pt;color:#789;margin-top:6px">
+    按现行考试大纲逐条梳理 ｜ 要求等级 · 命题频率 · 关键结论 · 常见陷阱
+  </div>
+</div>
+
+<h2 style="margin-top:12mm">〇、这份总纲怎么用</h2>
+
+<p>这不是一份"知识清单汇编"，而是一份<strong>取舍表</strong>。考研数学一的知识点总量远超 180 分钟能考的范围，
+真正的差距不在"知不知道这个公式"，而在<strong>知不知道它值多少分、用什么形式考、以及自己会不会在这一步上翻车</strong>。
+所以每个考点我都给了四个坐标：</p>
+
+<table class="sm-t">
+<tr><th style="width:14%">标注项</th><th style="width:24%">含义</th><th>怎么用</th></tr>
+<tr><td class="kp">要求等级</td><td>了解 / 理解 / 掌握 / 会<br>（严格照抄大纲用词，不是估计）</td>
+<td><b>了解</b>＝能认出、会算，不必深究原理；<b>理解</b>＝要能说清产生背景与几何/概率意义，常出概念辨析选择题；<b>掌握</b>＝必须能独立完整推导与计算；<b>会</b>＝要能动手解出具体题目。看"了解"的地方别花时间，看"掌握"的地方必须能手推。</td></tr>
+<tr><td class="kp">命题频率</td><td>★～★★★★★<br>近十五年真题实际分布</td>
+<td>★★★★★ 是"几乎年年见、且能连着考"的骨架题，必须做到<b>条件反射级的熟练</b>；★★ 及以下只在押题阶段扫一眼。复习时间永远不够，频率就是分配依据。</td></tr>
+<tr><td class="kp">命题落点</td><td>该考点在卷面上的<br>真实出现方式</td>
+<td>这是最重要的一列。同一个定理，选择题考"条件"、解答题考"构造"。看清它出现的位置，才知道该练到什么程度。</td></tr>
+<tr><td class="kp">陷阱</td><td>高频失分点的具体形式</td>
+<td>把每一条都当成"我上次就是这么错的"来读。数学的失分高度集中在几十个固定模式上，不是随机的。</td></tr>
+</table>
+
+<div class="tip">
+<b>一条使用建议（也是我给自己的规矩）：</b>第一遍不要顺着读。先看第五章"数一专属考点清单"确认自己没漏章节，
+再看第六章"命题频率矩阵"排优先级，然后<strong>倒着回到薄弱章节</strong>去读那一章的表格。
+顺序读一遍的收益，远低于带着"我哪块最虚"的问题去查。
+</div>
+
+<h3>关于本纲的边界（必须先说清）</h3>
+<ul>
+<li><b>只覆盖数学（一）。</b>数二、数三的差异（如数二不考概率、不考级数；数三考经济应用）不在本文范围内，混用会直接错判重点。</li>
+<li><b>只列考点，不替代计算训练。</b>看懂了"掌握换元积分法"不等于会做换元。本文的作用是让你知道<em>该练什么、练到什么程度</em>，练本身要在稿纸上完成。</li>
+<li><b>频率是统计概念不是承诺。</b>★★★★★ 表示"出现概率高"，不表示"今年必考"；反过来，★★★★★ 的考点即使今年不考，明年大概率还在。</li>
+<li><b>不含超纲内容。</b>凡是超出大纲的工具（如第二类换元中大纲未列的特殊代换、Γ 函数与 B 函数、双曲函数、Raabe 判别法、华里士公式等）已剔除。用超纲工具做出的解答，阅卷时不给分甚至扣分，风险不值得。</li>
+</ul>

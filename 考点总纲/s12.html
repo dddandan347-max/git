@@ -1,0 +1,84 @@
+<h3 class="k2">第 3 章　向量</h3>
+
+<p class="small"><b>本章是整条线代链上最关键的一环</b>——它把"矩阵"和"方程组"连接起来。
+几乎所有线代解答题的本质都是"讨论向量组的线性相关性"。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">3.1</td><td class="kp">线性组合与线性表示</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\beta$ 可由 $\alpha_1,\dots,\alpha_s$ 线性表示 $\iff$ 方程组 $(\alpha_1\cdots\alpha_s)x=\beta$ 有解
+$\iff$ <b>$r(\alpha_1,\dots,\alpha_s)=r(\alpha_1,\dots,\alpha_s,\beta)$</b>（增广后秩不变）。<br>
+<b>这是把"表示问题"翻译成"秩的比较"的标准动作，必须条件反射。</b></td></tr>
+
+<tr><td class="num">3.2</td><td class="kp">线性相关与线性无关</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>定义：</b>存在不全为零的 $k_1,\dots,k_s$ 使 $k_1\alpha_1+\cdots+k_s\alpha_s=0$ 则相关；只有全零解则无关。<br>
+<b>四个必背判据：</b><br>
+① $\alpha_1,\dots,\alpha_s$ 线性无关 $\iff$ $r=s$（向量个数）；<br>
+② <b>$s&gt;n$（个数超过维数）时必线性相关</b>；<br>
+③ 含零向量的向量组必相关；<br>
+④ 部分相关 ⇒ 整体相关；整体无关 ⇒ 部分无关（<b>方向不能反</b>）。<br>
+<b>高频结论：</b>"无关组接上一个向量后变相关" $\Rightarrow$ 该向量可由原组<b>唯一</b>线性表示。</td></tr>
+
+<tr><td class="num">3.3</td><td class="kp">极大线性无关组与秩</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>极大无关组：本身无关，再加任一向量就相关。其含向量个数＝向量组的秩。<br>
+<b>求法：</b>把向量组作<b>列</b>拼成矩阵 → 初等行变换化行阶梯形 → 主元所在列对应的原向量即极大无关组。<br>
+<b>陷阱：</b>极大无关组不唯一，但<b>秩唯一</b>；用行变换后得到的阶梯形向量直接当答案（是错的，必须回到原向量）。</td></tr>
+
+<tr><td class="num">3.4</td><td class="kp">向量组等价</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>两向量组可互相线性表示则等价。判据：$r(\mathrm{I})=r(\mathrm{II})=r(\mathrm{I},\mathrm{II})$。<br>
+<b>陷阱：</b>等价 $\Rightarrow$ 秩相等，但<b>秩相等 $\not\Rightarrow$ 等价</b>（还需能互相表示）。</td></tr>
+
+<tr><td class="num">3.5</td><td class="kp">向量空间、基与坐标</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>$n$ 维向量空间的基＝极大无关组；维数＝秩；坐标＝在该基下的表示系数。<br>
+<b>子空间：</b>对加法和数乘封闭的非空子集（如齐次方程组的解空间，维数 $=n-r(A)$）。</td></tr>
+
+<tr><td class="num">3.6</td><td class="kp">基变换与过渡矩阵</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★</span></td>
+<td>$(\beta_1,\dots,\beta_n)=(\alpha_1,\dots,\alpha_n)C$，$C$ 为过渡矩阵（由 $\beta$ 在 $\alpha$ 下的坐标作列拼成）。<br>
+坐标变换：$x=Cx'$（<b>坐标的变换与基的变换"反向"</b>，这是最容易搞混的一点）。<br>
+<b>性质：</b>过渡矩阵必可逆。</td></tr>
+
+<tr><td class="num">3.7</td><td class="kp">内积与施密特正交化</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$(\alpha,\beta)=\alpha^T\beta=\sum a_ib_i$；$|\alpha|=\sqrt{(\alpha,\alpha)}$；正交 $\iff$ 内积为 $0$。<br>
+<b>施密特正交化（必须会手算）：</b>
+$\beta_1=\alpha_1$；$\beta_2=\alpha_2-\dfrac{(\alpha_2,\beta_1)}{(\beta_1,\beta_1)}\beta_1$；
+$\beta_3=\alpha_3-\dfrac{(\alpha_3,\beta_1)}{(\beta_1,\beta_1)}\beta_1-\dfrac{(\alpha_3,\beta_2)}{(\beta_2,\beta_2)}\beta_2$，…，最后各自单位化。<br>
+<b>用途：</b>主要服务于第 6 章"用正交变换化二次型为标准形"。</td></tr>
+
+<tr><td class="num">3.8</td><td class="kp">正交矩阵</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$Q^TQ=E$，即 $Q^{-1}=Q^T$。<b>三个性质：</b>①$|Q|=\pm1$；②$Q$ 的列（行）向量组是规范正交基；
+③正交变换保持向量长度与内积不变（几何上是旋转/反射，不改变图形形状）。</td></tr>
+</table>
+
+<h3 class="k2">第 4 章　线性方程组</h3>
+
+<p class="small"><b>这是线代解答题的必考题位</b>（几乎每年一道 12 分）。核心只有一句：
+<b>把"解的情况"全部翻译成"秩的比较"。</b></p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">4.1</td><td class="kp">克拉默法则</td><td class="req">会用</td><td class="frq"><span class="star">★★</span></td>
+<td>当 $|A|\neq0$ 时，$Ax=b$ 有唯一解 $x_i=\dfrac{|A_i|}{|A|}$（$A_i$ 为第 $i$ 列换成 $b$）。<br>
+<b>陷阱：</b>只适用"方程个数＝未知数个数且系数行列式非零"；推论"齐次方程组 $|A|\neq0$ 时只有零解"更常用。</td></tr>
+
+<tr><td class="num">4.2</td><td class="kp">齐次方程组 $Ax=0$</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必有零解；有非零解 $\iff r(A)&lt;n$</b>（$n$ 为未知数个数）。<br>
+<b>基础解系</b>含 $n-r(A)$ 个线性无关的解向量，通解为它们的任意线性组合。<br>
+<b>求法：</b>化行最简形 → 主元变量用自由变量表示 → 自由变量依次取 $(1,0,\dots),(0,1,\dots)$ 得基础解系。<br>
+<b>陷阱：</b>基础解系的个数是 $n-r$，不是 $r$，也不是 $n$。</td></tr>
+
+<tr><td class="num">4.3</td><td class="kp">非齐次方程组 $Ax=b$</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>有解判据：</b>$r(A)=r(A\mid b)$（否则无解）。<br>
+<b>三种情形：</b>①$r(A)=r(A\mid b)=n$ → 唯一解；②$r(A)=r(A\mid b)&lt;n$ → 无穷多解；③$r(A)&lt;r(A\mid b)$ → 无解。<br>
+<b>通解结构：</b>$x=\eta^*+k_1\xi_1+\cdots+k_{n-r}\xi_{n-r}$（一个特解 ＋ 齐次通解）。<br>
+<b>常考讨论题：</b>含参数 $\lambda$ 的方程组，问 $\lambda$ 取何值时有唯一解/无穷多解/无解——<b>标准做法是化行阶梯形后按主元讨论，不要用行列式硬算</b>（行列式只能判唯一解）。</td></tr>
+
+<tr><td class="num">4.4</td><td class="kp">解的性质与结构</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>齐次解的线性组合仍是解；非齐次两解之差是齐次解；非齐次解＋齐次解仍是非齐次解。<br>
+<b>高频题型：</b>给出 $Ax=b$ 的几个特解，求通解——用"差"造齐次解，再验证线性无关性，最后拼成通解。</td></tr>
+
+<tr><td class="num">4.5</td><td class="kp">解空间</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>齐次方程组的全体解构成 $\mathbb{R}^n$ 的子空间，维数 $=n-r(A)$，基础解系即其一组基。<br>
+<b>结论：</b>$r(A)+r(B)\le n$ 型不等式常与解空间维数挂钩（$B$ 的列向量都是 $Ax=0$ 的解）。</td></tr>
+</table>

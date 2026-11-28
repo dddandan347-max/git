@@ -1,0 +1,80 @@
+<h4 style="margin-top:14px">6.2　曲线积分与曲面积分（数一专属，压轴常客）</h4>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.8</td><td class="kp">第一类曲线积分（对弧长）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>记 $\int_L f(x,y)\,ds$，<b>与方向无关</b>（$ds&gt;0$）。计算：参数化后
+$ds=\sqrt{x'^2(t)+y'^2(t)}\,dt$；极坐标 $ds=\sqrt{r^2+r'^2}\,d\theta$。<br>
+<b>陷阱：</b>第一类曲线积分换元后<b>下限必须小于上限</b>，因为 $ds$ 恒正——把上下限写反是本章最常见失分。</td></tr>
+
+<tr><td class="num">6.9</td><td class="kp">第二类曲线积分（对坐标）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>记 $\int_L P\,dx+Q\,dy$，<b>与方向有关</b>（反向变号）。计算：参数化后代入 $dx=x'(t)dt,\ dy=y'(t)dt$，
+<b>下限对应起点、上限对应终点</b>（不一定小在上）。<br>
+<b>一句话区分两类：</b>第一类看"长度"（无向），第二类看"做功"（有向）。</td></tr>
+
+<tr><td class="num">6.10</td><td class="kp">两类曲线积分的关系</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>$\int_L Pdx+Qdy=\int_L(P\cos\alpha+Q\cos\beta)\,ds$，其中 $(\cos\alpha,\cos\beta)$ 是曲线<b>切线方向的单位向量</b>。<br>
+<b>常考：</b>用此式把第二类化为第一类（当弧长容易算时）。</td></tr>
+
+<tr><td class="num">6.11</td><td class="kp">格林公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\oint_L P\,dx+Q\,dy=\iint_D\left(\dfrac{\partial Q}{\partial x}-\dfrac{\partial P}{\partial y}\right)d\sigma$，
+要求 $L$ 是 $D$ 的<b>正向边界</b>（沿 $L$ 走时区域在左手侧，即逆时针）。<br>
+<b>三种用法：</b>①把闭曲线积分化为重积分；②反过来把重积分化为曲线积分（当被积函数复杂时）；
+③求非闭曲线积分——<b>补线法</b>：补一条辅助线使其闭合，再用格林，最后减去补线上的积分。<br>
+<b>陷阱：</b>①$P,Q$ 在 $D$ 内有奇点（如原点处的 $\frac{-y}{x^2+y^2},\frac{x}{x^2+y^2}$）时<b>不能</b>直接用，须挖去奇点（"挖洞法"）；
+②方向写反导致全题符号错。</td></tr>
+
+<tr><td class="num">6.12</td><td class="kp">曲线积分与路径无关</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四个等价命题（必须成套记住）：</b>在<b>单连通</b>区域 $D$ 内，以下等价：<br>
+　① $\int_L Pdx+Qdy$ 与路径无关；② 沿 $D$ 内任一闭曲线积分为 $0$；③ $\dfrac{\partial P}{\partial y}=\dfrac{\partial Q}{\partial x}$ 在 $D$ 内恒成立；
+④ $Pdx+Qdy$ 是某函数的全微分。<br>
+<b>解题套路：</b>先验条件 ③；成立则<b>换一条好算的路径</b>（折线：先水平后竖直）。<br>
+<b>陷阱：</b>"单连通"这个前提不能省——环域上即使 $P_y=Q_x$ 也可能不成立（绕奇点一圈积分不为零）。</td></tr>
+
+<tr><td class="num">6.13</td><td class="kp">二元函数全微分求积</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>求 $u(x,y)$ 使 $du=Pdx+Qdy$。三种方法：<b>①折线积分法</b>
+$u=\int_{x_0}^{x}P(x,y_0)dx+\int_{y_0}^{y}Q(x,y)dy+C$；<b>②凑全微分</b>（观察法）；<b>③偏积分</b>（对 $x$ 积分再对 $y$ 求导定函数）。<br>
+方法①最稳，考场上优先用。</td></tr>
+
+<tr><td class="num">6.14</td><td class="kp">第一类曲面积分（对面积）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>记 $\iint_\Sigma f(x,y,z)\,dS$，<b>与侧无关</b>。计算：投影到 $xOy$ 面，
+$dS=\sqrt{1+z_x^2+z_y^2}\,dxdy$，区域取投影 $D_{xy}$。<br>
+<b>陷阱：</b>投影必须是"一对一"的，若曲面在投影方向有重叠（如球面投影为圆），须<b>分片</b>或改用其他坐标面投影。</td></tr>
+
+<tr><td class="num">6.15</td><td class="kp">第二类曲面积分（对坐标）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>记 $\iint_\Sigma P\,dydz+Q\,dzdx+R\,dxdy$，<b>与侧有关</b>（换侧变号）。<br>
+计算核心：投影转换 $\iint_\Sigma R\,dxdy=\pm\iint_{D_{xy}}R(x,y,z(x,y))\,dxdy$，<b>上侧取"+"、下侧取"−"</b>。<br>
+<b>口诀：</b>"上正下负、前正后负、右正左负"。<br>
+<b>陷阱：</b>三个分量要分别投影到三个坐标面（$dydz$ 投 $yOz$ 面），不能都投到 $xOy$ 面。</td></tr>
+
+<tr><td class="num">6.16</td><td class="kp">两类曲面积分的关系</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\iint_\Sigma(P\cos\alpha+Q\cos\beta+R\cos\gamma)\,dS=\iint_\Sigma P\,dydz+Q\,dzdx+R\,dxdy$，
+$(\cos\alpha,\cos\beta,\cos\gamma)$ 为曲面在点处的<b>单位法向量</b>。<br>
+常用于"把第二类转成第一类"（当 $dS$ 好算时），或配合高斯公式使用。</td></tr>
+
+<tr><td class="num">6.17</td><td class="kp">高斯公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\oiint_\Sigma P\,dydz+Q\,dzdx+R\,dxdy=\iiint_\Omega\left(\dfrac{\partial P}{\partial x}+\dfrac{\partial Q}{\partial y}+\dfrac{\partial R}{\partial z}\right)dV$，
+$\Sigma$ 为 $\Omega$ 的<b>外侧</b>边界曲面。<br>
+<b>这是曲面积分的头号工具</b>：凡是闭曲面（或可补成闭曲面）的第二类曲面积分，优先想高斯。<br>
+<b>补面法：</b>曲面不闭合时补一块平面，用高斯后减去补面上的积分（补面上的积分通常极简单）。<br>
+<b>陷阱：</b>①内侧要加负号；②$\Omega$ 内有奇点时须挖去（与格林公式同理）。</td></tr>
+
+<tr><td class="num">6.18</td><td class="kp">斯托克斯公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\oint_\Gamma P\,dx+Q\,dy+R\,dz=\iint_\Sigma\begin{vmatrix}dydz&dzdx&dxdy\\ \frac{\partial}{\partial x}&\frac{\partial}{\partial y}&\frac{\partial}{\partial z}\\ P&Q&R\end{vmatrix}$，
+$\Gamma$ 与 $\Sigma$ 的定向符合<b>右手法则</b>。<br>
+<b>用途：</b>把空间闭曲线积分化为曲面积分（常选平面为 $\Sigma$，因为其法向量是常向量）。
+<b>陷阱：</b>定向错则全题符号反——这是斯托克斯公式唯一的难点，也是最容易丢分的地方。</td></tr>
+
+<tr><td class="num">6.19</td><td class="kp">散度与旋度</td><td class="req">了解·会算</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\mathrm{div}\,\vec A=\dfrac{\partial P}{\partial x}+\dfrac{\partial Q}{\partial y}+\dfrac{\partial R}{\partial z}$（数，标量）；
+$\mathrm{rot}\,\vec A=\nabla\times\vec A$（向量，行列式展开）。<br>
+<b>常考：</b>求某点处的散度值、判断某场是否为无旋场（$\mathrm{rot}\,\vec A=\vec 0$）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章的"选择决策树"（考场上 30 秒内必须判断出用哪个公式）：</b><br>
+<b>曲线积分：</b>闭曲线 → 格林（平面）／斯托克斯（空间）；非闭 → 先验 $P_y=Q_x$，成立则换路径，不成立则补线用格林。<br>
+<b>曲面积分：</b>闭曲面 → 高斯；非闭曲面 → 补面用高斯（首选），或直接投影转二重积分。<br>
+<b>一旦判断错公式，整题 10—12 分全失。所以本章最该练的不是计算，是"看题 30 秒内定路线"。</b>
+</div>

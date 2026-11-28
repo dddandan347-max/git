@@ -1,0 +1,83 @@
+<h2 class="pb">二、高等数学（约 60%，86 分）</h2>
+
+<p class="legend">共 8 章。第一章至第三章（一元微积分）是<b>基本功</b>，占高数分值的一半以上；第六章至第七章（多元积分、级数）是
+<b>数一专属且常作压轴</b>。第四章（空间解析几何）分值小但常作为第六、七章的"坐标系前提"出现，不能跳过。</p>
+
+<h3 class="k1">第 1 章　函数、极限、连续</h3>
+
+<p class="small">本章分值约 10—15 分，几乎全部集中在选择填空。<b>但它是全书的地基</b>——后面任何一章算出错，八成追到极限计算不熟。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">1.1</td><td class="kp">函数概念与表示法</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>求定义域（含 $\sqrt{\square}$、$\ln\square$、$\arcsin\square$、$\frac{1}{\square}$ 四类约束的联立）；求复合函数 $f[g(x)]$ 及其定义域。<b>陷阱：</b>先求内层值域再约束外层定义域，不能直接对 $x$ 套两层。</td></tr>
+
+<tr><td class="num">1.2</td><td class="kp">函数的四大性态</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>有界性、单调性、奇偶性、周期性。常用于<b>定积分简化</b>：奇函数在对称区间积分为 $0$；周期函数在任意一个周期上积分相等。<b>陷阱：</b>奇偶性必须区间对称才有意义。</td></tr>
+
+<tr><td class="num">1.3</td><td class="kp">反函数与隐函数</td><td class="req">了解</td><td class="frq"><span class="star">★</span></td>
+<td>反函数存在的条件＝严格单调。$y=f(x)$ 与 $x=f^{-1}(y)$ 关于 $y=x$ 对称，且 $[f^{-1}]'(y_0)=\dfrac{1}{f'(x_0)}$。隐函数主要是为后续隐函数求导埋伏笔。</td></tr>
+
+<tr><td class="num">1.4</td><td class="kp">基本初等函数与初等函数</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>五类基本初等函数（幂、指、对、三角、反三角）的<b>定义域、值域、图形、单调性</b>必须能默画。这是判断等价无穷小、比较阶数、看渐近行为的依据。</td></tr>
+
+<tr><td class="num">1.5</td><td class="kp">数列极限的 $\varepsilon$–$N$ 定义</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>通常不直接考证明，但会以"下列命题正确的是"形式考<b>定义的否定</b>。记法：$\forall\varepsilon&gt;0,\ \exists N,\ \forall n&gt;N$ 时 $|a_n-A|&lt;\varepsilon$。<b>陷阱：</b>$N$ 依赖 $\varepsilon$，但一旦取定就不能再依赖 $n$。</td></tr>
+
+<tr><td class="num">1.6</td><td class="kp">函数极限与左右极限</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>核心判据：</b>$\lim\limits_{x\to x_0}f(x)=A \iff f(x_0^-)=f(x_0^+)=A$。
+必用于三类场景：分段函数在分界点、含 $|x|$ 或 $\sqrt{x^2}$ 的点、含 $e^{1/x}$ 与 $\arctan\frac{1}{x}$ 的 $x\to0$。
+<b>陷阱：</b>$x\to\infty$ 也要分 $+\infty$ 与 $-\infty$ 两侧，$e^x$ 的两侧行为完全不同。</td></tr>
+
+<tr><td class="num">1.7</td><td class="kp">极限的性质</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>唯一性、局部有界性、保号性（及其逆否：极限 $&lt;0$ 则局部 $&lt;0$）——保号性是<b>证明题</b>的工具，也是判断极值、判号的基础。</td></tr>
+
+<tr><td class="num">1.8</td><td class="kp">无穷小与无穷大</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>关系：$f$ 为无穷小 $\iff 1/f$ 为无穷大（$f\neq0$）；<b>无穷小 × 有界量 = 无穷小</b>（此条每年必用）。
+<b>陷阱：</b>"无穷大"不是数，不能参与四则运算；$\infty-\infty$、$\frac{\infty}{\infty}$、$0\cdot\infty$ 都是未定式。</td></tr>
+
+<tr><td class="num">1.9</td><td class="kp">无穷小的比较与等价替换</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必背替换（$x\to0$）：</b>$\sin x\sim x$，$\tan x\sim x$，$\arcsin x\sim x$，$\arctan x\sim x$，$1-\cos x\sim\frac{x^2}{2}$，
+$\ln(1+x)\sim x$，$e^x-1\sim x$，$(1+x)^\alpha-1\sim\alpha x$，$a^x-1\sim x\ln a$，$x-\sin x\sim\frac{x^3}{6}$，$\tan x-x\sim\frac{x^3}{3}$。<br>
+<b>铁律：</b>替换只能用于<b>乘除因子</b>，加减项中替换会丢高阶项。
+<b>陷阱：</b>加减型未定式（如 $\sin x-\tan x$）必须先通分或提公因子再替换，直接换会得出 $0$ 的错误答案。</td></tr>
+
+<tr><td class="num">1.10</td><td class="kp">两个重要极限</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\lim\limits_{x\to0}\frac{\sin x}{x}=1$；$\lim\limits_{x\to\infty}\left(1+\frac1x\right)^x=e$。
+$1^\infty$ 型的标准处理：$\lim u^v=e^{\lim v(u-1)}$（当 $u\to1,v\to\infty$）。<b>这是全书最高频的公式之一。</b></td></tr>
+
+<tr><td class="num">1.11</td><td class="kp">极限存在准则</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>夹逼准则：</b>用于 $n$ 项和型（$\sum$ 无法直接求和）；手法是"放大分母缩小分母"找两端。
+<b>单调有界准则：</b>用于递推数列 $a_{n+1}=\varphi(a_n)$，步骤固定为"证单调（作差或作商）＋证有界（数学归纳法）→ 设极限为 $A$ 代入递推式解方程"。
+<b>陷阱：</b>解出方程后必须验根，舍去不满足有界范围的那个。</td></tr>
+
+<tr><td class="num">1.12</td><td class="kp">洛必达法则</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>仅适用 $\frac00$、$\frac\infty\infty$ 型。其余未定式先化为这两型：$0\cdot\infty\to$ 化商；$\infty-\infty\to$ 通分或提公因子；
+$1^\infty,0^0,\infty^0\to$ 取对数或直接用 $e^{\lim v\ln u}$。
+<b>陷阱：</b>①用前必须验证确为未定式；②求导后极限不存在（如振荡）时<b>不能反推原极限不存在</b>，应改用夹逼或其他方法。</td></tr>
+
+<tr><td class="num">1.13</td><td class="kp">泰勒公式求极限</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>加减型未定式的<b>唯一可靠工具</b>。展开到"分子分母中最低次非零项"为止。
+常用：$e^x,\sin x,\cos x,\ln(1+x),(1+x)^\alpha$ 的麦克劳林展开前 4 项必须背熟。</td></tr>
+
+<tr><td class="num">1.14</td><td class="kp">连续与间断点分类</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>连续 $\iff$ 左连续且右连续。间断点：<b>第一类</b>（左右极限都存在）分可去（相等）、跳跃（不等）；
+<b>第二类</b>（至少一侧不存在）分无穷、振荡。<b>常考：</b>给定 $f(x)$ 求间断点个数并分类，重点看 $\frac{1}{x}$、$\tan x$、$e^{1/x}$、$\sin\frac1x$ 这些"制造断点"的因子。</td></tr>
+
+<tr><td class="num">1.15</td><td class="kp">闭区间连续函数的性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>有界性、最值定理、介值定理、零点定理。<b>零点定理是证明题的标准起点：</b>要证"存在 $\xi$ 使某式成立"，
+先构造 $F(x)$ 使目标式为 $F(\xi)=0$，再验 $F(a)F(b)&lt;0$。
+<b>陷阱：</b>这些定理<b>必须闭区间、必须连续</b>，开区间或无界区间不成立——这正是概念题最爱设的坑。</td></tr>
+
+<tr><td class="num">1.16</td><td class="kp">渐近线</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>三类：<b>水平</b>（$x\to\infty$ 时 $f\to b$）；<b>垂直</b>（$x\to x_0$ 时 $f\to\infty$，找无定义点与区间端点）；<b>斜</b>（$k=\lim\frac{f(x)}{x}\neq0$，$b=\lim[f(x)-kx]$）。
+<b>陷阱：</b>同一侧不能既有水平渐近线又有斜渐近线；水平渐近线要分别看 $+\infty$ 与 $-\infty$（如 $\arctan x$ 有两条）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章最值得反复看的三条：</b><br>
+① <b>等价替换只在乘除中用</b>——这是全书错误率第一的操作。<br>
+② <b>分段点、绝对值点、$e^{1/x}$ 点必须分左右极限</b>——这是概念题的固定套路。<br>
+③ <b>夹逼/单调有界是递推数列的两把钥匙</b>，看递推式先判断"能求和吗"（不能→夹逼）还是"形如 $a_{n+1}=\varphi(a_n)$"（→单调有界）。
+</div>

@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>考研数学（一）考点总纲</title>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']],
+         tags: 'none',
+         packages: {'[+]': ['ams','boldsymbol','textmacros','noerrors','color','html']} },
+  svg: { fontCache: 'local', scale: 1.0 },
+  options: { enableMenu: false },
+  startup: { typeset: true }
+};
+</script>
+<script src="assets/tex-svg-full.js" id="MathJax-script"></script>
+<style>
+  @page { size: A4; margin: 14mm 12mm; }
+  body { font-family: "Times New Roman","SimSun","Microsoft YaHei",serif;
+         font-size: 10.2pt; line-height: 1.6; color:#1a1a1a; margin:0; }
+  h1 { font-size: 21pt; text-align:center; margin:0 0 4px; letter-spacing:2px; color:#12355b; }
+  h2 { font-size: 13.4pt; color:#12355b; border-left:4px solid #1e5aa8; padding-left:8px;
+       margin:17px 0 7px; }
+  h3 { font-size: 11.2pt; color:#1e5aa8; margin:12px 0 5px; }
+  h4 { font-size: 10.4pt; color:#234; margin:9px 0 4px; }
+  p  { margin:5px 0; text-align:justify; }
+  ul, ol { margin:4px 0 6px; padding-left:20px; }
+  li { margin:2px 0; }
+  table { width:100%; border-collapse:collapse; font-size:8.8pt; margin:6px 0 11px; line-height:1.45; }
+  th { background:#e8f0fa; color:#12355b; font-weight:bold; border:0.5px solid #b9cbe0;
+       padding:4px 4px; text-align:left; }
+  td { border:0.5px solid #cfdae8; padding:3px 4px; vertical-align:top; }
+  tr:nth-child(even) td { background:#fafcff; }
+  .cov { text-align:center; margin-top:14mm; }
+  .cov .sub { font-size:12pt; color:#456; letter-spacing:1px; }
+  .cov .line { width:110mm; height:2px; background:#1e5aa8; margin:10px auto 14px; }
+  .box { border:0.8px solid #b9cbe0; background:#f7fafd; padding:8px 11px; margin:9px 0; border-radius:3px; }
+  .warn { border-left:4px solid #c0392b; background:#fdf6f5; padding:7px 10px; margin:8px 0; }
+  .tip  { border-left:4px solid #2e8b57; background:#f5fbf7; padding:7px 10px; margin:8px 0; }
+  .star { color:#c0392b; letter-spacing:-0.5px; font-size:9.2pt; }
+  .n    { color:#888; }
+  .num  { width:5%; text-align:center; color:#7a8a9a; }
+  .kp   { width:16%; font-weight:bold; color:#12355b; }
+  .req  { width:7%; text-align:center; }
+  .frq  { width:9%; text-align:center; white-space:nowrap; }
+  .pt   { width:63%; }
+  .k1 { color:#1e5aa8; } .k2 { color:#1a7a4a; } .k3 { color:#b8541a; }
+  .legend { font-size:9pt; color:#556; margin:6px 0 10px; }
+  .pb { page-break-before: always; }
+  h2, h3, h4 { page-break-after: avoid; }
+  tr, .box, .warn, .tip { page-break-inside: avoid; }
+  p, li { orphans:2; widows:2; }
+  .small { font-size:9.2pt; color:#556; }
+  .sm-t td, .sm-t th { padding:2.5px 4px; }
+</style>
+</head>
+<body>
+
+<div class="cov">
+  <h1>考研数学（一）考点总纲</h1>
+  <div class="line"></div>
+  <div class="sub">高等数学 · 线性代数 · 概率论与数理统计</div>
+  <div class="sub" style="font-size:10.5pt;color:#789;margin-top:6px">
+    按现行考试大纲逐条梳理 ｜ 要求等级 · 命题频率 · 关键结论 · 常见陷阱
+  </div>
+</div>
+
+<h2 style="margin-top:12mm">〇、这份总纲怎么用</h2>
+
+<p>这不是一份"知识清单汇编"，而是一份<strong>取舍表</strong>。考研数学一的知识点总量远超 180 分钟能考的范围，
+真正的差距不在"知不知道这个公式"，而在<strong>知不知道它值多少分、用什么形式考、以及自己会不会在这一步上翻车</strong>。
+所以每个考点我都给了四个坐标：</p>
+
+<table class="sm-t">
+<tr><th style="width:14%">标注项</th><th style="width:24%">含义</th><th>怎么用</th></tr>
+<tr><td class="kp">要求等级</td><td>了解 / 理解 / 掌握 / 会<br>（严格照抄大纲用词，不是估计）</td>
+<td><b>了解</b>＝能认出、会算，不必深究原理；<b>理解</b>＝要能说清产生背景与几何/概率意义，常出概念辨析选择题；<b>掌握</b>＝必须能独立完整推导与计算；<b>会</b>＝要能动手解出具体题目。看"了解"的地方别花时间，看"掌握"的地方必须能手推。</td></tr>
+<tr><td class="kp">命题频率</td><td>★～★★★★★<br>近十五年真题实际分布</td>
+<td>★★★★★ 是"几乎年年见、且能连着考"的骨架题，必须做到<b>条件反射级的熟练</b>；★★ 及以下只在押题阶段扫一眼。复习时间永远不够，频率就是分配依据。</td></tr>
+<tr><td class="kp">命题落点</td><td>该考点在卷面上的<br>真实出现方式</td>
+<td>这是最重要的一列。同一个定理，选择题考"条件"、解答题考"构造"。看清它出现的位置，才知道该练到什么程度。</td></tr>
+<tr><td class="kp">陷阱</td><td>高频失分点的具体形式</td>
+<td>把每一条都当成"我上次就是这么错的"来读。数学的失分高度集中在几十个固定模式上，不是随机的。</td></tr>
+</table>
+
+<div class="tip">
+<b>一条使用建议（也是我给自己的规矩）：</b>第一遍不要顺着读。先看第五章"数一专属考点清单"确认自己没漏章节，
+再看第六章"命题频率矩阵"排优先级，然后<strong>倒着回到薄弱章节</strong>去读那一章的表格。
+顺序读一遍的收益，远低于带着"我哪块最虚"的问题去查。
+</div>
+
+<h3>关于本纲的边界（必须先说清）</h3>
+<ul>
+<li><b>只覆盖数学（一）。</b>数二、数三的差异（如数二不考概率、不考级数；数三考经济应用）不在本文范围内，混用会直接错判重点。</li>
+<li><b>只列考点，不替代计算训练。</b>看懂了"掌握换元积分法"不等于会做换元。本文的作用是让你知道<em>该练什么、练到什么程度</em>，练本身要在稿纸上完成。</li>
+<li><b>频率是统计概念不是承诺。</b>★★★★★ 表示"出现概率高"，不表示"今年必考"；反过来，★★★★★ 的考点即使今年不考，明年大概率还在。</li>
+<li><b>不含超纲内容。</b>凡是超出大纲的工具（如第二类换元中大纲未列的特殊代换、Γ 函数与 B 函数、双曲函数、Raabe 判别法、华里士公式等）已剔除。用超纲工具做出的解答，阅卷时不给分甚至扣分，风险不值得。</li>
+</ul>
+
+<h2 class="pb">一、卷面结构与命题规律</h2>
+
+<h3>1.1 试卷结构（现行，2021 年改革后定型）</h3>
+
+<table>
+<tr><th style="width:16%">题型</th><th style="width:9%">题数</th><th style="width:9%">每题</th><th style="width:9%">小计</th><th>分布特征</th></tr>
+<tr><td>单项选择题</td><td class="num">10</td><td class="num">5</td><td class="num">50</td><td>高数 4 题、线代 3 题、概率 3 题（常有 ±1 浮动）</td></tr>
+<tr><td>填空题</td><td class="num">6</td><td class="num">5</td><td class="num">30</td><td>高数 4 题、线代 1 题、概率 1 题</td></tr>
+<tr><td>解答题</td><td class="num">6</td><td class="num">10＋12×5</td><td class="num">70</td><td>高数 4 题（含压轴）、线代 1 题、概率 1 题；<br>第 17 题 10 分，第 18—22 题各 12 分</td></tr>
+<tr><td><b>合计</b></td><td class="num"><b>22</b></td><td class="num">—</td><td class="num"><b>150</b></td><td>考试时间 180 分钟</td></tr>
+</table>
+
+<div class="box">
+<b>科目分值骨架：</b>高等数学 <b>约 60%</b>（86 分上下）｜线性代数 <b>约 20%</b>（32 分上下）｜概率论与数理统计 <b>约 20%</b>（32 分上下）。<br>
+<b>由此推出一条硬结论：</b>高数的分值等于线代＋概率之和。任何"线代简单所以先保线代"的策略都是错的——
+线代 32 分全拿也只有 32 分，而高数一道压轴题不写，直接掉 12 分。时间分配必须反映这个比例。
+</div>
+
+<h3>1.2 时间经济学：每分钟值多少钱</h3>
+
+<p>满分 150、时长 180 分钟，平均 <b>1.2 分/分钟</b>。但各题型的"单位收益"差异极大：</p>
+
+<table class="sm-t">
+<tr><th style="width:14%">环节</th><th style="width:12%">建议用时</th><th style="width:12%">产出</th><th>说明</th></tr>
+<tr><td>选择＋填空</td><td class="num">50—55 min</td><td class="num">80 分</td><td>16 小题 80 分，是<b>性价比最高的 55 分钟</b>。目标正确率 90% 以上（错 1—2 个）。超过 60 分钟说明有题该跳没跳。</td></tr>
+<tr><td>解答题前 3 题</td><td class="num">45—50 min</td><td class="num">34 分</td><td>17（10 分）、18、19 题，通常对应高数常规题＋线代题，属于<b>必须拿满</b>的部分。</td></tr>
+<tr><td>解答题后 3 题</td><td class="num">60—70 min</td><td class="num">36 分</td><td>20—22 题，含压轴。这里的策略是"分段拿分"：第（1）问必做，第（2）问看时间。</td></tr>
+<tr><td>检查与补漏</td><td class="num">10 min</td><td>—</td><td>只检查<b>计算类</b>（积分上下限、矩阵行列式符号、概率归一化），不重做思路。</td></tr>
+</table>
+
+<h3>1.3 近年命题的四个稳定特征</h3>
+
+<p><b>特征一：重基础，但"基础"的门槛在抬。</b>直接套公式的题已基本消失，绝大多数题都要求"先变形、再套"。
+例如求极限很少给标准型，而是给 $\frac{0}{0}$ 但需要先做等价替换或提取公因子才能用洛必达。这意味着<b>记忆公式不够，必须熟练变形</b>。</p>
+
+<p><b>特征二：概念题集中在选择填空，且专挑"边界条件"。</b>可导与连续、可微与偏导存在、条件收敛与绝对收敛、
+相关与不相关、独立与不相关——这些成对概念几乎每年在选择填空里出现 2—3 分。它们的共性考点是
+<b>"充分但不必要"的方向</b>，即反向是否成立。</p>
+
+<p><b>特征三：解答题的"链条化"。</b>一道 12 分题常由 2—3 个递进小问构成，前一问的结论是后一问的入口。
+这类题的得分关键不是会不会做最后一问，而是<b>第一问是否给出了干净、可被后续使用的表达式</b>
+（如求出了 $f'(x)=\frac{1}{1+x^2}$，而不是写成 $\arctan$ 的一句废话）。</p>
+
+<p><b>特征四：数一专属内容稳居压轴。</b>曲线曲面积分（格林/高斯/斯托克斯）、无穷级数（幂级数求和、傅里叶级数）
+几乎是解答题压轴的常客。这两块是数一与数二数三最实质的区别，也是拉开分差的地方。</p>
+
+<div class="warn">
+<b>必须纠正的一个常见误区：</b>"把书上题目都做一遍就稳了"。<br>
+真题的重复率体现在<strong>考点的重复</strong>，而不是题目的重复。同一考点换个包装就是新题。
+真正有效的做法是：做完一道题后能说出"它考的是哪个考点、这个考点还能怎么变"。
+说得出，这道题才真正转化成分数；说不出，做十道同类型的题也只是十次重复劳动。
+</div>
+
+<h3>1.4 复习优先级的客观依据</h3>
+
+<p>如果只允许用一句话概括这份总纲的用法，那就是：<b>把有限时间投到"高频 × 自己薄弱 × 单位时间收益高"的交叉区。</b></p>
+
+<ul>
+<li><b>高频 × 高分值 → 必须满分：</b>极限计算、一元积分、多元微分与极值、重积分、矩阵与方程组、特征值、随机变量分布、
+数字特征、参数估计。这些地方丢分不可原谅。</li>
+<li><b>高频 × 低分值 → 熟练即可：</b>概念辨析、级数敛散性判定、统计量分布。这些是选择填空的原料，练到"看到就反应"即可。</li>
+<li><b>低频 × 高分值 → 押题型而非押知识点：</b>曲线曲面积分、傅里叶级数、区间估计与假设检验。规律性强，掌握几种固定套路即可。</li>
+<li><b>低频 × 低分值 → 最后扫：</b>部分冷门定理条件（如某些存在性定理的严格条件）。只在冲刺阶段翻一遍。</li>
+</ul>
+
+<h3>1.5　各章分值权重速查</h3>
+
+<p>把上面四条原则落到具体章节上，就有了下面这张"分值权重表"。它回答的是同一个问题在不同尺度上的版本：
+<b>这一章值多少分？我该给它多少小时？</b></p>
+
+<table class="sm-t">
+<tr><th style="width:16%">科目</th><th style="width:34%">章节</th><th style="width:12%">估计分值</th><th>在复习时间中的合理占比</th></tr>
+<tr><td rowspan="4"><b>高等数学</b><br>（86 分）</td><td>第 1 章　极限与连续</td><td class="num">10—15</td><td>高数时间的 <b>15%</b>（地基，不能省）</td></tr>
+<tr><td>第 2—3 章　一元微积分</td><td class="num">25—30</td><td><b>30%</b>（计算能力的来源）</td></tr>
+<tr><td>第 4—5 章　空间解析几何＋多元微分</td><td class="num">15—18</td><td><b>20%</b>（含条件极值这一高频解答题）</td></tr>
+<tr><td>第 6—8 章　多元积分＋级数＋微分方程</td><td class="num">30—38</td><td><b>35%</b>（数一专属重镇，压轴来源）</td></tr>
+<tr><td rowspan="2"><b>线性代数</b><br>（32 分）</td><td>第 1—3 章　行列式、矩阵、向量</td><td class="num">10—12</td><td>线代时间的 <b>40%</b>（选择的原料）</td></tr>
+<tr><td>第 4—6 章　方程组、特征值、二次型</td><td class="num">20—22</td><td><b>60%</b>（解答题必考位）</td></tr>
+<tr><td rowspan="2"><b>概率统计</b><br>（32 分）</td><td>第 1—4 章　事件概率＋随机变量＋数字特征</td><td class="num">15—18</td><td>概率时间的 <b>50%</b></td></tr>
+<tr><td>第 5—8 章　大数定律＋统计四章</td><td class="num">14—17</td><td><b>50%</b>（套路固定，投入回报高）</td></tr>
+</table>
+
+<p class="small">下面三章按科目逐条展开。每张表的最后一列"命题落点"是核心，请优先读那一列。</p>
+
+<h2 class="pb">二、高等数学（约 60%，86 分）</h2>
+
+<p class="legend">共 8 章。第一章至第三章（一元微积分）是<b>基本功</b>，占高数分值的一半以上；第六章至第七章（多元积分、级数）是
+<b>数一专属且常作压轴</b>。第四章（空间解析几何）分值小但常作为第六、七章的"坐标系前提"出现，不能跳过。</p>
+
+<h3 class="k1">第 1 章　函数、极限、连续</h3>
+
+<p class="small">本章分值约 10—15 分，几乎全部集中在选择填空。<b>但它是全书的地基</b>——后面任何一章算出错，八成追到极限计算不熟。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">1.1</td><td class="kp">函数概念与表示法</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>求定义域（含 $\sqrt{\square}$、$\ln\square$、$\arcsin\square$、$\frac{1}{\square}$ 四类约束的联立）；求复合函数 $f[g(x)]$ 及其定义域。<b>陷阱：</b>先求内层值域再约束外层定义域，不能直接对 $x$ 套两层。</td></tr>
+
+<tr><td class="num">1.2</td><td class="kp">函数的四大性态</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>有界性、单调性、奇偶性、周期性。常用于<b>定积分简化</b>：奇函数在对称区间积分为 $0$；周期函数在任意一个周期上积分相等。<b>陷阱：</b>奇偶性必须区间对称才有意义。</td></tr>
+
+<tr><td class="num">1.3</td><td class="kp">反函数与隐函数</td><td class="req">了解</td><td class="frq"><span class="star">★</span></td>
+<td>反函数存在的条件＝严格单调。$y=f(x)$ 与 $x=f^{-1}(y)$ 关于 $y=x$ 对称，且 $[f^{-1}]'(y_0)=\dfrac{1}{f'(x_0)}$。隐函数主要是为后续隐函数求导埋伏笔。</td></tr>
+
+<tr><td class="num">1.4</td><td class="kp">基本初等函数与初等函数</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>五类基本初等函数（幂、指、对、三角、反三角）的<b>定义域、值域、图形、单调性</b>必须能默画。这是判断等价无穷小、比较阶数、看渐近行为的依据。</td></tr>
+
+<tr><td class="num">1.5</td><td class="kp">数列极限的 $\varepsilon$–$N$ 定义</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>通常不直接考证明，但会以"下列命题正确的是"形式考<b>定义的否定</b>。记法：$\forall\varepsilon&gt;0,\ \exists N,\ \forall n&gt;N$ 时 $|a_n-A|&lt;\varepsilon$。<b>陷阱：</b>$N$ 依赖 $\varepsilon$，但一旦取定就不能再依赖 $n$。</td></tr>
+
+<tr><td class="num">1.6</td><td class="kp">函数极限与左右极限</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>核心判据：</b>$\lim\limits_{x\to x_0}f(x)=A \iff f(x_0^-)=f(x_0^+)=A$。
+必用于三类场景：分段函数在分界点、含 $|x|$ 或 $\sqrt{x^2}$ 的点、含 $e^{1/x}$ 与 $\arctan\frac{1}{x}$ 的 $x\to0$。
+<b>陷阱：</b>$x\to\infty$ 也要分 $+\infty$ 与 $-\infty$ 两侧，$e^x$ 的两侧行为完全不同。</td></tr>
+
+<tr><td class="num">1.7</td><td class="kp">极限的性质</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>唯一性、局部有界性、保号性（及其逆否：极限 $&lt;0$ 则局部 $&lt;0$）——保号性是<b>证明题</b>的工具，也是判断极值、判号的基础。</td></tr>
+
+<tr><td class="num">1.8</td><td class="kp">无穷小与无穷大</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>关系：$f$ 为无穷小 $\iff 1/f$ 为无穷大（$f\neq0$）；<b>无穷小 × 有界量 = 无穷小</b>（此条每年必用）。
+<b>陷阱：</b>"无穷大"不是数，不能参与四则运算；$\infty-\infty$、$\frac{\infty}{\infty}$、$0\cdot\infty$ 都是未定式。</td></tr>
+
+<tr><td class="num">1.9</td><td class="kp">无穷小的比较与等价替换</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必背替换（$x\to0$）：</b>$\sin x\sim x$，$\tan x\sim x$，$\arcsin x\sim x$，$\arctan x\sim x$，$1-\cos x\sim\frac{x^2}{2}$，
+$\ln(1+x)\sim x$，$e^x-1\sim x$，$(1+x)^\alpha-1\sim\alpha x$，$a^x-1\sim x\ln a$，$x-\sin x\sim\frac{x^3}{6}$，$\tan x-x\sim\frac{x^3}{3}$。<br>
+<b>铁律：</b>替换只能用于<b>乘除因子</b>，加减项中替换会丢高阶项。
+<b>陷阱：</b>加减型未定式（如 $\sin x-\tan x$）必须先通分或提公因子再替换，直接换会得出 $0$ 的错误答案。</td></tr>
+
+<tr><td class="num">1.10</td><td class="kp">两个重要极限</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\lim\limits_{x\to0}\frac{\sin x}{x}=1$；$\lim\limits_{x\to\infty}\left(1+\frac1x\right)^x=e$。
+$1^\infty$ 型的标准处理：$\lim u^v=e^{\lim v(u-1)}$（当 $u\to1,v\to\infty$）。<b>这是全书最高频的公式之一。</b></td></tr>
+
+<tr><td class="num">1.11</td><td class="kp">极限存在准则</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>夹逼准则：</b>用于 $n$ 项和型（$\sum$ 无法直接求和）；手法是"放大分母缩小分母"找两端。
+<b>单调有界准则：</b>用于递推数列 $a_{n+1}=\varphi(a_n)$，步骤固定为"证单调（作差或作商）＋证有界（数学归纳法）→ 设极限为 $A$ 代入递推式解方程"。
+<b>陷阱：</b>解出方程后必须验根，舍去不满足有界范围的那个。</td></tr>
+
+<tr><td class="num">1.12</td><td class="kp">洛必达法则</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>仅适用 $\frac00$、$\frac\infty\infty$ 型。其余未定式先化为这两型：$0\cdot\infty\to$ 化商；$\infty-\infty\to$ 通分或提公因子；
+$1^\infty,0^0,\infty^0\to$ 取对数或直接用 $e^{\lim v\ln u}$。
+<b>陷阱：</b>①用前必须验证确为未定式；②求导后极限不存在（如振荡）时<b>不能反推原极限不存在</b>，应改用夹逼或其他方法。</td></tr>
+
+<tr><td class="num">1.13</td><td class="kp">泰勒公式求极限</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>加减型未定式的<b>唯一可靠工具</b>。展开到"分子分母中最低次非零项"为止。
+常用：$e^x,\sin x,\cos x,\ln(1+x),(1+x)^\alpha$ 的麦克劳林展开前 4 项必须背熟。</td></tr>
+
+<tr><td class="num">1.14</td><td class="kp">连续与间断点分类</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>连续 $\iff$ 左连续且右连续。间断点：<b>第一类</b>（左右极限都存在）分可去（相等）、跳跃（不等）；
+<b>第二类</b>（至少一侧不存在）分无穷、振荡。<b>常考：</b>给定 $f(x)$ 求间断点个数并分类，重点看 $\frac{1}{x}$、$\tan x$、$e^{1/x}$、$\sin\frac1x$ 这些"制造断点"的因子。</td></tr>
+
+<tr><td class="num">1.15</td><td class="kp">闭区间连续函数的性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>有界性、最值定理、介值定理、零点定理。<b>零点定理是证明题的标准起点：</b>要证"存在 $\xi$ 使某式成立"，
+先构造 $F(x)$ 使目标式为 $F(\xi)=0$，再验 $F(a)F(b)&lt;0$。
+<b>陷阱：</b>这些定理<b>必须闭区间、必须连续</b>，开区间或无界区间不成立——这正是概念题最爱设的坑。</td></tr>
+
+<tr><td class="num">1.16</td><td class="kp">渐近线</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>三类：<b>水平</b>（$x\to\infty$ 时 $f\to b$）；<b>垂直</b>（$x\to x_0$ 时 $f\to\infty$，找无定义点与区间端点）；<b>斜</b>（$k=\lim\frac{f(x)}{x}\neq0$，$b=\lim[f(x)-kx]$）。
+<b>陷阱：</b>同一侧不能既有水平渐近线又有斜渐近线；水平渐近线要分别看 $+\infty$ 与 $-\infty$（如 $\arctan x$ 有两条）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章最值得反复看的三条：</b><br>
+① <b>等价替换只在乘除中用</b>——这是全书错误率第一的操作。<br>
+② <b>分段点、绝对值点、$e^{1/x}$ 点必须分左右极限</b>——这是概念题的固定套路。<br>
+③ <b>夹逼/单调有界是递推数列的两把钥匙</b>，看递推式先判断"能求和吗"（不能→夹逼）还是"形如 $a_{n+1}=\varphi(a_n)$"（→单调有界）。
+</div>
+
+<h3 class="k1">第 2 章　一元函数微分学</h3>
+
+<p class="small">本章分值约 15—20 分，是<b>导数定义与中值定理</b>两条主线的战场。选择题爱考"可导 vs 连续 vs 可微"的关系，解答题爱考罗尔定理构造函数。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">2.1</td><td class="kp">导数定义</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f'(x_0)=\lim\limits_{\Delta x\to0}\dfrac{f(x_0+\Delta x)-f(x_0)}{\Delta x}$。
+<b>最常考：</b>给出 $\lim\frac{f(x_0+a h)-f(x_0+b h)}{h}$ 求 $f'(x_0)$——注意分子必须是"同一点增量之差的比"，系数为 $(a-b)f'(x_0)$。
+<b>陷阱：</b>极限存在 $\neq$ 该点可导（分母必须与分子中的增量严格对应同一变量的同一增量）。</td></tr>
+
+<tr><td class="num">2.2</td><td class="kp">左右导数与可导充分必要条件</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>可导 $\iff$ 左导数与右导数存在且相等。分段函数分界点求导<b>必须用定义</b>，不能直接求导后代入。
+<b>典型：</b>$f(x)=|x|$ 在 $0$ 处左导 $-1$、右导 $1$，不可导；$f(x)=x|x|$ 在 $0$ 处可导且 $f'(0)=0$。</td></tr>
+
+<tr><td class="num">2.3</td><td class="kp">可导与连续的关系</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>可导 $\Rightarrow$ 连续，反之不成立</b>（$y=|x|$ 在 $0$ 处）。这是年度必考的成对概念。
+<b>陷阱变形：</b>"连续且左右导数存在"仍不一定可导（跳跃）；"$|f(x)|$ 可导"推不出 $f(x)$ 可导（反例 $f=|x|$ 的变体）。</td></tr>
+
+<tr><td class="num">2.4</td><td class="kp">求导法则与基本公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>四则法则＋复合函数链式法则（"由外向内，逐层乘"）＋基本初等函数导数表。<b>这是本书最基础也最不该失分的一格。</b>
+<b>必记：</b>$(\tan x)'=\sec^2x$，$(\cot x)'=-\csc^2x$，$(\sec x)'=\sec x\tan x$，$(\arcsin x)'=\frac{1}{\sqrt{1-x^2}}$，$(\arctan x)'=\frac{1}{1+x^2}$。</td></tr>
+
+<tr><td class="num">2.5</td><td class="kp">隐函数求导</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>对方程两边同时对 $x$ 求导，把 $y$ 视为 $x$ 的函数（$y'$ 乘出来），再解出 $y'$。
+<b>技巧：</b>求某点导数值时，先把该点坐标代入再解，比整理出 $y'$ 的表达式再代快得多。</td></tr>
+
+<tr><td class="num">2.6</td><td class="kp">参数方程求导</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\dfrac{dy}{dx}=\dfrac{y'(t)}{x'(t)}$；二阶 $\dfrac{d^2y}{dx^2}=\dfrac{d}{dt}\!\left(\dfrac{y'(t)}{x'(t)}\right)\Big/ x'(t)$。
+<b>陷阱（最高频）：</b>二阶导<b>不能</b>直接对 $\frac{y'}{x'}$ 再除以 $x'$ 的导数——必须先对 $t$ 求导再除一次 $x'(t)$。这一处每年都有人错。</td></tr>
+
+<tr><td class="num">2.7</td><td class="kp">反函数求导</td><td class="req">会</td><td class="frq"><span class="star">★★</span></td>
+<td>$[f^{-1}(y)]'=\dfrac{1}{f'(x)}$，其中 $y=f(x)$。常与"$f'(x)\neq0$"的条件一起考。</td></tr>
+
+<tr><td class="num">2.8</td><td class="kp">对数求导法</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>适用两类：<b>幂指函数</b> $u(x)^{v(x)}$、<b>多因子连乘除</b>。做法：两边取 $\ln$ 再求导。
+也可直接用 $u^v=e^{v\ln u}$ 求导，两者等价。</td></tr>
+
+<tr><td class="num">2.9</td><td class="kp">高阶导数</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>常考两种：①归纳出通项（如 $(\sin x)^{(n)}=\sin(x+\frac{n\pi}{2})$，$(e^{ax})^{(n)}=a^ne^{ax}$，$\left(\frac{1}{x+a}\right)^{(n)}=\frac{(-1)^nn!}{(x+a)^{n+1}}$）；
+②用莱布尼茨公式 $(uv)^{(n)}=\sum C_n^k u^{(k)}v^{(n-k)}$ 求 $x^2e^x$ 型的高阶导。</td></tr>
+
+<tr><td class="num">2.10</td><td class="kp">微分概念与形式不变性</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$dy=f'(x)dx$。<b>可微 $\iff$ 可导</b>（一元函数特有，多元函数不成立！）。
+用微分做近似：$f(x_0+\Delta x)\approx f(x_0)+f'(x_0)\Delta x$。
+<b>陷阱：</b>概念题常把一元的"可微＝可导"错误地迁移到多元，这是数一选择题的经典设伏。</td></tr>
+
+<tr><td class="num">2.11</td><td class="kp">罗尔定理</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>三个条件缺一不可：</b>闭区间连续、开区间可导、两端点函数值相等 $\Rightarrow$ 存在 $\xi$ 使 $f'(\xi)=0$。<br>
+<b>证明题的标准构造法（必须形成条件反射）：</b>要证"存在 $\xi$ 使含 $f(\xi),f'(\xi)$ 的式子成立"，
+就把式子往 $\big[\,\cdot\,\big]'=0$ 的形式凑，凑出的括号内函数就是辅助函数 $F$。
+例：证 $f'(\xi)+f(\xi)=0$ → 取 $F(x)=e^xf(x)$；证 $f'(\xi)-\lambda f(\xi)=0$ → 取 $F=e^{-\lambda x}f$。</td></tr>
+
+<tr><td class="num">2.12</td><td class="kp">拉格朗日中值定理</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f(b)-f(a)=f'(\xi)(b-a)$，$\xi\in(a,b)$。<br>
+<b>三个高频用途：</b>①证明不等式（把 $f(b)-f(a)$ 换成 $f'(\xi)(b-a)$ 再放缩）；
+②证明"存在 $\xi$ 使 $f'(\xi)=k$"（化为 $\frac{f(b)-f(a)}{b-a}=k$）；
+③估计函数增量上界。<b>陷阱：</b>$\xi$ 的具体位置不可知，只能估计范围，不能求值。</td></tr>
+
+<tr><td class="num">2.13</td><td class="kp">柯西中值定理</td><td class="req">了解·会用</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\dfrac{f(b)-f(a)}{g(b)-g(a)}=\dfrac{f'(\xi)}{g'(\xi)}$。<b>使用信号：</b>结论中同时出现两个函数的增量之比，
+或需要证"两个 $\xi$ 的函数值相等"。<b>条件：</b>$g'(x)\neq0$。</td></tr>
+
+<tr><td class="num">2.14</td><td class="kp">泰勒定理</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>带拉格朗日余项：$f(x)=\sum\limits_{k=0}^{n}\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-x_0)^{n+1}$。<br>
+<b>三大用途：</b>求极限（加减型）、证明不等式（展开到合适阶数后比较余项符号）、证明中值命题（在极值点或中点展开）。
+<b>选择展开阶数的原则：</b>展开到"恰好能抵消低阶项、保留第一个非零项"为止。</td></tr>
+
+<tr><td class="num">2.15</td><td class="kp">单调性与极值</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f'&gt;0$ 增、$f'&lt;0$ 减。<b>极值第一充分条件：</b>$f'$ 在 $x_0$ 两侧变号（左正右负为极大）。
+<b>第二充分条件：</b>$f'(x_0)=0$ 且 $f''(x_0)\neq0$（$f''&lt;0$ 极大）。
+<b>陷阱：</b>$f'(x_0)=0$ 只是驻点，不一定是极值点（如 $x^3$ 在 $0$ 处）；极值点也未必是驻点（如 $|x|$ 在 $0$ 处）。</td></tr>
+
+<tr><td class="num">2.16</td><td class="kp">凹凸性与拐点</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$f''&gt;0$ 为凹（下凸、开口向上），$f''&lt;0$ 为凸。拐点要求<b>凹凸性改变</b>，且 $f''(x_0)=0$ 或不存在。
+<b>陷阱：</b>$f''(x_0)=0$ 不一定是拐点（$x^4$ 在 $0$ 处）；拐点是曲线上的点，要写成坐标 $(x_0,f(x_0))$ 而不是单独的 $x_0$。</td></tr>
+
+<tr><td class="num">2.17</td><td class="kp">最值与应用题</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>闭区间：比较驻点、不可导点、端点的函数值。实际问题：先建目标函数并<b>写出定义域</b>，再求导。
+<b>陷阱：</b>应用题忘写定义域是最常见的扣分点；若驻点唯一且问题本身有最优解，可直接断言该驻点为最值点。</td></tr>
+
+<tr><td class="num">2.18</td><td class="kp">方程的根（零点个数）</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>标准三步：<b>①</b>令 $F(x)=$ 原式，求 $F'$ 得单调区间；<b>②</b>在每个单调区间上用零点定理判存在（算端点值符号）；
+<b>③</b>由单调性保证唯一。或用"$f(x)=g(x)$ 的根的个数 $=$ 两曲线交点个数"转化为图像问题。</td></tr>
+
+<tr><td class="num">2.19</td><td class="kp">曲率与曲率半径</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td><b>数一专属。</b>直角坐标：$\kappa=\dfrac{|y''|}{(1+y'^2)^{3/2}}$；参数方程：$\kappa=\dfrac{|x'y''-y'x''|}{(x'^2+y'^2)^{3/2}}$。
+曲率半径 $R=1/\kappa$。<b>常考：</b>求曲线上某点处的曲率圆方程（圆心在法线上，距该点 $R$）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章最容易踩的三个坑：</b><br>
+① <b>参数方程二阶导</b>——忘记再除一次 $x'(t)$，直接对 $y'/x'$ 求导。<br>
+② <b>可导 $\Rightarrow$ 连续，但连续 $\not\Rightarrow$ 可导</b>——反向推理是选择题的标准陷阱。<br>
+③ <b>罗尔定理三条件</b>——写证明时漏验"闭区间连续 / 开区间可导 / 端点等值"中任一条，直接扣分。
+</div>
+
+<h3 class="k1">第 3 章　一元函数积分学</h3>
+
+<p class="small">本章分值约 15—20 分，是<b>纯计算的双高发区</b>（不定积分在前段、定积分应用在解答题）。
+本章没有太多"思路难"的题，失分几乎全部来自计算与公式记错——这类失分最不该发生。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">3.1</td><td class="kp">原函数与不定积分</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>若 $F'(x)=f(x)$，则 $\int f(x)dx=F(x)+C$。<b>结论：</b>连续函数必有原函数（连续 $\Rightarrow$ 可积 $\Rightarrow$ 有原函数）；
+有第一类间断点的函数<b>没有</b>原函数。$f$ 连续 $\iff$ $f$ 有原函数，此判据常出选择题。</td></tr>
+
+<tr><td class="num">3.2</td><td class="kp">基本积分公式表</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必须默写到条件反射：</b>$\int x^\alpha dx=\frac{x^{\alpha+1}}{\alpha+1}+C\,(\alpha\neq-1)$，$\int\frac{dx}{x}=\ln|x|+C$，
+$\int\frac{dx}{1+x^2}=\arctan x+C$，$\int\frac{dx}{\sqrt{1-x^2}}=\arcsin x+C$，$\int\sec^2x\,dx=\tan x+C$，
+$\int\frac{dx}{\cos x}=\ln|\sec x+\tan x|+C$，$\int\frac{dx}{a^2+x^2}=\frac1a\arctan\frac xa+C$，
+$\int\frac{dx}{\sqrt{a^2-x^2}}=\arcsin\frac xa+C$，$\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+a}\right|+C$。<br>
+<b>陷阱：</b>$\int\frac{dx}{x}=\ln|x|$ 中的绝对值不能丢——这是阅卷的固定扣分点。</td></tr>
+
+<tr><td class="num">3.3</td><td class="kp">第一类换元法（凑微分）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>核心是识别 $f[\varphi(x)]\varphi'(x)dx=f[\varphi(x)]d\varphi(x)$。<b>识别信号：</b>被积函数中出现"某函数的导数"。
+典型：$\int\frac{f'(x)}{f(x)}dx=\ln|f(x)|+C$。</td></tr>
+
+<tr><td class="num">3.4</td><td class="kp">第二类换元法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>三种根式代换：$\sqrt{a^2-x^2}\to x=a\sin t$；$\sqrt{a^2+x^2}\to x=a\tan t$；$\sqrt{x^2-a^2}\to x=a\sec t$。
+<b>陷阱：</b>换元后必须换回原变量（定积分则要同步换上下限）；求三角代换的反函数时要借助辅助直角三角形，注意 $t$ 的取值范围决定符号。</td></tr>
+
+<tr><td class="num">3.5</td><td class="kp">分部积分法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\int u\,dv=uv-\int v\,du$。<b>选 $u$ 的口诀（反对幂指三）：</b>反三角 → 对数 → 幂 → 指数 → 三角，排在前面的做 $u$。
+<b>循环积分：</b>$\int e^{ax}\sin bx\,dx$ 型经两次分部后回到原式，移项解出即可。</td></tr>
+
+<tr><td class="num">3.6</td><td class="kp">有理函数与三角有理式积分</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>有理函数：真分式拆部分分式（分母的每个因式对应一项）；假分式先做多项式除法。
+三角有理式：万能代换 $t=\tan\frac x2$ 理论可行但计算量大，<b>实际优先用"分子拆分母的导数"</b>，
+如 $\int\frac{A\sin x+B\cos x}{\sin x+\cos x}dx$ 用待定系数拆成 $\lambda(\text{分母})+\mu(\text{分母}')$。
+<b>结论：</b>有理函数、三角有理式、$\sqrt{ax+b}$ 型无理函数的原函数都是初等函数——这条常出判断。</td></tr>
+
+<tr><td class="num">3.7</td><td class="kp">定积分的概念与性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>定义是黎曼和的极限。性质中<b>最常用两条：</b>①$\int_{-a}^{a}$：奇函数为 $0$，偶函数为 $2\int_0^a$；
+②<b>保序性</b>（$f\le g\Rightarrow\int f\le\int g$）用于比较大小。<br>
+<b>陷阱：</b>定积分是<b>数</b>（与积分变量记号无关），不定积分是<b>函数族</b>。$\int_a^b f$ 中 $a&gt;b$ 时为负。</td></tr>
+
+<tr><td class="num">3.8</td><td class="kp">变限积分与求导</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\dfrac{d}{dx}\int_a^{\varphi(x)}f(t)dt=f[\varphi(x)]\varphi'(x)$。
+<b>三重陷阱（几乎每题都踩）：</b>①上限是 $x$ 的函数 → 乘 $\varphi'(x)$；②下限也含 $x$ → 两项相减；
+③被积函数含 $x$ → 必须先把 $x$ 提到积分号外或作变量代换，<b>绝不能直接求导</b>。<br>
+<b>常见题型：</b>给 $\int_0^x tf(x-t)dt$ 之类，先令 $u=x-t$ 化简再求导。</td></tr>
+
+<tr><td class="num">3.9</td><td class="kp">牛顿–莱布尼茨公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\int_a^b f(x)dx=F(b)-F(a)$，前提 $f$ 在 $[a,b]$ 连续、$F$ 是其原函数。
+<b>陷阱：</b>被积函数有瑕点（如 $\int_{-1}^{1}\frac{dx}{x^2}$）时不能直接用，必须拆成反常积分分别判敛——这是历年最高频的"假动作"。</td></tr>
+
+<tr><td class="num">3.10</td><td class="kp">定积分的换元与分部</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>换元时<b>上下限同步更换</b>（这是定积分的优势：不必换回原变量）。
+<b>必备对称结论：</b>$\int_0^\pi xf(\sin x)dx=\frac{\pi}{2}\int_0^\pi f(\sin x)dx$；
+$\int_0^{\pi/2}f(\sin x)dx=\int_0^{\pi/2}f(\cos x)dx$。</td></tr>
+
+<tr><td class="num">3.11</td><td class="kp">积分中值定理</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\int_a^b f(x)dx=f(\xi)(b-a)$，$\xi\in[a,b]$（$f$ 连续）；$\xi\in(a,b)$ 需 $f$ 连续开区间。
+也常以"$\frac{1}{b-a}\int_a^bf$ 是 $f$ 的平均值"形式出现。</td></tr>
+
+<tr><td class="num">3.12</td><td class="kp">反常积分（广义积分）</td><td class="req">了解·会算</td><td class="frq"><span class="star">★★★★</span></td>
+<td>两类：无穷限、无界函数（瑕点）。<b>两个判敛标尺必须背：</b><br>
+$\int_a^{+\infty}\frac{dx}{x^p}$ 当 $p&gt;1$ 收敛、$p\le1$ 发散；$\int_a^b\frac{dx}{(x-a)^p}$ 当 $p&lt;1$ 收敛、$p\ge1$ 发散。<br>
+<b>解题套路：</b>①先找瑕点（无定义点、无穷限）；②在瑕点处拆开；③每段都用 $p$ 判据比阶（找同阶的 $\frac{1}{x^p}$）。<b>陷阱：</b>多个瑕点时须每段都收敛才算收敛。</td></tr>
+
+<tr><td class="num">3.13</td><td class="kp">定积分的几何应用</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>面积：</b>直角 $\int_a^b|f-g|dx$；极坐标 $\frac12\int_\alpha^\beta r^2(\theta)d\theta$。<br>
+<b>弧长：</b>直角 $\int\sqrt{1+y'^2}dx$；参数 $\int\sqrt{x'^2+y'^2}dt$；极坐标 $\int\sqrt{r^2+r'^2}d\theta$。<br>
+<b>旋转体体积：</b>绕 $x$ 轴 $V=\pi\int y^2dx$；绕 $y$ 轴用柱壳 $V=2\pi\int x|y|dx$。<br>
+<b>侧面积：</b>$S=2\pi\int|y|\sqrt{1+y'^2}dx$。<b>平行截面已知的立体：</b>$V=\int A(x)dx$。<br>
+<b>陷阱：</b>旋转体侧面积公式里的 $\sqrt{1+y'^2}$ 常被漏写成 $1$。</td></tr>
+
+<tr><td class="num">3.14</td><td class="kp">物理应用与平均值</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>变力做功 $W=\int F(x)dx$；水压力 $P=\rho g\int y\cdot l(y)dy$；质心/形心
+$\bar x=\dfrac{\int x\,dA}{\int dA}$；函数的平均值 $\bar f=\dfrac{1}{b-a}\int_a^b f$。<br>
+<b>通用思路：</b>取微元 → 写出该微元的贡献量 → 积分。所有物理应用题都是这一个模型。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章的"三个不许"：</b><br>
+① 不许在含瑕点的区间上直接用牛顿–莱布尼茨公式（先判敛、再拆段）。<br>
+② 不许漏掉变限积分求导时的 $\varphi'(x)$ 与"被积函数含 $x$"的处理。<br>
+③ 不许在 $\int\frac{dx}{x}$ 的结果里丢掉绝对值符号。<br>
+这三条是本章失分的前三名，且都不是"不会"，而是"没注意"。
+</div>
+
+<h3 class="k1">第 4 章　向量代数与空间解析几何</h3>
+
+<p class="small">本章单独命题约 5 分（多数年份是一个填空或选择），<b>但它是第 6、7 章的坐标系基础</b>。
+曲线曲面积分里"取外侧/上侧"的法向量、斯托克斯公式的定向，都建立在本章的向量积上。所以不能只当 5 分看。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">4.1</td><td class="kp">向量的概念与线性运算</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>坐标表示 $\vec a=(a_x,a_y,a_z)$；模 $|\vec a|=\sqrt{a_x^2+a_y^2+a_z^2}$；方向余弦
+$\cos\alpha=\frac{a_x}{|\vec a|}$，且 $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$（此式常考）。
+单位向量 $\vec e_a=\frac{\vec a}{|\vec a|}$。</td></tr>
+
+<tr><td class="num">4.2</td><td class="kp">数量积、向量积、混合积</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>数量积</b> $\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta$：垂直判据 $\vec a\cdot\vec b=0$。<br>
+<b>向量积</b> $\vec a\times\vec b$：模＝平行四边形面积，方向右手系；<b>平行判据</b> $\vec a\times\vec b=\vec 0$。
+它同时是"求法向量"的唯一通用工具——平面、切平面、法平面全靠它。<br>
+<b>混合积</b> $[\vec a\vec b\vec c]=(\vec a\times\vec b)\cdot\vec c$：绝对值＝平行六面体体积；<b>共面判据</b> $=0$。<br>
+<b>陷阱：</b>$\vec a\times\vec b=-\vec b\times\vec a$（反交换），符号错是本章最常见失分。</td></tr>
+
+<tr><td class="num">4.3</td><td class="kp">平面方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>点法式 $A(x-x_0)+B(y-y_0)+C(z-z_0)=0$；一般式 $Ax+By+Cz+D=0$，法向量 $\vec n=(A,B,C)$。
+截距式 $\frac xa+\frac yb+\frac zc=1$。<b>求平面 = 找一个点 + 一个法向量</b>（法向量由两个方向向量叉乘得到）。</td></tr>
+
+<tr><td class="num">4.4</td><td class="kp">直线方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>对称式 $\frac{x-x_0}{l}=\frac{y-y_0}{m}=\frac{z-z_0}{n}$，方向向量 $\vec s=(l,m,n)$；两平面交线为一般式。
+<b>求直线 = 找一个点 + 一个方向向量</b>（方向向量常由两平面法向量叉乘得到）。</td></tr>
+
+<tr><td class="num">4.5</td><td class="kp">夹角与位置关系</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>面面角、线面角、线线角统一用"<b>法向量与方向向量</b>"算：$\cos\theta=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1||\vec n_2|}$。
+平行 $\iff$ 向量共线（叉乘为零）；垂直 $\iff$ 点乘为零。<br>
+<b>陷阱：</b>直线与平面的夹角是方向向量与法向量夹角的<b>余角</b>，公式里要用 $\sin$ 而不是 $\cos$。</td></tr>
+
+<tr><td class="num">4.6</td><td class="kp">距离公式</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>点到平面：$d=\dfrac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}$；<br>
+点到直线：$d=\dfrac{|\vec s\times\overrightarrow{M_0P}|}{|\vec s|}$。
+<b>陷阱：</b>平面方程必须化为标准形式再代公式，系数未归一化直接套会算错。</td></tr>
+
+<tr><td class="num">4.7</td><td class="kp">曲面方程（柱面、旋转曲面）</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★★</span></td>
+<td><b>柱面：</b>方程缺哪个变量，母线就平行哪个轴（$x^2+y^2=R^2$ 是母线平行 $z$ 轴的圆柱面）。<br>
+<b>旋转曲面：</b>$yOz$ 平面上的曲线 $f(y,z)=0$ 绕 $z$ 轴旋转 → $f(\pm\sqrt{x^2+y^2},\,z)=0$。
+口诀"<b>绕谁转，谁不变；另一个变量换成 $\pm\sqrt{\text{另两变量平方和}}$</b>"。<br>
+<b>二次曲面必须能默画：</b>椭球面、抛物面、双曲抛物面（马鞍面）、圆锥面、单/双叶双曲面。</td></tr>
+
+<tr><td class="num">4.8</td><td class="kp">空间曲线及其投影</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★</span></td>
+<td>一般式＝两曲面联立；参数式 $(x(t),y(t),z(t))$。<br>
+<b>投影到 $xOy$ 面：</b>从方程组中消去 $z$，得柱面方程，再与 $z=0$ 联立即为投影曲线。
+<b>陷阱：</b>投影曲线必须注明"在 $xOy$ 面上"（即附上 $z=0$），只写柱面方程是错的。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章与后续的接口（比本章本身更重要）：</b><br>
+① <b>第 5 章</b>的"曲面切平面法向量"＝ $\nabla F$；"曲线切线方向"＝ 两曲面法向量叉乘。<br>
+② <b>第 6 章</b>的曲线积分、曲面积分中"取上侧/外侧"的定向，本质是法向量的符号选择（$\cos\gamma$ 的正负）。<br>
+③ <b>第 7 章</b>的斯托克斯公式需要"右手法则"定向，与向量积方向一致。<br>
+换句话说：向量积算错方向，后面三道大题会连锁出错。<b>这一章的分数少，权重不低。</b>
+</div>
+
+<h3 class="k1">第 5 章　多元函数微分学</h3>
+
+<p class="small">本章分值约 15 分，是<b>概念辨析（可微性）＋计算（链式法则、隐函数）＋极值应用</b>三块拼起来的。
+其中"可微 / 偏导存在 / 连续"三者的关系是数一选择题的<b>固定考点，几乎年年出现</b>。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">5.1</td><td class="kp">二元函数的概念与几何意义</td><td class="req">理解</td><td class="frq"><span class="star">★★</span></td>
+<td>定义域是平面点集；图像是空间曲面。定义域求解需联立所有约束（根号、对数、分母）。</td></tr>
+
+<tr><td class="num">5.2</td><td class="kp">二重极限与连续</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\lim\limits_{(x,y)\to(x_0,y_0)}f(x,y)=A$ 要求<b>沿任意路径</b>趋近都等于 $A$。<br>
+<b>判不存在的唯一实用方法：</b>取两条不同路径（常用 $y=kx$、$y=x^2$、$y=0$）得到不同极限值，即可断言不存在。
+<b>陷阱：</b>"沿所有直线趋近相等"仍<b>不能</b>证明极限存在（还有抛物线路径），这是概念题的标准陷阱。</td></tr>
+
+<tr><td class="num">5.3</td><td class="kp">偏导数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>对 $x$ 求偏导时把 $y$ 视为常数。<b>分界点处必须用定义：</b>$f_x(0,0)=\lim\limits_{\Delta x\to0}\frac{f(\Delta x,0)-f(0,0)}{\Delta x}$。
+<b>陷阱：</b>混合偏导 $f_{xy}$ 与 $f_{yx}$ 一般不等，相等的条件是"二阶偏导连续"。</td></tr>
+
+<tr><td class="num">5.4</td><td class="kp">全微分与可微性判定</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>可微定义：$\Delta z=A\Delta x+B\Delta y+o(\rho)$，$\rho=\sqrt{\Delta x^2+\Delta y^2}$，且 $A=f_x,B=f_y$。<br>
+<b>逻辑链（必须背下来）：</b><br>
+　偏导<b>连续</b> $\Rightarrow$ <b>可微</b> $\Rightarrow$ <b>偏导存在</b> 且 <b>连续</b>；<br>
+　但所有反向箭头<b>全部不成立</b>。<br>
+<b>反例必须能默写：</b>$f=\sqrt{x^2+y^2}$ 在原点连续、偏导不存在；$f=\frac{xy}{\sqrt{x^2+y^2}}$ 偏导存在但不可微；
+$f=\frac{xy}{x^2+y^2}$（原点补 0）偏导存在但不连续。<br>
+<b>判可微的标准做法：</b>验证 $\lim\limits_{\rho\to0}\dfrac{\Delta z-f_x\Delta x-f_y\Delta y}{\rho}=0$。</td></tr>
+
+<tr><td class="num">5.5</td><td class="kp">多元复合函数链式法则</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$z=f(u,v)$，$u=u(x,y)$，$v=v(x,y)$：
+$\dfrac{\partial z}{\partial x}=\dfrac{\partial f}{\partial u}\dfrac{\partial u}{\partial x}+\dfrac{\partial f}{\partial v}\dfrac{\partial v}{\partial x}$。<br>
+<b>画树状图定项数：</b>从 $z$ 到 $x$ 有几条路径就有几项相加，每条路径相乘。<br>
+<b>抽象函数二阶偏导是高频难点：</b>求 $f_1,f_2$ 的偏导时要注意 $f_1$ <b>仍是 $u,v$ 的函数</b>，必须再走一遍链式法则；
+记号 $f_{12}$ 与 $f_{21}$ 在二阶连续时可互换。</td></tr>
+
+<tr><td class="num">5.6</td><td class="kp">隐函数求导</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>由 $F(x,y,z)=0$ 确定 $z=z(x,y)$：$\dfrac{\partial z}{\partial x}=-\dfrac{F_x}{F_z}$，$\dfrac{\partial z}{\partial y}=-\dfrac{F_y}{F_z}$（$F_z\neq0$）。<br>
+<b>公式的记忆法：</b>"负号 + 分子换成本变量 + 分母是 $z$ 的偏导"。<br>
+<b>方程组情形用雅可比行列式：</b>$\dfrac{\partial u}{\partial x}=-\dfrac{\partial(F,G)}{\partial(x,v)}\Big/\dfrac{\partial(F,G)}{\partial(u,v)}$。
+<b>陷阱：</b>对 $x$ 求导时，$y$ 视为常数但 $z$ 是 $x,y$ 的函数，必须写成 $z_x$。</td></tr>
+
+<tr><td class="num">5.7</td><td class="kp">方向导数与梯度</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\dfrac{\partial f}{\partial \vec l}=f_x\cos\alpha+f_y\cos\beta+f_z\cos\gamma=\nabla f\cdot\vec e_l$，
+其中 $\vec e_l=(\cos\alpha,\cos\beta,\cos\gamma)$ 必须是<b>单位向量</b>。<br>
+$\mathrm{grad}\,f=(f_x,f_y,f_z)$。<b>三个结论：</b>①梯度方向是函数增长最快的方向；②沿梯度方向方向导数取最大值 $|\nabla f|$；
+③梯度与等值面（线）垂直。<br>
+<b>陷阱：</b>题目给的向量若不单位化，必须先除以模——这是本章最高频的计算错误。</td></tr>
+
+<tr><td class="num">5.8</td><td class="kp">空间曲线的切线与法平面</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>参数式 $(x(t),y(t),z(t))$：切向量 $\vec T=(x'(t_0),y'(t_0),z'(t_0))$；<br>
+一般式（两曲面交线）$\begin{cases}F=0\\G=0\end{cases}$：切向量 $\vec T=\vec n_F\times\vec n_G$。<br>
+切线：$\frac{x-x_0}{x'(t_0)}=\frac{y-y_0}{y'(t_0)}=\frac{z-z_0}{z'(t_0)}$；法平面用点法式。</td></tr>
+
+<tr><td class="num">5.9</td><td class="kp">曲面的切平面与法线</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>隐式 $F(x,y,z)=0$：法向量 $\vec n=(F_x,F_y,F_z)\big|_{P_0}$；<br>
+显式 $z=f(x,y)$：法向量 $\vec n=(f_x,f_y,-1)$。<br>
+切平面：$F_x(x-x_0)+F_y(y-y_0)+F_z(z-z_0)=0$；法线：$\frac{x-x_0}{F_x}=\frac{y-y_0}{F_y}=\frac{z-z_0}{F_z}$。<br>
+<b>常考综合：</b>求曲面上某点使切平面平行于给定平面（令 $\vec n$ 与给定法向量共线）。</td></tr>
+
+<tr><td class="num">5.10</td><td class="kp">无条件极值</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>必要：</b>极值点处 $f_x=f_y=0$（或偏导不存在）。<br>
+<b>充分（$AC-B^2$ 判别）：</b>令 $A=f_{xx},B=f_{xy},C=f_{yy}$ 在驻点处取值：<br>
+　$AC-B^2&gt;0$ 且有极值（$A&lt;0$ 极大，$A&gt;0$ 极小）；$AC-B^2&lt;0$ 无极值（鞍点）；$AC-B^2=0$ 失效，需另法。<br>
+<b>陷阱：</b>$AC-B^2=0$ 时不能下结论——这是固定考法。</td></tr>
+
+<tr><td class="num">5.11</td><td class="kp">条件极值与拉格朗日乘数法</td><td class="req">会·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>求 $f(x,y,z)$ 在约束 $\varphi=0$ 下的极值：令 $L=f+\lambda\varphi$，解
+$\begin{cases}L_x=0\\L_y=0\\L_z=0\\\varphi=0\end{cases}$。<br>
+<b>关键技巧（能省一半时间）：</b>解方程组时不要死解，先做比：由 $\frac{f_x}{f_y}=\frac{\varphi_x}{\varphi_y}$ 消去 $\lambda$。<br>
+<b>多个约束：</b>引入多个乘数 $\lambda,\mu$。<b>陷阱：</b>乘数法只给"可能点"，必须结合实际问题意义判定是最大还是最小（应用题通常只有一个候选，直接断言）。</td></tr>
+
+<tr><td class="num">5.12</td><td class="kp">最大值最小值与几何应用</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>有界闭区域上：比较<b>内部驻点</b>＋<b>边界上的最值</b>（边界通常化为一元问题或用拉格朗日）。<br>
+<b>几何应用高频题型：</b>求椭球面内接长方体的最大体积、求点到曲面的最短距离、求平面与坐标面围成的四面体体积最小。
+这类题的标准模型都是"目标函数 + 约束条件 → 拉格朗日"。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章的三条铁律：</b><br>
+① <b>可微 $\not\Leftarrow$ 偏导存在</b>——不要因为算出 $f_x,f_y$ 就断定可微。<br>
+② <b>方向导数里的方向向量必须先单位化</b>——不单位化直接代，答案必错。<br>
+③ <b>抽象函数二阶偏导要"再链一次"</b>——$f_1$ 是关于 $u,v$ 的函数，不是常数。
+</div>
+
+<h3 class="k1">第 6 章　多元函数积分学</h3>
+
+<p class="small"><b>这是数学一的分水岭。</b>本章分值约 20—25 分，几乎每年一道解答题（重积分或曲线曲面积分）＋选择填空若干。
+数二不考曲线曲面积分，这正是数一最难的地方，也是拉开差距的主要战场。建议本章至少读两遍。</p>
+
+<h4>6.1　重积分（二重、三重）</h4>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.1</td><td class="kp">二重积分的概念与性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>几何意义：曲顶柱体体积（$f\ge0$ 时）。性质：线性、区域可加、保序、中值定理 $\iint_D f\,d\sigma=f(\xi,\eta)\cdot S_D$。<br>
+<b>陷阱：</b>$\iint_D 1\,d\sigma=S_D$（面积）——这个"用面积反推"的技巧在化简时极有用。</td></tr>
+
+<tr><td class="num">6.2</td><td class="kp">直角坐标下二重积分</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>X 型区域</b>（先 $y$ 后 $x$）：$\int_a^b dx\int_{y_1(x)}^{y_2(x)}f\,dy$；<b>Y 型</b>反之。<br>
+<b>核心动作是定限：</b>画出区域草图 → 判断是 X 型、Y 型还是必须分割 → 穿线定内限（含变量），投影定外限（常数）。<br>
+<b>交换积分次序</b>是必考技能：当内层积不出（如 $\int e^{x^2}dx$、$\int\frac{\sin x}{x}dx$）时，换序是唯一出路。</td></tr>
+
+<tr><td class="num">6.3</td><td class="kp">极坐标下二重积分</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$x=r\cos\theta,\ y=r\sin\theta$，<b>$d\sigma=r\,dr\,d\theta$（这个 $r$ 绝不能漏）</b>。<br>
+<b>用极坐标的三个信号：</b>①区域含 $x^2+y^2$（圆、扇形、环）；②被积函数含 $x^2+y^2$；③被积函数形如 $f\!\left(\frac yx\right)$。<br>
+<b>陷阱：</b>圆心不在原点的圆（如 $x^2+y^2\le2x$）需写成 $r\le2\cos\theta$，$\theta$ 范围是 $[-\frac\pi2,\frac\pi2]$——极角范围随圆心偏移而变，是最易错处。</td></tr>
+
+<tr><td class="num">6.4</td><td class="kp">对称性简化</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>关于 $x$ 轴对称：</b>若 $f(x,-y)=-f(x,y)$，则积分为 $0$；若 $f$ 关于 $y$ 为偶，则为 $2\iint_{D_{上}}$。<br>
+<b>关于 $y=x$ 对称：</b>$\iint_D f(x,y)d\sigma=\iint_D f(y,x)d\sigma$（"轮换对称性"）——这是化简 $x+y$ 型被积函数的利器。<br>
+<b>陷阱：</b>用对称性前<b>必须先验证区域本身的对称性</b>，区域不对称时套用必错。</td></tr>
+
+<tr><td class="num">6.5</td><td class="kp">三重积分：投影法与截面法</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>投影法（先一后二）：</b>$\iiint_\Omega f\,dV=\iint_{D_{xy}}d\sigma\int_{z_1}^{z_2}f\,dz$，适合"上下曲面明确"。<br>
+<b>截面法（先二后一）：</b>$\int_{c}^{d}dz\iint_{D_z}f\,d\sigma$，适合"截面形状规则且被积函数只含 $z$"。<br>
+<b>选法依据：</b>看被积函数与区域的"哪个方向更简单"，不是看习惯。</td></tr>
+
+<tr><td class="num">6.6</td><td class="kp">柱面坐标与球面坐标</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>柱面坐标：</b>$dV=r\,dr\,d\theta\,dz$，适合"绕 $z$ 轴的旋转体"（含 $x^2+y^2$ 但 $z$ 简单）。<br>
+<b>球面坐标：</b>$x=\rho\sin\varphi\cos\theta,\ y=\rho\sin\varphi\sin\theta,\ z=\rho\cos\varphi$，
+<b>$dV=\rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta$</b>，$\varphi\in[0,\pi]$（极角，从 $z$ 轴正向量起），$\theta\in[0,2\pi]$。<br>
+<b>适用信号：</b>区域是球、锥、球壳，或被积函数含 $x^2+y^2+z^2$。<br>
+<b>陷阱：</b>$\sin\varphi$ 漏写、$\varphi$ 与 $\theta$ 的范围写反（把 $\varphi$ 当成"经度"）——两个错误都极其常见。</td></tr>
+
+<tr><td class="num">6.7</td><td class="kp">重积分的应用</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>体积 $\iiint 1\,dV$；曲面面积 $S=\iint_D\sqrt{1+z_x^2+z_y^2}\,d\sigma$；质量 $\iiint\rho\,dV$；
+质心 $\bar z=\frac{\iiint z\rho\,dV}{\iiint\rho\,dV}$；转动惯量 $I_z=\iiint(x^2+y^2)\rho\,dV$。<br>
+<b>通用模型：</b>取微元 → 写出微元贡献 → 积分。所有应用题都是这一条。</td></tr>
+</table>
+
+<div class="tip">
+<b>重积分的"定限三步法"（背下来能省大量时间）：</b><br>
+<b>①</b> 画区域图（哪怕很粗糙，必须画）；<b>②</b> 选坐标系（看到 $x^2+y^2$ 就想极坐标/柱坐标，看到 $x^2+y^2+z^2$ 就想球坐标）；
+<b>③</b> 定限——"穿过区域的线，进点出点给内限（含变量），投影范围给外限（常数）"。<br>
+定限错了，后面算得再准也是零分。所以本章的时间应该大量花在"画图和定限"上，而不是花在积分技巧上。
+</div>
+
+<h4 style="margin-top:14px">6.2　曲线积分与曲面积分（数一专属，压轴常客）</h4>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.8</td><td class="kp">第一类曲线积分（对弧长）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>记 $\int_L f(x,y)\,ds$，<b>与方向无关</b>（$ds&gt;0$）。计算：参数化后
+$ds=\sqrt{x'^2(t)+y'^2(t)}\,dt$；极坐标 $ds=\sqrt{r^2+r'^2}\,d\theta$。<br>
+<b>陷阱：</b>第一类曲线积分换元后<b>下限必须小于上限</b>，因为 $ds$ 恒正——把上下限写反是本章最常见失分。</td></tr>
+
+<tr><td class="num">6.9</td><td class="kp">第二类曲线积分（对坐标）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>记 $\int_L P\,dx+Q\,dy$，<b>与方向有关</b>（反向变号）。计算：参数化后代入 $dx=x'(t)dt,\ dy=y'(t)dt$，
+<b>下限对应起点、上限对应终点</b>（不一定小在上）。<br>
+<b>一句话区分两类：</b>第一类看"长度"（无向），第二类看"做功"（有向）。</td></tr>
+
+<tr><td class="num">6.10</td><td class="kp">两类曲线积分的关系</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>$\int_L Pdx+Qdy=\int_L(P\cos\alpha+Q\cos\beta)\,ds$，其中 $(\cos\alpha,\cos\beta)$ 是曲线<b>切线方向的单位向量</b>。<br>
+<b>常考：</b>用此式把第二类化为第一类（当弧长容易算时）。</td></tr>
+
+<tr><td class="num">6.11</td><td class="kp">格林公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\oint_L P\,dx+Q\,dy=\iint_D\left(\dfrac{\partial Q}{\partial x}-\dfrac{\partial P}{\partial y}\right)d\sigma$，
+要求 $L$ 是 $D$ 的<b>正向边界</b>（沿 $L$ 走时区域在左手侧，即逆时针）。<br>
+<b>三种用法：</b>①把闭曲线积分化为重积分；②反过来把重积分化为曲线积分（当被积函数复杂时）；
+③求非闭曲线积分——<b>补线法</b>：补一条辅助线使其闭合，再用格林，最后减去补线上的积分。<br>
+<b>陷阱：</b>①$P,Q$ 在 $D$ 内有奇点（如原点处的 $\frac{-y}{x^2+y^2},\frac{x}{x^2+y^2}$）时<b>不能</b>直接用，须挖去奇点（"挖洞法"）；
+②方向写反导致全题符号错。</td></tr>
+
+<tr><td class="num">6.12</td><td class="kp">曲线积分与路径无关</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四个等价命题（必须成套记住）：</b>在<b>单连通</b>区域 $D$ 内，以下等价：<br>
+　① $\int_L Pdx+Qdy$ 与路径无关；② 沿 $D$ 内任一闭曲线积分为 $0$；③ $\dfrac{\partial P}{\partial y}=\dfrac{\partial Q}{\partial x}$ 在 $D$ 内恒成立；
+④ $Pdx+Qdy$ 是某函数的全微分。<br>
+<b>解题套路：</b>先验条件 ③；成立则<b>换一条好算的路径</b>（折线：先水平后竖直）。<br>
+<b>陷阱：</b>"单连通"这个前提不能省——环域上即使 $P_y=Q_x$ 也可能不成立（绕奇点一圈积分不为零）。</td></tr>
+
+<tr><td class="num">6.13</td><td class="kp">二元函数全微分求积</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>求 $u(x,y)$ 使 $du=Pdx+Qdy$。三种方法：<b>①折线积分法</b>
+$u=\int_{x_0}^{x}P(x,y_0)dx+\int_{y_0}^{y}Q(x,y)dy+C$；<b>②凑全微分</b>（观察法）；<b>③偏积分</b>（对 $x$ 积分再对 $y$ 求导定函数）。<br>
+方法①最稳，考场上优先用。</td></tr>
+
+<tr><td class="num">6.14</td><td class="kp">第一类曲面积分（对面积）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>记 $\iint_\Sigma f(x,y,z)\,dS$，<b>与侧无关</b>。计算：投影到 $xOy$ 面，
+$dS=\sqrt{1+z_x^2+z_y^2}\,dxdy$，区域取投影 $D_{xy}$。<br>
+<b>陷阱：</b>投影必须是"一对一"的，若曲面在投影方向有重叠（如球面投影为圆），须<b>分片</b>或改用其他坐标面投影。</td></tr>
+
+<tr><td class="num">6.15</td><td class="kp">第二类曲面积分（对坐标）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>记 $\iint_\Sigma P\,dydz+Q\,dzdx+R\,dxdy$，<b>与侧有关</b>（换侧变号）。<br>
+计算核心：投影转换 $\iint_\Sigma R\,dxdy=\pm\iint_{D_{xy}}R(x,y,z(x,y))\,dxdy$，<b>上侧取"+"、下侧取"−"</b>。<br>
+<b>口诀：</b>"上正下负、前正后负、右正左负"。<br>
+<b>陷阱：</b>三个分量要分别投影到三个坐标面（$dydz$ 投 $yOz$ 面），不能都投到 $xOy$ 面。</td></tr>
+
+<tr><td class="num">6.16</td><td class="kp">两类曲面积分的关系</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\iint_\Sigma(P\cos\alpha+Q\cos\beta+R\cos\gamma)\,dS=\iint_\Sigma P\,dydz+Q\,dzdx+R\,dxdy$，
+$(\cos\alpha,\cos\beta,\cos\gamma)$ 为曲面在点处的<b>单位法向量</b>。<br>
+常用于"把第二类转成第一类"（当 $dS$ 好算时），或配合高斯公式使用。</td></tr>
+
+<tr><td class="num">6.17</td><td class="kp">高斯公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\oiint_\Sigma P\,dydz+Q\,dzdx+R\,dxdy=\iiint_\Omega\left(\dfrac{\partial P}{\partial x}+\dfrac{\partial Q}{\partial y}+\dfrac{\partial R}{\partial z}\right)dV$，
+$\Sigma$ 为 $\Omega$ 的<b>外侧</b>边界曲面。<br>
+<b>这是曲面积分的头号工具</b>：凡是闭曲面（或可补成闭曲面）的第二类曲面积分，优先想高斯。<br>
+<b>补面法：</b>曲面不闭合时补一块平面，用高斯后减去补面上的积分（补面上的积分通常极简单）。<br>
+<b>陷阱：</b>①内侧要加负号；②$\Omega$ 内有奇点时须挖去（与格林公式同理）。</td></tr>
+
+<tr><td class="num">6.18</td><td class="kp">斯托克斯公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\oint_\Gamma P\,dx+Q\,dy+R\,dz=\iint_\Sigma\begin{vmatrix}dydz&amp;dzdx&amp;dxdy\\ \frac{\partial}{\partial x}&amp;\frac{\partial}{\partial y}&amp;\frac{\partial}{\partial z}\\ P&amp;Q&amp;R\end{vmatrix}$，
+$\Gamma$ 与 $\Sigma$ 的定向符合<b>右手法则</b>。<br>
+<b>用途：</b>把空间闭曲线积分化为曲面积分（常选平面为 $\Sigma$，因为其法向量是常向量）。
+<b>陷阱：</b>定向错则全题符号反——这是斯托克斯公式唯一的难点，也是最容易丢分的地方。</td></tr>
+
+<tr><td class="num">6.19</td><td class="kp">散度与旋度</td><td class="req">了解·会算</td><td class="frq"><span class="star">★★★</span></td>
+<td>$\mathrm{div}\,\vec A=\dfrac{\partial P}{\partial x}+\dfrac{\partial Q}{\partial y}+\dfrac{\partial R}{\partial z}$（数，标量）；
+$\mathrm{rot}\,\vec A=\nabla\times\vec A$（向量，行列式展开）。<br>
+<b>常考：</b>求某点处的散度值、判断某场是否为无旋场（$\mathrm{rot}\,\vec A=\vec 0$）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章的"选择决策树"（考场上 30 秒内必须判断出用哪个公式）：</b><br>
+<b>曲线积分：</b>闭曲线 → 格林（平面）／斯托克斯（空间）；非闭 → 先验 $P_y=Q_x$，成立则换路径，不成立则补线用格林。<br>
+<b>曲面积分：</b>闭曲面 → 高斯；非闭曲面 → 补面用高斯（首选），或直接投影转二重积分。<br>
+<b>一旦判断错公式，整题 10—12 分全失。所以本章最该练的不是计算，是"看题 30 秒内定路线"。</b>
+</div>
+
+<h3 class="k1">第 7 章　无穷级数</h3>
+
+<p class="small">本章分值约 15—20 分，<b>数一专属，且几乎年年出解答题</b>（幂级数求和或傅里叶展开）。
+本章的特点是"结论多、方法杂、但套路极其固定"，属于投入产出比很高的章节。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">7.1</td><td class="kp">级数的概念与基本性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>收敛 $\iff$ 部分和数列 $\{S_n\}$ 有极限。<b>收敛的必要条件：</b>$\lim\limits_{n\to\infty}u_n=0$——
+只能用来<b>判发散</b>（$u_n\not\to0$ 必发散），<b>不能判收敛</b>。<br>
+<b>性质：</b>线性组合保持收敛；收敛级数任意加括号仍收敛；<b>但去括号不一定</b>（如 $\sum(-1)^n$）。</td></tr>
+
+<tr><td class="num">7.2</td><td class="kp">两个基准级数</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>几何级数</b> $\sum\limits_{n=0}^\infty aq^n$：$|q|&lt;1$ 收敛（和为 $\frac{a}{1-q}$），$|q|\ge1$ 发散。<br>
+<b>$p$ 级数</b> $\sum\limits_{n=1}^\infty\frac{1}{n^p}$：$p&gt;1$ 收敛，$p\le1$ 发散。<br>
+这两个是所有比较判别法的"标尺"，<b>必须条件反射级熟练</b>。</td></tr>
+
+<tr><td class="num">7.3</td><td class="kp">正项级数判别法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>比较法（极限形式，最常用）：</b>找 $v_n$ 使 $\lim\frac{u_n}{v_n}=c\in(0,+\infty)$，则同敛散。<br>
+<b>比值法：</b>$\lim\frac{u_{n+1}}{u_n}=\rho$：$\rho&lt;1$ 收敛，$\rho&gt;1$ 发散，$\rho=1$ 失效（<b>如 $p$ 级数在 $\rho=1$，故比值法对 $p$ 级数无效</b>）。<br>
+<b>根值法：</b>$\lim\sqrt[n]{u_n}=\rho$，判定同上。<br>
+<b>积分判别法（数一要求）：</b>若 $f$ 单调减且非负，$\sum f(n)$ 与 $\int_1^\infty f(x)dx$ 同敛散——
+专治 $\sum\frac{1}{n\ln n}$ 这类"选不出 $p$"的级数。<br>
+<b>选择顺序：</b>含 $n!$ 或 $a^n$ → 比值法；含 $n$ 次幂 → 根值法；含 $p$ 次方/对数 → 比较法或积分法。</td></tr>
+
+<tr><td class="num">7.4</td><td class="kp">交错级数与莱布尼茨判别法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\sum(-1)^{n-1}u_n$（$u_n&gt;0$）收敛的两个条件：<b>①$u_n$ 单调递减；②$\lim u_n=0$</b>。<br>
+<b>陷阱：</b>两条缺一不可。$u_n=\frac{1}{n}$ 型满足；$u_n=\frac{1}{\sqrt n}$ 满足递减趋于0，收敛；
+但 $u_n=\frac{2+(-1)^n}{n}$ 不单调，即使 $u_n\to0$ 也不能用莱布尼茨（且实际发散）。<br>
+<b>常考：</b>用单调性（作差或求导）证明 $u_{n+1}\le u_n$——这一步是解题的主体工作量。</td></tr>
+
+<tr><td class="num">7.5</td><td class="kp">绝对收敛与条件收敛</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>核心关系：</b>绝对收敛 $\Rightarrow$ 收敛；反之不成立（如 $\sum\frac{(-1)^{n-1}}{n}$ 条件收敛）。<br>
+<b>判定流程：</b>先看 $\sum|u_n|$ 是否收敛 → 收敛即绝对收敛；不收敛再用莱布尼茨判 $\sum u_n$ → 收敛即条件收敛。<br>
+<b>重要结论：</b>绝对收敛级数可任意重排求和不变；条件收敛级数重排可得到任意和（黎曼定理）。</td></tr>
+
+<tr><td class="num">7.6</td><td class="kp">幂级数的收敛半径与收敛域</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>对 $\sum a_n(x-x_0)^n$：$R=\lim\limits_{n\to\infty}\left|\dfrac{a_n}{a_{n+1}}\right|$ 或 $R=\dfrac{1}{\lim\sqrt[n]{|a_n|}}$。<br>
+收敛区间为 $(x_0-R,\,x_0+R)$（开）；<b>收敛域必须单独检验两个端点</b> $x=x_0\pm R$——端点代入后变成一个数项级数，用第 7.2—7.5 条的方法判。<br>
+<b>陷阱：</b>①缺项级数（如 $\sum a_n x^{2n}$）不能直接套公式，须先作变量代换 $t=x^2$；②端点必检，不检直接扣分。</td></tr>
+
+<tr><td class="num">7.7</td><td class="kp">幂级数的性质（逐项求导与积分）</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>在收敛区间内，和函数连续、可逐项求导、可逐项积分，且<b>收敛半径不变</b>（但端点敛散性可能改变）。<br>
+这条性质是"求和函数"的理论依据：$\sum na_nx^{n-1}=\left(\sum a_nx^n\right)'$。</td></tr>
+
+<tr><td class="num">7.8</td><td class="kp">幂级数求和函数</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四步套路（几乎覆盖所有题）：</b><br>
+<b>①</b> 求收敛域；<b>②</b> 通过<b>提取公因子</b>把通项凑成标准形式（如把 $x^{n+1}$ 提成 $x\cdot x^n$）；
+<b>③</b> 设法消去系数：分母有 $n$ → 求导；分子有 $n$ → 积分；<b>④</b> 化成已知和函数（几何级数 $\sum x^n=\frac{1}{1-x}$ 是所有推导的源头），再往回积/求导。<br>
+<b>必记：</b>$\sum\limits_{n=0}^\infty x^n=\frac{1}{1-x}$，$\sum\limits_{n=1}^\infty nx^{n-1}=\frac{1}{(1-x)^2}$，$\sum\limits_{n=0}^\infty\frac{x^n}{n!}=e^x$。</td></tr>
+
+<tr><td class="num">7.9</td><td class="kp">函数展开成幂级数</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>五个必背麦克劳林展开式：</b><br>
+$e^x=\sum\frac{x^n}{n!}$；$\sin x=\sum\frac{(-1)^n x^{2n+1}}{(2n+1)!}$；$\cos x=\sum\frac{(-1)^nx^{2n}}{(2n)!}$；
+$\ln(1+x)=\sum\frac{(-1)^{n-1}x^n}{n}$（$-1&lt;x\le1$）；$(1+x)^\alpha=1+\alpha x+\frac{\alpha(\alpha-1)}{2!}x^2+\cdots$（$|x|&lt;1$）。<br>
+$\frac{1}{1-x}=\sum x^n$（$|x|&lt;1$）。<br>
+<b>间接展开法（考场上唯一实用的方法）：</b>通过变量代换、四则运算、求导积分，把目标函数化到上面五个之一。<b>不要用直接法（求 $f^{(n)}(0)$）。</b></td></tr>
+
+<tr><td class="num">7.10</td><td class="kp">傅里叶级数</td><td class="req">了解·会展开</td><td class="frq"><span class="star">★★★★</span></td>
+<td>周期 $2l$ 的函数：$f(x)\sim\dfrac{a_0}{2}+\sum\limits_{n=1}^\infty\left(a_n\cos\frac{n\pi x}{l}+b_n\sin\frac{n\pi x}{l}\right)$，
+其中 $a_n=\dfrac1l\int_{-l}^{l}f(x)\cos\frac{n\pi x}{l}dx$，$b_n=\dfrac1l\int_{-l}^{l}f(x)\sin\frac{n\pi x}{l}dx$。<br>
+<b>奇函数 → 只含正弦项（$a_n=0$）；偶函数 → 只含余弦项（$b_n=0$）。</b>这是最省力的切入点。<br>
+<b>狄利克雷定理：</b>级数在连续点收敛于 $f(x)$，在间断点收敛于 $\dfrac{f(x^-)+f(x^+)}{2}$，在端点收敛于 $\dfrac{f(-l^+)+f(l^-)}{2}$。<br>
+<b>常考：</b>给出 $f(x)$ 求某点处级数的和——不必求和函数，直接用狄利克雷定理代值即可（这是最省时的解法）。<br>
+<b>[0,l] 上的正弦/余弦级数：</b>先作奇延拓或偶延拓，再套公式。正弦级数对应奇延拓，余弦级数对应偶延拓。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章三条保命结论：</b><br>
+① <b>比值法在 $\rho=1$ 时失效</b>——遇到 $p$ 级数、含 $n$ 的多项式之比，必须改用比较法。<br>
+② <b>幂级数收敛域必须检验端点</b>——只写 $(x_0-R,x_0+R)$ 是半成品答案，端点不判直接失分。<br>
+③ <b>傅里叶级数求某点和，用狄利克雷定理代值</b>，不要真的去算 $a_n,b_n$ 再求和——那是 20 分钟和 2 分钟的区别。
+</div>
+
+<h3 class="k1">第 8 章　常微分方程</h3>
+
+<p class="small">本章分值约 10—12 分，通常是一个填空 + 解答题的一个小问。<b>这是全书"套路化程度最高"的一章</b>——
+每一种方程都有固定解法，认对类型就等于做对一半。所以本章的核心能力是<b>识别类型</b>，不是计算。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">8.1</td><td class="kp">基本概念</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>阶＝最高阶导数的阶数；通解含<b>独立</b>任意常数个数＝阶数；特解由初始条件确定。<br>
+<b>陷阱：</b>"通解"必须包含全部解（如 $y'=0$ 的通解 $y=C$，不缺解）；奇解（如 $y'=\sqrt{y}$ 的 $y=0$）不包含在通解中。</td></tr>
+
+<tr><td class="num">8.2</td><td class="kp">可分离变量方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>形如 $\frac{dy}{dx}=f(x)g(y)$：分离为 $\frac{dy}{g(y)}=f(x)dx$ 再两边积分。<br>
+<b>陷阱：</b>分离时除以 $g(y)$ 会<b>丢掉 $g(y)=0$ 的解</b>，必须单独检查并补回。</td></tr>
+
+<tr><td class="num">8.3</td><td class="kp">齐次方程</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>形如 $\frac{dy}{dx}=\varphi\!\left(\frac yx\right)$：令 $u=\frac yx$，则 $y=ux$，$y'=u+xu'$，化为可分离方程。<br>
+<b>识别信号：</b>分子分母同为 $x,y$ 的同次齐次函数。</td></tr>
+
+<tr><td class="num">8.4</td><td class="kp">一阶线性微分方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>标准形 $y'+P(x)y=Q(x)$，通解公式：
+$$y=e^{-\int P(x)dx}\left[\int Q(x)e^{\int P(x)dx}dx+C\right]$$
+<b>这是本章唯一必须背的公式，也是最常考的一格。</b><br>
+<b>陷阱：</b>用前必须先化为标准形（把 $y'$ 的系数化为 1），否则 $P,Q$ 取错。</td></tr>
+
+<tr><td class="num">8.5</td><td class="kp">伯努利方程</td><td class="req">了解·会解</td><td class="frq"><span class="star">★★</span></td>
+<td>形如 $y'+P(x)y=Q(x)y^n$（$n\neq0,1$）：令 $z=y^{1-n}$，化为关于 $z$ 的一阶线性方程。<br>
+<b>注意：</b>$n&gt;0$ 时 $y=0$ 也是解。</td></tr>
+
+<tr><td class="num">8.6</td><td class="kp">全微分方程</td><td class="req">了解·会解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$Pdx+Qdy=0$ 且 $\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}$，则存在 $u(x,y)$ 使 $du=Pdx+Qdy$，通解为 $u=C$。<br>
+（求 $u$ 的方法与第 6.13 条"全微分求积"完全一致，可交叉复习。）
+不满足条件时可找积分因子（如 $\frac{1}{x^2}$、$\frac{1}{y^2}$）——但这属于技巧，不必重点投入。</td></tr>
+
+<tr><td class="num">8.7</td><td class="kp">可降阶的高阶方程</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>三种固定形态：<br>
+<b>①</b> $y^{(n)}=f(x)$：直接连积 $n$ 次。<br>
+<b>②</b> $y''=f(x,y')$（<b>缺 $y$</b>）：令 $p=y'$，则 $y''=p'$，降为一阶。<br>
+<b>③</b> $y''=f(y,y')$（<b>缺 $x$</b>）：令 $p=y'$，则 $y''=p\frac{dp}{dy}$，以降 $y$ 为自变量。<br>
+<b>识别口诀：</b>"<b>缺谁，就以谁为自变量换元</b>"——这是判断用 ② 还是 ③ 的唯一依据。</td></tr>
+
+<tr><td class="num">8.8</td><td class="kp">线性方程解的结构</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>齐次：</b>解的任意线性组合仍是解（解空间是线性空间）。<br>
+<b>非齐次：</b>通解 ＝ 齐次通解 ＋ 非齐次一个特解。<br>
+<b>叠加原理：</b>若 $y_1,y_2$ 分别是右端为 $f_1,f_2$ 的方程的解，则 $y_1+y_2$ 是右端为 $f_1+f_2$ 的方程的解。<br>
+<b>常考：</b>给出三个特解，问通解形式——先取两两之差得齐次解，验证线性无关，再拼。</td></tr>
+
+<tr><td class="num">8.9</td><td class="kp">二阶常系数齐次线性</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$y''+py'+qy=0$，特征方程 $r^2+pr+q=0$，判别式 $\Delta=p^2-4q$：<br>
+<b>$\Delta&gt;0$：</b>$y=C_1e^{r_1x}+C_2e^{r_2x}$；<br>
+<b>$\Delta=0$：</b>$y=(C_1+C_2x)e^{rx}$（<b>多乘一个 $x$</b>）；<br>
+<b>$\Delta&lt;0$：</b>$y=e^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)$，$\alpha=-\frac p2,\ \beta=\frac{\sqrt{4q-p^2}}{2}$。<br>
+<b>高阶同理：</b>每个单实根给一项 $e^{rx}$，$k$ 重根给 $(C_1+C_2x+\cdots+C_kx^{k-1})e^{rx}$，一对共轭复根给两项。</td></tr>
+
+<tr><td class="num">8.10</td><td class="kp">二阶常系数非齐次（待定系数法）</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>型一：</b>$f(x)=P_m(x)e^{\lambda x}$ → 设 $y^*=x^kQ_m(x)e^{\lambda x}$，其中 <b>$k$ ＝ $\lambda$ 作为特征根的重数（0 或 1，重根则 2）</b>。<br>
+<b>型二：</b>$f(x)=e^{\alpha x}\big[P_l(x)\cos\beta x+P_n(x)\sin\beta x\big]$ → 设
+$y^*=x^ke^{\alpha x}\big[R_m^{(1)}\cos\beta x+R_m^{(2)}\sin\beta x\big]$，$m=\max(l,n)$，$k$ 视 $\alpha\pm\beta i$ 是否为特征根取 0 或 1。<br>
+<b>陷阱：</b>①$k$ 取错是最常见的错误——务必先解特征方程比对；②型二中 $R^{(1)},R^{(2)}$ 都要写全（哪怕 $f$ 只含 $\cos$），否则待定系数会缺项。</td></tr>
+
+<tr><td class="num">8.11</td><td class="kp">欧拉方程</td><td class="req">会</td><td class="frq"><span class="star">★★</span></td>
+<td>形如 $x^2y''+pxy'+qy=f(x)$：令 $x=e^t$（$t=\ln x$），则 $xy'=\frac{dy}{dt}$，$x^2y''=\frac{d^2y}{dt^2}-\frac{dy}{dt}$，化为常系数。<br>
+<b>陷阱：</b>换元后别忘了把 $f(x)$ 中的 $x$ 也换成 $e^t$。</td></tr>
+
+<tr><td class="num">8.12</td><td class="kp">微分方程的应用</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>两类：<b>几何应用</b>（由切线、法线、曲率、面积等条件列方程）；<b>物理应用</b>（变化率正比、牛顿冷却、混合问题、抛体加阻力）。<br>
+<b>通用步骤：</b>设未知函数 → 用"变化率＝导数"翻译题设 → 定初始条件 → 解 → 用实际意义取舍。<br>
+<b>陷阱：</b>初始条件必须从题面明确给出，不能自行假设。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章的识别流程图（做题时按顺序问自己三句）：</b><br>
+<b>①</b> 是一阶吗？能不能分离变量？→ 不能则看是否齐次（$\varphi(y/x)$）、是否线性（$y'+Py=Q$）、是否伯努利（$y^n$）。<br>
+<b>②</b> 是二阶可降阶吗？缺 $y$ 还是缺 $x$？→ 缺 $y$ 令 $p=y'$（$y''=p'$）；缺 $x$ 令 $p=y'$（$y''=p\frac{dp}{dy}$）。<br>
+<b>③</b> 是常系数线性吗？→ 先解特征方程，再按右端类型设特解，注意 $k$ 的取值。<br>
+这三问覆盖了考纲内所有方程类型。<b>把这三问背下来，比记住十个公式有用。</b>
+</div>
+
+<h2 class="pb">三、线性代数（约 20%，32 分）</h2>
+
+<p class="legend">共 6 章。<b>线代的特点与高数完全不同：高数是"方法多"，线代是"概念链密"。</b>
+线代的六章不是并列关系，而是一条单向依赖链——行列式 → 矩阵 → 向量 → 方程组 → 特征值 → 二次型。
+前一环不牢，后面全部悬空。所以线代复习<b>不能跳章</b>，这是它和高数最大的区别。</p>
+
+<div class="box">
+<b>为什么很多人"线代看了三遍还是不会做题"？</b><br>
+因为线代的题目几乎不考"单一知识点"，而是考<b>知识点之间的等价关系</b>。举一个几乎每年都考的例子：<br>
+"$A$ 可逆" $\iff$ "$|A|\neq0$" $\iff$ "$r(A)=n$" $\iff$ "$A$ 的列向量组线性无关" $\iff$ "$Ax=0$ 只有零解" $\iff$ "$Ax=b$ 有唯一解" $\iff$ "$0$ 不是 $A$ 的特征值"。<br>
+这七个说法是同一件事。考试就是把其中一个当条件、另一个当结论来问你。所以线代的正确学法不是"背定理"，
+而是<b>把这些等价的链条串成一串</b>——这也是下面每章我都会给一张"等价链"的原因。
+</div>
+
+<h3 class="k2">第 1 章　行列式</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">1.1</td><td class="kp">行列式的概念与性质</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td><b>六条性质必须熟练：</b>①转置不变 $|A^T|=|A|$；②互换两行变号；③某行乘 $k$，行列式乘 $k$；
+④某行加上另一行的 $k$ 倍，值不变；⑤两行成比例则为 $0$；⑥$|kA|=k^n|A|$（<b>$n$ 次方，最易错</b>）。<br>
+<b>陷阱：</b>$|A+B|\neq|A|+|B|$；$|A+B|$ 一般无法拆开。这是选择题的固定陷阱。</td></tr>
+
+<tr><td class="num">1.2</td><td class="kp">按行（列）展开定理</td><td class="req">会应用</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$|A|=\sum\limits_{j=1}^na_{ij}A_{ij}$（$A_{ij}$ 为代数余子式，带符号 $(-1)^{i+j}$）。<br>
+<b>关键结论（极高频）：</b>$\sum\limits_{j}a_{ij}A_{kj}=|A|\cdot\delta_{ik}$，即"<b>本行元素乘本行余子式＝$|A|$，本行元素乘他行余子式＝$0$</b>"。
+这条直接推出伴随矩阵的核心性质 $AA^*=|A|E$。</td></tr>
+
+<tr><td class="num">1.3</td><td class="kp">行列式的计算</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>三条主路线：<br>
+<b>①化三角：</b>用行变换消成上三角，对角线相乘（最通用）。<br>
+<b>②造零展开：</b>把某行（列）消到只剩一个非零元，再展开降阶。<br>
+<b>③特殊结构：</b>"爪型""箭型"用"制造行和相等"的手法；范德蒙德行列式直接套公式 $\prod_{i&lt;j}(x_j-x_i)$。<br>
+<b>陷阱：</b>行变换用"倍加"没问题，但用"互换"或"倍乘"时必须记录对值的改变。</td></tr>
+
+<tr><td class="num">1.4</td><td class="kp">抽象行列式</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>已知 $|A|$ 求 $|A^*|$、$|A^{-1}|$、$|kA|$、$|A^T|$、$|A^n|$、$|(A^*)^*|$。<br>
+<b>公式链：</b>$|A^{-1}|=\frac{1}{|A|}$；$|A^*|=|A|^{n-1}$；$|A^k|=|A|^k$；$|kA|=k^n|A|$。<br>
+<b>常考：</b>$|A+B|$ 型无法直接算时，用 $A+B=A(E+A^{-1}B)$ 拆成乘积。</td></tr>
+</table>
+
+<h3 class="k2">第 2 章　矩阵</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">2.1</td><td class="kp">矩阵运算与特殊矩阵</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>加法、数乘、乘法、转置。特殊矩阵：单位、数量、对角、三角、对称（$A^T=A$）、反对称（$A^T=-A$，<b>其主对角元必为 0</b>）。<br>
+<b>陷阱：</b>①$AB\neq BA$（一般不交换）；②$AB=0$ <b>推不出</b> $A=0$ 或 $B=0$；③$AB=AC$ 且 $A\neq0$ <b>推不出</b> $B=C$（除非 $A$ 可逆）。这三条是选择题的常客。</td></tr>
+
+<tr><td class="num">2.2</td><td class="kp">方阵的幂与行列式</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$|AB|=|A||B|$（<b>最重要的一条</b>）；$A^k$ 的计算：找规律（对角矩阵直接取幂）、用 $A=\lambda E+B$ 且 $B$ 幂零展开。</td></tr>
+
+<tr><td class="num">2.3</td><td class="kp">逆矩阵</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>可逆的等价链（必背全套）：</b>$A$ 可逆 $\iff |A|\neq0$ $\iff r(A)=n$ $\iff$ $A$ 的列（行）向量组线性无关
+$\iff Ax=0$ 只有零解 $\iff$ $A$ 与 $E$ 等价 $\iff$ $A$ 可表示为初等矩阵之积 $\iff$ $0$ 不是特征值。<br>
+<b>性质：</b>$(AB)^{-1}=B^{-1}A^{-1}$（<b>顺序反转</b>）；$(A^T)^{-1}=(A^{-1})^T$；$(kA)^{-1}=\frac1kA^{-1}$。<br>
+<b>陷阱：</b>$(A+B)^{-1}\neq A^{-1}+B^{-1}$。</td></tr>
+
+<tr><td class="num">2.4</td><td class="kp">伴随矩阵</td><td class="req">理解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>核心公式：</b>$AA^*=A^*A=|A|E$，故 $A^{-1}=\frac{1}{|A|}A^*$。<br>
+<b>秩的结论（必考）：</b>$r(A^*)=\begin{cases}n,&amp;r(A)=n\\ 1,&amp;r(A)=n-1\\ 0,&amp;r(A)&lt;n-1\end{cases}$<br>
+<b>其他：</b>$|A^*|=|A|^{n-1}$，$(A^*)^*=A$ 的反号理解、$(A^*)^{-1}=(A^{-1})^*=\frac{A}{|A|}$。<br>
+<b>陷阱：</b>$r(A)=n-1$ 时 $r(A^*)=1$（不是 $n-1$），这是最易错的一格。</td></tr>
+
+<tr><td class="num">2.5</td><td class="kp">初等变换与初等矩阵</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>三种初等变换对应三类初等矩阵（对 $E$ 做一次同种变换）。<b>核心结论：</b>对 $A$ 作初等行变换 ＝ 左乘相应初等矩阵；
+列变换 ＝ 右乘。<br>
+<b>求逆的实用方法：</b>$(A\mid E)\xrightarrow{\text{行变换}}(E\mid A^{-1})$。<br>
+<b>陷阱：</b>初等矩阵的逆仍是同类初等矩阵，但"倍乘"的逆取倒数、"倍加"的逆取相反数。</td></tr>
+
+<tr><td class="num">2.6</td><td class="kp">矩阵的秩</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>定义：最高阶非零子式的阶数（等价于行阶梯形中非零行的行数）。<br>
+<b>必记不等式：</b>$r(A+B)\le r(A)+r(B)$；$r(AB)\le\min\{r(A),r(B)\}$；$r(A)+r(B)-n\le r(AB)$（<b>西尔维斯特不等式</b>，常考）；
+$A$ 可逆时 $r(AB)=r(B)$。<br>
+<b>陷阱：</b>$r(A)=r(A^T)=r(A^TA)=r(AA^T)$——这个等式经常用来"把抽象问题转成可算的"。</td></tr>
+
+<tr><td class="num">2.7</td><td class="kp">分块矩阵</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>分块后按普通矩阵法则运算。常用：分块对角矩阵的逆、分块三角矩阵的逆、分块乘法的"行×列"特征。<br>
+<b>常考：</b>$\begin{pmatrix}A&amp;0\\0&amp;B\end{pmatrix}^{-1}=\begin{pmatrix}A^{-1}&amp;0\\0&amp;B^{-1}\end{pmatrix}$；
+$\begin{pmatrix}0&amp;A\\B&amp;0\end{pmatrix}^{-1}=\begin{pmatrix}0&amp;B^{-1}\\A^{-1}&amp;0\end{pmatrix}$（<b>位置互换</b>）。</td></tr>
+</table>
+
+<h3 class="k2">第 3 章　向量</h3>
+
+<p class="small"><b>本章是整条线代链上最关键的一环</b>——它把"矩阵"和"方程组"连接起来。
+几乎所有线代解答题的本质都是"讨论向量组的线性相关性"。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">3.1</td><td class="kp">线性组合与线性表示</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\beta$ 可由 $\alpha_1,\dots,\alpha_s$ 线性表示 $\iff$ 方程组 $(\alpha_1\cdots\alpha_s)x=\beta$ 有解
+$\iff$ <b>$r(\alpha_1,\dots,\alpha_s)=r(\alpha_1,\dots,\alpha_s,\beta)$</b>（增广后秩不变）。<br>
+<b>这是把"表示问题"翻译成"秩的比较"的标准动作，必须条件反射。</b></td></tr>
+
+<tr><td class="num">3.2</td><td class="kp">线性相关与线性无关</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>定义：</b>存在不全为零的 $k_1,\dots,k_s$ 使 $k_1\alpha_1+\cdots+k_s\alpha_s=0$ 则相关；只有全零解则无关。<br>
+<b>四个必背判据：</b><br>
+① $\alpha_1,\dots,\alpha_s$ 线性无关 $\iff$ $r=s$（向量个数）；<br>
+② <b>$s&gt;n$（个数超过维数）时必线性相关</b>；<br>
+③ 含零向量的向量组必相关；<br>
+④ 部分相关 ⇒ 整体相关；整体无关 ⇒ 部分无关（<b>方向不能反</b>）。<br>
+<b>高频结论：</b>"无关组接上一个向量后变相关" $\Rightarrow$ 该向量可由原组<b>唯一</b>线性表示。</td></tr>
+
+<tr><td class="num">3.3</td><td class="kp">极大线性无关组与秩</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>极大无关组：本身无关，再加任一向量就相关。其含向量个数＝向量组的秩。<br>
+<b>求法：</b>把向量组作<b>列</b>拼成矩阵 → 初等行变换化行阶梯形 → 主元所在列对应的原向量即极大无关组。<br>
+<b>陷阱：</b>极大无关组不唯一，但<b>秩唯一</b>；用行变换后得到的阶梯形向量直接当答案（是错的，必须回到原向量）。</td></tr>
+
+<tr><td class="num">3.4</td><td class="kp">向量组等价</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>两向量组可互相线性表示则等价。判据：$r(\mathrm{I})=r(\mathrm{II})=r(\mathrm{I},\mathrm{II})$。<br>
+<b>陷阱：</b>等价 $\Rightarrow$ 秩相等，但<b>秩相等 $\not\Rightarrow$ 等价</b>（还需能互相表示）。</td></tr>
+
+<tr><td class="num">3.5</td><td class="kp">向量空间、基与坐标</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>$n$ 维向量空间的基＝极大无关组；维数＝秩；坐标＝在该基下的表示系数。<br>
+<b>子空间：</b>对加法和数乘封闭的非空子集（如齐次方程组的解空间，维数 $=n-r(A)$）。</td></tr>
+
+<tr><td class="num">3.6</td><td class="kp">基变换与过渡矩阵</td><td class="req">了解·会求</td><td class="frq"><span class="star">★★</span></td>
+<td>$(\beta_1,\dots,\beta_n)=(\alpha_1,\dots,\alpha_n)C$，$C$ 为过渡矩阵（由 $\beta$ 在 $\alpha$ 下的坐标作列拼成）。<br>
+坐标变换：$x=Cx'$（<b>坐标的变换与基的变换"反向"</b>，这是最容易搞混的一点）。<br>
+<b>性质：</b>过渡矩阵必可逆。</td></tr>
+
+<tr><td class="num">3.7</td><td class="kp">内积与施密特正交化</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$(\alpha,\beta)=\alpha^T\beta=\sum a_ib_i$；$|\alpha|=\sqrt{(\alpha,\alpha)}$；正交 $\iff$ 内积为 $0$。<br>
+<b>施密特正交化（必须会手算）：</b>
+$\beta_1=\alpha_1$；$\beta_2=\alpha_2-\dfrac{(\alpha_2,\beta_1)}{(\beta_1,\beta_1)}\beta_1$；
+$\beta_3=\alpha_3-\dfrac{(\alpha_3,\beta_1)}{(\beta_1,\beta_1)}\beta_1-\dfrac{(\alpha_3,\beta_2)}{(\beta_2,\beta_2)}\beta_2$，…，最后各自单位化。<br>
+<b>用途：</b>主要服务于第 6 章"用正交变换化二次型为标准形"。</td></tr>
+
+<tr><td class="num">3.8</td><td class="kp">正交矩阵</td><td class="req">了解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$Q^TQ=E$，即 $Q^{-1}=Q^T$。<b>三个性质：</b>①$|Q|=\pm1$；②$Q$ 的列（行）向量组是规范正交基；
+③正交变换保持向量长度与内积不变（几何上是旋转/反射，不改变图形形状）。</td></tr>
+</table>
+
+<h3 class="k2">第 4 章　线性方程组</h3>
+
+<p class="small"><b>这是线代解答题的必考题位</b>（几乎每年一道 12 分）。核心只有一句：
+<b>把"解的情况"全部翻译成"秩的比较"。</b></p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">4.1</td><td class="kp">克拉默法则</td><td class="req">会用</td><td class="frq"><span class="star">★★</span></td>
+<td>当 $|A|\neq0$ 时，$Ax=b$ 有唯一解 $x_i=\dfrac{|A_i|}{|A|}$（$A_i$ 为第 $i$ 列换成 $b$）。<br>
+<b>陷阱：</b>只适用"方程个数＝未知数个数且系数行列式非零"；推论"齐次方程组 $|A|\neq0$ 时只有零解"更常用。</td></tr>
+
+<tr><td class="num">4.2</td><td class="kp">齐次方程组 $Ax=0$</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必有零解；有非零解 $\iff r(A)&lt;n$</b>（$n$ 为未知数个数）。<br>
+<b>基础解系</b>含 $n-r(A)$ 个线性无关的解向量，通解为它们的任意线性组合。<br>
+<b>求法：</b>化行最简形 → 主元变量用自由变量表示 → 自由变量依次取 $(1,0,\dots),(0,1,\dots)$ 得基础解系。<br>
+<b>陷阱：</b>基础解系的个数是 $n-r$，不是 $r$，也不是 $n$。</td></tr>
+
+<tr><td class="num">4.3</td><td class="kp">非齐次方程组 $Ax=b$</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>有解判据：</b>$r(A)=r(A\mid b)$（否则无解）。<br>
+<b>三种情形：</b>①$r(A)=r(A\mid b)=n$ → 唯一解；②$r(A)=r(A\mid b)&lt;n$ → 无穷多解；③$r(A)&lt;r(A\mid b)$ → 无解。<br>
+<b>通解结构：</b>$x=\eta^*+k_1\xi_1+\cdots+k_{n-r}\xi_{n-r}$（一个特解 ＋ 齐次通解）。<br>
+<b>常考讨论题：</b>含参数 $\lambda$ 的方程组，问 $\lambda$ 取何值时有唯一解/无穷多解/无解——<b>标准做法是化行阶梯形后按主元讨论，不要用行列式硬算</b>（行列式只能判唯一解）。</td></tr>
+
+<tr><td class="num">4.4</td><td class="kp">解的性质与结构</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>齐次解的线性组合仍是解；非齐次两解之差是齐次解；非齐次解＋齐次解仍是非齐次解。<br>
+<b>高频题型：</b>给出 $Ax=b$ 的几个特解，求通解——用"差"造齐次解，再验证线性无关性，最后拼成通解。</td></tr>
+
+<tr><td class="num">4.5</td><td class="kp">解空间</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>齐次方程组的全体解构成 $\mathbb{R}^n$ 的子空间，维数 $=n-r(A)$，基础解系即其一组基。<br>
+<b>结论：</b>$r(A)+r(B)\le n$ 型不等式常与解空间维数挂钩（$B$ 的列向量都是 $Ax=0$ 的解）。</td></tr>
+</table>
+
+<h3 class="k2">第 5 章　特征值与特征向量</h3>
+
+<p class="small">本章与第 6 章合计是线代解答题的<b>第二个必考位</b>。两章本质上是同一件事的两种语言：
+特征值问题是"把矩阵化简到对角形"，二次型是"用这套工具把曲面方程化简"。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">5.1</td><td class="kp">定义与求法</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$A\alpha=\lambda\alpha$（$\alpha\neq0$）。<b>求法：</b>解特征方程 $|A-\lambda E|=0$ 得特征值，再对每个 $\lambda$ 解 $(A-\lambda E)x=0$ 得特征向量。<br>
+<b>陷阱：</b>特征向量不能是零向量；同一特征值的特征向量任意非零线性组合仍是特征向量，但<b>不同特征值的特征向量之和不是特征向量</b>。</td></tr>
+
+<tr><td class="num">5.2</td><td class="kp">特征值的性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必背三条：</b>①$\sum\lambda_i=\mathrm{tr}(A)=\sum a_{ii}$（迹）；②$\prod\lambda_i=|A|$；③不同特征值对应的特征向量<b>线性无关</b>。<br>
+<b>矩阵函数的特征值（高频）：</b>若 $\lambda$ 是 $A$ 的特征值，则<br>
+　$A^k\to\lambda^k$；$A^{-1}\to\frac1\lambda$；$A^*\to\frac{|A|}{\lambda}$；$f(A)\to f(\lambda)$；$A^T$ 与 $A$ 同特征值。<br>
+<b>陷阱：</b>特征值相同<b>不代表</b>矩阵相似；但若都可对角化且特征值相同，则相似。</td></tr>
+
+<tr><td class="num">5.3</td><td class="kp">相似矩阵</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$A\sim B$ 定义：存在可逆 $P$ 使 $P^{-1}AP=B$。<br>
+<b>相似不变量（必背）：</b>特征多项式、特征值、迹、行列式、秩（这些相同是"必要条件"）。<br>
+<b>陷阱：</b>这些量相同<b>不能</b>推出相似——判断相似的唯一可靠方法是"看是否都能对角化且特征值相同"。</td></tr>
+
+<tr><td class="num">5.4</td><td class="kp">可相似对角化的条件</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>充要条件：</b>$A$ 有 $n$ 个线性无关的特征向量。<br>
+<b>等价表述（最实用）：</b>对每个特征值，<b>几何重数 ＝ 代数重数</b>，即 $n-r(A-\lambda_iE)=m_i$（$m_i$ 为 $\lambda_i$ 的重数）。<br>
+<b>两个充分条件：</b>①$n$ 个特征值互不相同（必可对角化）；②$A$ 是实对称矩阵（必可正交对角化）。<br>
+<b>陷阱：</b>"有 $n$ 个特征值"不等于"可对角化"（重根情形需单独验）；"可对角化"也不要求特征值互异。</td></tr>
+
+<tr><td class="num">5.5</td><td class="kp">实对称矩阵</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>三条性质（每年必用）：</b><br>
+① 特征值<b>全为实数</b>；<br>
+② 不同特征值对应的特征向量<b>必正交</b>（不只是线性无关）；<br>
+③ 必存在<b>正交矩阵</b> $Q$ 使 $Q^{-1}AQ=Q^TAQ=\Lambda$（对角阵）。<br>
+<b>k 重特征值必有 k 个线性无关的特征向量</b>——这是实对称矩阵独有的、也是它能正交对角化的根本原因。<br>
+<b>操作要点：</b>同一特征值取多个特征向量时，<b>必须自己施密特正交化</b>；不同特征值的不用管（已正交）。</td></tr>
+</table>
+
+<h3 class="k2">第 6 章　二次型</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.1</td><td class="kp">二次型及其矩阵表示</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$f(x_1,\dots,x_n)=x^TAx$，$A$ 为<b>对称矩阵</b>（$a_{ii}$ 是 $x_i^2$ 的系数，$a_{ij}=a_{ji}$ 是 $x_ix_j$ 系数的<b>一半</b>）。<br>
+<b>陷阱（最高频）：</b>交叉项系数必须除以 2 才写到 $a_{ij}$ 和 $a_{ji}$ 上——写成原系数是本章最常见的错误。</td></tr>
+
+<tr><td class="num">6.2</td><td class="kp">合同变换与合同矩阵</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$A$ 与 $B$ 合同：存在可逆 $C$ 使 $C^TAC=B$。几何意义：同一二次型在两组基下的矩阵。<br>
+<b>关键区分（必考）：</b><br>
+　<b>相似</b> $P^{-1}AP=B$ —— 保持特征值；<br>
+　<b>合同</b> $C^TAC=B$ —— 保持正负惯性指数（不保持特征值）。<br>
+　实对称矩阵中：<b>相似 ⟺ 合同 ⟺ 特征值相同</b>（这条特殊结论要会区分一般情形）。</td></tr>
+
+<tr><td class="num">6.3</td><td class="kp">惯性定理与规范形</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>任一实二次型经可逆线性变换可化为标准形，且<b>正项个数 $p$（正惯性指数）与负项个数 $q$（负惯性指数）由二次型唯一确定</b>，与变换方式无关。<br>
+规范形：$y_1^2+\cdots+y_p^2-y_{p+1}^2-\cdots-y_{p+q}^2$，秩 $=p+q$。<br>
+<b>惯性指数与特征值的关系：</b>$p$ ＝ 正特征值个数，$q$ ＝ 负特征值个数。所以求惯性指数最省力的方法往往是先算特征值（或看顺序主子式符号）。</td></tr>
+
+<tr><td class="num">6.4</td><td class="kp">化标准形的两种方法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>①正交变换法（首选）：</b>求 $A$ 的特征值 → 求特征向量 → 同特征值的正交化 → 单位化得 $Q$ → $x=Qy$，标准形为 $\lambda_1y_1^2+\cdots+\lambda_ny_n^2$。<br>
+　<b>优点：</b>系数就是特征值，且保持几何形状（旋转不改变形状）。<b>计算量大但流程固定。</b><br>
+<b>②配方法：</b>按 $x_1$ 配方（有平方项时）或先做一次变换制造平方项（无平方项时）。<b>优点快，但不保持正交性</b>，得到的系数不是特征值。<br>
+<b>选择依据：</b>题目要"正交变换"就必须用①；只要求"可逆线性变换"可用②。<b>看错这一点会白写十几分钟。</b></td></tr>
+
+<tr><td class="num">6.5</td><td class="kp">正定二次型与正定矩阵</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>五个等价判据（必须全套掌握）：</b><br>
+① 对任意 $x\neq0$，$x^TAx&gt;0$；<br>
+② <b>所有特征值 $&gt;0$</b>；<br>
+③ <b>所有顺序主子式 $&gt;0$</b>（西尔维斯特判据，计算最快）；<br>
+④ 正惯性指数 $p=n$；<br>
+⑤ $A$ 与 $E$ 合同（即存在可逆 $C$ 使 $A=C^TC$）。<br>
+<b>两个便宜的检验：</b>正定 $\Rightarrow$ 主对角元全 $&gt;0$；正定 $\Rightarrow |A|&gt;0$。反例可快速否定。<br>
+<b>陷阱：</b>"所有主子式 $&gt;0$"与"所有顺序主子式 $&gt;0$"不同——判正定只需<b>顺序</b>主子式，但看半正定必须看所有主子式。</td></tr>
+</table>
+
+<h4>6.6　二次型与特征值的三种典型考法（解答题框架）</h4>
+
+<p>线代解答题常常不按章节出，而是把第 5、6 章扣在一起。常见三种组合，框架都是固定的：</p>
+
+<table class="sm-t">
+<tr><th style="width:24%">题型</th><th style="width:36%">题目特征</th><th>标准解法</th></tr>
+<tr><td><b>①正定参数题</b></td><td>给出含参数 $t$ 的二次型，问 $t$ 取何值时正定</td>
+<td>写出矩阵 $A$ → 算顺序主子式 $D_1,D_2,D_3$ → 令每个 $&gt;0$ → 取交集。<b>比求特征值快得多。</b></td></tr>
+<tr><td><b>②正交变换题</b></td><td>给出 $f$ 与"经正交变换化为 $\lambda_1y_1^2+\lambda_2y_2^2$"，求参数与变换矩阵</td>
+<td>由标准形系数反推特征值（系数和＝迹，乘积＝行列式）→ 定参数 → 求特征向量 → 同特征值正交化 → 单位化拼 $Q$。<br>
+<b>关键技巧：</b>不必真的算特征多项式，用"$\sum\lambda_i=\mathrm{tr}A$、$\prod\lambda_i=|A|$"反解参数更快。</td></tr>
+<tr><td><b>③矩阵等式题</b></td><td>给出 $A^2=A$、$A^2=E$、$A=\alpha\alpha^T$ 等关系，求特征值或判可对角化</td>
+<td>由等式两边同时作用特征向量：$A^2x=\lambda^2x$，与 $Ax=\lambda x$ 联立得 $\lambda^2=\lambda$（或 $=1$），
+解出 $\lambda$ 的可能取值 → 再判是否可对角化。<b>这类题考的是"特征值的代数来源"，不是计算。</b></td></tr>
+</table>
+
+<div class="warn">
+<b>线代的三个"必须成链"的记忆块：</b><br>
+<b>① 可逆链：</b>可逆 $\iff |A|\neq0$ $\iff r(A)=n$ $\iff$ 列向量组无关 $\iff Ax=0$ 仅零解 $\iff 0$ 非特征值 $\iff$ 与 $E$ 等价。<br>
+<b>② 对角化链：</b>可对角化 $\iff$ 有 $n$ 个无关特征向量 $\iff$ 各特征值几何重数＝代数重数。（实对称必满足）<br>
+<b>③ 相似 vs 合同：</b>相似保特征值；合同保惯性指数；实对称下二者等价。<br>
+把这三块默写出来，线代的选择填空基本就稳了。
+</div>
+
+<h2 class="pb">四、概率论与数理统计（约 20%，32 分）</h2>
+
+<p class="legend">共 8 章，前 5 章是概率、后 3 章是统计。<b>概率的特点是"模型化"</b>——
+所有题目都能归到有限的几个标准模型（古典概型、全概率、二维联合分布、正态抽样）。
+识别出模型，剩下的就是套流程。这一点与线代相似，比高数"友好"。</p>
+
+<div class="box">
+<b>概率的"最短路径"结构（先看这张图，再看各章细节）：</b><br>
+<b>概率（随机事件）</b> → 用<b>全概率/贝叶斯</b>算事件的概率；<br>
+<b>随机变量</b> → 用<b>分布函数 $F(x)$ 或密度 $f(x)$</b> 描述，概率＝积分；<br>
+<b>多维随机变量</b> → 用<b>联合分布</b>描述，独立性＝联合＝边缘之积；<br>
+<b>数字特征</b> → 用<b>期望与方差</b>概括分布（不必知道分布本身）；<br>
+<b>大数定律与中心极限定理</b> → 说明"大量独立试验之和"的近似行为；<br>
+<b>统计</b> → 从样本反推总体：<b>抽样分布</b>（$\chi^2,t,F$）→ <b>点估计</b>（矩估计、极大似然）→ <b>区间估计</b> → <b>假设检验</b>。<br>
+统计三章（6—8）本质上是同一条流水线上的三段，<b>不要求全掌握后再做，而应按"抽样分布→极大似然→区间估计"的顺序打通</b>，否则会出现"每一章都会一点，但一道统计大题写不完整"的情况。
+</div>
+
+<h3 class="k3">第 1 章　随机事件与概率</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">1.1</td><td class="kp">样本空间与事件的关系运算</td><td class="req">了解·掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>事件的并、交、差、对立、互斥；<b>德摩根律</b> $\overline{A\cup B}=\bar A\cap\bar B$。<br>
+<b>互斥 vs 对立（必考辨析）：</b>互斥是 $AB=\varnothing$；对立是 $AB=\varnothing$ 且 $A\cup B=\Omega$。<b>对立必互斥，互斥未必对立。</b></td></tr>
+
+<tr><td class="num">1.2</td><td class="kp">概率的定义与性质</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>非负性、规范性 $P(\Omega)=1$、可列可加性。<br>
+<b>常用公式：</b>$P(\bar A)=1-P(A)$；$P(A-B)=P(A)-P(AB)$；$P(A\cup B)=P(A)+P(B)-P(AB)$。<br>
+<b>陷阱：</b>$P(A)=0$ <b>不一定</b>推出 $A=\varnothing$（连续型随机变量取单点的概率为 0）；$P(A)=1$ 也不一定 $A=\Omega$。</td></tr>
+
+<tr><td class="num">1.3</td><td class="kp">古典概型与几何概型</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>古典：$P=\frac{\text{有利基本事件数}}{\text{总基本事件数}}$，靠<b>排列组合</b>计数（分组、分配、相邻/不相邻问题）。<br>
+几何：$P=\frac{\text{有利区域测度}}{\text{总测度}}$（长度、面积、体积之比），关键是<b>把条件翻译成不等式并画图</b>。<br>
+<b>陷阱：</b>古典概型必须"有限、等可能"，题目给的样本点若不等可能就不能直接数。</td></tr>
+
+<tr><td class="num">1.4</td><td class="kp">条件概率</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$P(A\mid B)=\dfrac{P(AB)}{P(B)}$（$P(B)&gt;0$）。<br>
+<b>理解要点：</b>条件概率是把样本空间"缩小"到 $B$ 后重新分配概率，不是简单的除法技巧。</td></tr>
+
+<tr><td class="num">1.5</td><td class="kp">乘法公式与独立性</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$P(AB)=P(A)P(B\mid A)$。<br>
+<b>独立定义：</b>$P(AB)=P(A)P(B)$。<b>等价条件：</b>$P(A\mid B)=P(A)$（$P(B)&gt;0$）。<br>
+<b>三事件相互独立需四个式子同时成立</b>（两两独立＋$P(ABC)=P(A)P(B)P(C)$）——<b>"两两独立"推不出"相互独立"</b>，这是选择题的经典陷阱。<br>
+<b>常用结论：</b>若 $A,B$ 独立，则 $A$ 与 $\bar B$、$\bar A$ 与 $B$、$\bar A$ 与 $\bar B$ 也都独立。</td></tr>
+
+<tr><td class="num">1.6</td><td class="kp">全概率公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>若 $B_1,\dots,B_n$ 为完备事件组：$P(A)=\sum\limits_{i=1}^{n}P(B_i)P(A\mid B_i)$。<br>
+<b>识别信号：</b>题目出现"分几批/几个工厂/几种原因/两个阶段"，且要求"最终事件"的概率。<br>
+<b>解题模板：</b>设"原因"为 $B_i$ → 写 $P(B_i)$ → 写 $P(A\mid B_i)$ → 求和。</td></tr>
+
+<tr><td class="num">1.7</td><td class="kp">贝叶斯公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$P(B_i\mid A)=\dfrac{P(B_i)P(A\mid B_i)}{\sum_j P(B_j)P(A\mid B_j)}$。<br>
+<b>与全概率的分工：</b>全概率是"由因求果"（已知各原因，求结果概率）；贝叶斯是"由果溯因"（已知结果发生，反推某原因的概率）。<br>
+<b>做题判断：</b>看问题是"求 $P(A)$"还是"求 $P(B_i\mid A)$"——<b>这一步判断错，公式必用错。</b></td></tr>
+
+<tr><td class="num">1.8</td><td class="kp">独立重复试验（伯努利概型）</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$n$ 重伯努利试验中恰好成功 $k$ 次的概率：$P_n(k)=C_n^kp^k(1-p)^{n-k}$。<br>
+<b>常考：</b>"至少成功一次"＝ $1-(1-p)^n$（用对立事件算，不要逐项加）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章最容易失分的三处：</b><br>
+① <b>互斥与对立混淆</b>（互斥不含"覆盖全集"）；<br>
+② <b>两两独立误当相互独立</b>（三事件必须四个等式全成立）；<br>
+③ <b>全概率与贝叶斯用反</b>（看问题要的是"结果概率"还是"原因概率"）。
+</div>
+
+<h3 class="k3">第 2 章　一维随机变量及其分布</h3>
+
+<p class="small">本章是概率论的"坐标系"——后面所有内容（多维、数字特征、统计）都以这里的分布为标准构件。
+其中<b>正态分布</b>是重中之重（统计部分几乎全部建立在正态假设上）。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">2.1</td><td class="kp">随机变量与分布函数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$F(x)=P(X\le x)$。<b>四条性质：</b>①单调不减；②<b>右连续</b>；③$F(-\infty)=0$，$F(+\infty)=1$；④$P(a&lt;X\le b)=F(b)-F(a)$。<br>
+<b>陷阱（高频）：</b>$F(x)$ 表示的是 $X\le x$，所以 $P(X&lt;a)=F(a^-)$（带左极限），
+$P(a&lt;X\le b)=F(b)-F(a)$，<b>而 $P(a\le X\le b)=F(b)-F(a^-)$</b>。端点开闭在选择题里几乎是必设的坑。</td></tr>
+
+<tr><td class="num">2.2</td><td class="kp">离散型随机变量</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>分布律 $P(X=x_k)=p_k$，满足 $p_k\ge0$，$\sum p_k=1$。<br>
+<b>五种必掌握分布：</b><br>
+<b>0-1 分布</b> $B(1,p)$；<b>二项分布</b> $B(n,p)$：$P(X=k)=C_n^kp^kq^{n-k}$；<br>
+<b>几何分布</b> $G(p)$：$P(X=k)=q^{k-1}p$（首次成功所需次数，<b>无记忆性</b>）；<br>
+<b>超几何分布</b>（不放回抽样）；<b>泊松分布</b> $P(\lambda)$：$P(X=k)=\frac{\lambda^k}{k!}e^{-\lambda}$。<br>
+<b>泊松定理：</b>$n$ 很大、$p$ 很小、$np\to\lambda$ 时，二项分布可用泊松分布近似（取 $\lambda=np$）。</td></tr>
+
+<tr><td class="num">2.3</td><td class="kp">连续型随机变量与密度</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\int_{-\infty}^{x}f(t)dt=F(x)$，满足 $f(x)\ge0$，$\int_{-\infty}^{+\infty}f(x)dx=1$。<br>
+<b>关键结论：</b>连续型随机变量在<b>任一点</b>的概率为 $0$，即 $P(X=a)=0$，故 $P(a&lt;X&lt;b)=P(a\le X\le b)$（端点开闭无所谓）。<br>
+<b>陷阱：</b>①<b>$f(x)$ 不是概率</b>，可以大于 1（只要积分为 1）；②$f(x)$ 在个别点的值不影响分布（可改）。</td></tr>
+
+<tr><td class="num">2.4</td><td class="kp">三种必掌握连续分布</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>均匀分布</b> $U(a,b)$：$f=\frac{1}{b-a}$（$a&lt;x&lt;b$），概率＝长度比。<br>
+<b>指数分布</b> $E(\lambda)$：$f=\lambda e^{-\lambda x}$（$x&gt;0$），$F=1-e^{-\lambda x}$。<b>无记忆性：</b>$P(X&gt;s+t\mid X&gt;s)=P(X&gt;t)$——
+这一条几乎每年考。<br>
+<b>正态分布</b> $N(\mu,\sigma^2)$：$f=\frac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$。<br>
+　<b>标准化：</b>$Z=\frac{X-\mu}{\sigma}\sim N(0,1)$，$P(X\le a)=\Phi\!\left(\frac{a-\mu}{\sigma}\right)$。<br>
+　<b>对称性：</b>$\Phi(-x)=1-\Phi(x)$；$P(|X-\mu|&lt;\sigma)=0.6826$，$&lt;2\sigma$ 为 $0.9544$，$&lt;3\sigma$ 为 $0.9974$。</td></tr>
+
+<tr><td class="num">2.5</td><td class="kp">随机变量函数的分布</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>通用方法（分布函数法，永远可用）：</b>先求 $F_Y(y)=P(g(X)\le y)$，把不等式解成 $X$ 的范围，再用 $F_X$ 表示，最后求导得 $f_Y$。<br>
+<b>公式法（仅当 $g$ 严格单调可导时）：</b>$f_Y(y)=f_X[h(y)]\cdot|h'(y)|$，$h$ 为 $g$ 的反函数。<b>绝对值不能丢。</b><br>
+<b>高频结论：</b>$X\sim N(\mu,\sigma^2)$ 时 $aX+b\sim N(a\mu+b,a^2\sigma^2)$；$X\sim U(0,1)$ 时 $-\ln X\sim E(1)$。<br>
+<b>陷阱：</b>$g$ 非单调时（如 $Y=X^2$）必须用分布函数法并<b>分段</b>，直接套公式必错。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章的"记忆锚点"：把五种离散＋三种连续共八个分布的"参数、期望、方差、可加性"做成一张卡片背下来。</b><br>
+第 4 章数字特征、第 6 章抽样分布、第 7 章区间估计都会反复用到这张卡片。它值 5 分左右，花的记忆成本极低。
+</div>
+
+<h3 class="k3">第 3 章　多维随机变量及其分布</h3>
+
+<p class="small"><b>这是概率解答题的最高频考位。</b>近十年几乎每年一道 11—12 分的大题，题型高度固定：
+"给联合密度 → 求边缘密度 → 判独立 → 求某事件的概率"。<b>这道题是全卷最"可预期"的 12 分</b>，必须拿满。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">3.1</td><td class="kp">联合分布函数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$F(x,y)=P(X\le x,\,Y\le y)$。<b>四条性质：</b>关于 $x,y$ 分别单调不减；关于 $x,y$ 分别右连续；
+$F(-\infty,y)=F(x,-\infty)=0$，$F(+\infty,+\infty)=1$；<b>矩形公式</b> $P(x_1&lt;X\le x_2,\ y_1&lt;Y\le y_2)=F(x_2,y_2)-F(x_2,y_1)-F(x_1,y_2)+F(x_1,y_1)\ge0$。<br>
+<b>陷阱：</b>"边缘分布能确定联合分布"是错的（除非独立）。反向"联合能定边缘"才是对的。</td></tr>
+
+<tr><td class="num">3.2</td><td class="kp">二维离散型</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>联合分布律 $p_{ij}=P(X=x_i,Y=y_j)$，满足 $\sum\sum p_{ij}=1$。<br>
+<b>边缘：</b>$p_{i\cdot}=\sum_j p_{ij}$（<b>按行求和</b>得 $X$ 的分布），$p_{\cdot j}=\sum_i p_{ij}$（按列求和）。<br>
+<b>条件：</b>$P(X=x_i\mid Y=y_j)=\dfrac{p_{ij}}{p_{\cdot j}}$。</td></tr>
+
+<tr><td class="num">3.3</td><td class="kp">二维连续型与边缘密度</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$f_X(x)=\int_{-\infty}^{+\infty}f(x,y)\,dy$，$f_Y(y)=\int_{-\infty}^{+\infty}f(x,y)\,dx$。<br>
+<b>核心动作是定积分限</b>：若联合密度只在区域 $D$ 上非零，则积分限由"$D$ 在该方向上被穿过的范围"决定——<b>必须画出 $D$ 的图</b>。<br>
+<b>求概率：</b>$P((X,Y)\in G)=\iint_{D\cap G}f(x,y)\,dxdy$。<br>
+<b>陷阱（最高频）：</b>把"区域面积"直接当概率（只有在均匀分布时才成立）；或积分限写成常数而漏掉变量上界。</td></tr>
+
+<tr><td class="num">3.4</td><td class="kp">条件分布</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>连续型：$f_{X\mid Y}(x\mid y)=\dfrac{f(x,y)}{f_Y(y)}$（$f_Y(y)&gt;0$）。<br>
+<b>记忆法：</b>与条件概率 $P(A\mid B)=\frac{P(AB)}{P(B)}$ 完全同构，只是换成"密度之比"。<br>
+<b>常考：</b>给定 $Y=y$ 时求 $P(X&lt;a\mid Y=y)=\int_{-\infty}^{a}f_{X\mid Y}(x\mid y)dx$。</td></tr>
+
+<tr><td class="num">3.5</td><td class="kp">独立性</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>判据（三选一）：</b>①$F(x,y)=F_X(x)F_Y(y)$；②$f(x,y)=f_X(x)f_Y(y)$（连续型）；③$p_{ij}=p_{i\cdot}p_{\cdot j}$（离散型）。<br>
+<b>重要结论：</b>若 $f(x,y)$ 的<b>非零区域是矩形</b>且能分解成 $g(x)h(y)$ 的乘积，则独立；<b>若非零区域是三角形等非矩形区域，则一定不独立</b>（这条判据能秒杀大量选择题）。<br>
+<b>陷阱：</b>"不相关"与"独立"不是一回事——见第 4 章。</td></tr>
+
+<tr><td class="num">3.6</td><td class="kp">两个重要二维分布</td><td class="req">掌握·了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>二维均匀分布</b>：$f=\frac{1}{S_D}$（在 $D$ 上），概率＝面积比。<b>必须掌握。</b><br>
+<b>二维正态分布</b> $N(\mu_1,\mu_2;\sigma_1^2,\sigma_2^2;\rho)$：<b>了解</b>密度形式即可，但<b>必须记住三条结论</b>：<br>
+　① 边缘分布仍是正态，且<b>参数只由各自的 $\mu,\sigma$ 决定，与 $\rho$ 无关</b>；<br>
+　② <b>$X,Y$ 独立 $\iff \rho=0 \iff X,Y$ 不相关</b>（<b>这条只在二维正态下成立！</b>）；<br>
+　③ 条件分布也是正态，$E(X\mid Y=y)=\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)$（线性回归）。</td></tr>
+
+<tr><td class="num">3.7</td><td class="kp">两个随机变量函数的分布</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>$Z=X+Y$（独立时的卷积公式）：</b>$f_Z(z)=\int_{-\infty}^{+\infty}f_X(x)f_Y(z-x)\,dx$。<br>
+<b>常用结论（必背）：</b>正态＋正态仍是正态（参数相加）；泊松＋泊松仍是泊松（参数相加）；二项＋二项（同 $p$）仍是二项；$\chi^2$ 可加。<br>
+<b>极值分布：</b>$F_{\max}(z)=[F(z)]^n$；$F_{\min}(z)=1-[1-F(z)]^n$（独立同分布情形）。<br>
+<b>陷阱：</b>卷积公式要求 $X,Y$ <b>独立</b>且 $f_X,f_Y$ 已知；积分限由"$f_X(x)$ 与 $f_Y(z-x)$ 同时非零"共同决定，<b>这是本考点的唯一难点</b>，必须画数轴分段。</td></tr>
+</table>
+
+<div class="warn">
+<b>把这道"必考 12 分"的流程背下来：</b><br>
+① 读题：区域 $D$ 是什么？联合密度有没有待定常数？（用 $\iint_D f=1$ 定常数）<br>
+② 画 $D$ 的图（<b>不画图的后果是积分限必错</b>）。<br>
+③ 求 $f_X(x)=\int f\,dy$（注意 $y$ 的上下限是 $x$ 的函数）。<br>
+④ 判断独立：看 $f(x,y)$ 是否等于 $f_Xf_Y$，或看 $D$ 是否为矩形。<br>
+⑤ 求事件的概率：$\iint_{D\cap G}$，注意把 $G$ 也画进同一张图。<br>
+这五步走完，这道题就是满分。<b>它不值得"临场发挥"，只值得"背熟流程"。</b>
+</div>
+
+<h3 class="k3">第 4 章　随机变量的数字特征</h3>
+
+<p class="small">本章分值约 10—15 分，是<b>"不算分布也能算答案"的地方</b>。它的价值在于：很多题根本不需要求分布，
+直接用期望、方差的性质就能出结果——<b>会用性质比会求分布更省时间</b>。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">4.1</td><td class="kp">数学期望</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>离散：$E(X)=\sum x_kp_k$；连续：$E(X)=\int_{-\infty}^{+\infty}xf(x)dx$。<br>
+<b>核心公式（"无意识统计学家公式"）：</b>$E[g(X)]=\int g(x)f(x)dx$ —— <b>求 $E(X^2)$、$E(e^X)$ 时直接用，不必先求 $Y=g(X)$ 的分布。</b><br>
+<b>性质：</b>$E(aX+b)=aE(X)+b$；$E(X\pm Y)=E(X)\pm E(Y)$（<b>无独立性要求</b>）；$X,Y$ 独立时 $E(XY)=E(X)E(Y)$。</td></tr>
+
+<tr><td class="num">4.2</td><td class="kp">方差</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>计算公式（最常用）：</b>$D(X)=E(X^2)-[E(X)]^2$。<br>
+<b>性质：</b>$D(aX+b)=a^2D(X)$（<b>常数项直接消失</b>）；$D(X\pm Y)=D(X)+D(Y)\pm2\mathrm{Cov}(X,Y)$，独立时 $D(X\pm Y)=D(X)+D(Y)$。<br>
+<b>陷阱：</b>$D(X-Y)=D(X)+D(Y)$（<b>是加不是减</b>，因为方差无方向）——这是每年都有人错的地方。</td></tr>
+
+<tr><td class="num">4.3</td><td class="kp">常见分布的数字特征</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>这张表必须默写：</b><br>
+0-1 分布：$E=p,\ D=pq$；二项 $B(n,p)$：$E=np,\ D=npq$；泊松 $P(\lambda)$：$E=\lambda,\ D=\lambda$；<br>
+几何 $G(p)$：$E=\frac1p,\ D=\frac{q}{p^2}$；均匀 $U(a,b)$：$E=\frac{a+b}{2},\ D=\frac{(b-a)^2}{12}$；<br>
+指数 $E(\lambda)$：$E=\frac1\lambda,\ D=\frac{1}{\lambda^2}$；正态 $N(\mu,\sigma^2)$：$E=\mu,\ D=\sigma^2$；<br>
+$\chi^2(n)$：$E=n,\ D=2n$；$t(n)$：$E=0,\ D=\frac{n}{n-2}\ (n&gt;2)$。<br>
+<b>记忆要点：</b>泊松的期望＝方差＝$\lambda$（唯一一个）；指数分布的标准差＝期望（也都是 $1/\lambda$）。</td></tr>
+
+<tr><td class="num">4.4</td><td class="kp">协方差</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\mathrm{Cov}(X,Y)=E(XY)-E(X)E(Y)=E[(X-E X)(Y-E Y)]$。<br>
+<b>性质：</b>$\mathrm{Cov}(X,X)=D(X)$；$\mathrm{Cov}(aX+b,cY+d)=ac\,\mathrm{Cov}(X,Y)$；双线性（可展开）。<br>
+<b>常考：</b>求 $\mathrm{Cov}(X+Y,X-Y)=D(X)-D(Y)$（交叉项抵消）——这个结果很漂亮，也常出现在选择题里。</td></tr>
+
+<tr><td class="num">4.5</td><td class="kp">相关系数</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\rho_{XY}=\dfrac{\mathrm{Cov}(X,Y)}{\sqrt{D(X)}\sqrt{D(Y)}}$，$|\rho_{XY}|\le1$。<br>
+<b>含义：</b>$|\rho|=1$ $\iff$ $X,Y$ 以概率 1 满足线性关系 $Y=aX+b$。<br>
+<b>核心关系链（必背）：</b><b>独立 $\Rightarrow$ 不相关（$\rho=0$）；不相关 $\not\Rightarrow$ 独立。</b><br>
+　<b>唯一的例外：二维正态分布下，独立 $\iff$ 不相关 $\iff \rho=0$。</b><br>
+<b>陷阱：</b>"$X,Y$ 不相关"只说明没有线性关系，仍可能有非线性关系（如 $Y=X^2$，$X\sim N(0,1)$ 时 $\rho=0$ 但显然不独立）。</td></tr>
+
+<tr><td class="num">4.6</td><td class="kp">矩</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>$k$ 阶原点矩 $E(X^k)$；$k$ 阶中心矩 $E[(X-EX)^k]$。二阶中心矩即方差。<br>
+主要用于第 7 章"矩估计法"的理论表述。</td></tr>
+</table>
+
+<h3 class="k3">第 5 章　大数定律与中心极限定理</h3>
+
+<p class="small">本章分值约 5 分（多为一个选择或填空），但<b>概念的辨析度很高</b>，是"知道就会、不知道就蒙"的典型。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">5.1</td><td class="kp">切比雪夫不等式</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$P(|X-E(X)|\ge\varepsilon)\le\dfrac{D(X)}{\varepsilon^2}$，等价形式 $P(|X-E(X)|&lt;\varepsilon)\ge1-\dfrac{D(X)}{\varepsilon^2}$。<br>
+<b>用途：</b>已知 $E,D$ 而<b>不知分布</b>时估计概率下界。<br>
+<b>陷阱：</b>它是"上界/下界"而不是精确值——题目问"至少"，用这个；问"恰好"，必须用分布。</td></tr>
+
+<tr><td class="num">5.2</td><td class="kp">大数定律</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>三个定律的条件差异是考点：</b><br>
+<b>切比雪夫大数定律：</b>要求 $X_i$ <b>相互独立</b>、方差<b>一致有界</b>（不要求同分布）；<br>
+<b>伯努利大数定律：</b>专门针对<b>频率稳定于概率</b>（$n$ 重伯努利试验）；<br>
+<b>辛钦大数定律：</b>要求<b>独立同分布</b>且<b>期望存在</b>（不要求方差存在）。<br>
+<b>结论统一形式：</b>$\frac1n\sum X_i\xrightarrow{P}E(X)$（依概率收敛）。</td></tr>
+
+<tr><td class="num">5.3</td><td class="kp">中心极限定理</td><td class="req">了解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>列维–林德伯格定理（独立同分布）：</b>$X_1,\dots,X_n$ 独立同分布、$E=\mu,D=\sigma^2&gt;0$，则
+$\dfrac{\sum X_i-n\mu}{\sqrt{n}\sigma}\xrightarrow{d}N(0,1)$。<br>
+<b>棣莫弗–拉普拉斯定理（二项分布的正态近似）：</b>$X\sim B(n,p)$，$n$ 大时 $\dfrac{X-np}{\sqrt{npq}}\sim N(0,1)$。<br>
+<b>标准解法（三步）：</b>①把要求的概率写成 $\sum X_i$ 的范围；②标准化；③查 $\Phi$ 表。<br>
+<b>陷阱：</b>①<b>必须做连续性修正</b>（离散用正态近似时，$P(X\le k)\approx\Phi\!\left(\frac{k+0.5-np}{\sqrt{npq}}\right)$）；
+②中心极限定理说的是"分布趋近正态"，<b>不是"$X_i$ 趋于正态"</b>。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章两个最容易混的点，用一句话记住：</b><br>
+<b>大数定律管"值"</b>——样本均值趋近于期望（说的是收敛）；<br>
+<b>中心极限定理管"形"</b>——大量独立随机变量之和的分布趋近正态（说的是形状）。
+</div>
+
+<h3 class="k3">第 6 章　数理统计的基本概念</h3>
+
+<p class="small">统计四章（6—8）是一条流水线：<b>抽样分布 → 点估计 → 区间估计 → 假设检验</b>。
+本章是流水线的第一道工序，<b>三大抽样分布是整个统计部分唯一的"工具库"</b>，后面所有公式都从这里出发。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.1</td><td class="kp">总体、样本、统计量</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>简单随机样本：$X_1,\dots,X_n$ <b>独立同分布</b>，且与总体同分布。<br>
+<b>统计量：</b>不含任何未知参数的样本函数（含未知参数就不是统计量——这是常考判别）。</td></tr>
+
+<tr><td class="num">6.2</td><td class="kp">样本均值与样本方差</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$\bar X=\dfrac1n\sum\limits_{i=1}^{n}X_i$，<b>$E(\bar X)=\mu$，$D(\bar X)=\dfrac{\sigma^2}{n}$</b>（分式的 $n$ 必须记牢）。<br>
+$S^2=\dfrac{1}{n-1}\sum\limits_{i=1}^{n}(X_i-\bar X)^2$，<b>$E(S^2)=\sigma^2$</b>。<br>
+<b>为什么除以 $n-1$？</b>因为 $\sum(X_i-\bar X)^2$ 用掉了一个自由度（$\bar X$ 由样本算出），除以 $n-1$ 才是无偏估计。
+<b>这是"无偏性"最经典的例子，也可能被直接问。</b><br>
+<b>陷阱：</b>分母是 $n-1$ 不是 $n$；若题目给的是 $\frac1n\sum(X_i-\bar X)^2$，它<b>不是</b>无偏的。</td></tr>
+
+<tr><td class="num">6.3</td><td class="kp">三大抽样分布</td><td class="req">了解·会用</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>$\chi^2(n)$：</b>$n$ 个独立标准正态变量的平方和。$E=n$，$D=2n$。<b>可加性：</b>$\chi^2(n_1)+\chi^2(n_2)=\chi^2(n_1+n_2)$（独立时）。<br>
+<b>$t(n)$：</b>$T=\dfrac{X}{\sqrt{Y/n}}$，$X\sim N(0,1)$，$Y\sim\chi^2(n)$ 且独立。<b>关于 0 对称</b>，$n\to\infty$ 时趋近 $N(0,1)$。<br>
+<b>$F(n_1,n_2)$：</b>$F=\dfrac{U/n_1}{V/n_2}$，$U\sim\chi^2(n_1),V\sim\chi^2(n_2)$ 独立。<b>重要性质：</b>$\dfrac{1}{F}\sim F(n_2,n_1)$（<b>自由度互换</b>）。<br>
+<b>构造口诀：</b>"平方和 → $\chi^2$；标准正态 ÷ 根号下卡方比自由度 → $t$；两个卡方各自除自由度之比 → $F$"。</td></tr>
+
+<tr><td class="num">6.4</td><td class="kp">正态总体的抽样分布定理</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四条必须背熟（统计部分的核心引擎）：</b><br>
+① $\bar X\sim N\!\left(\mu,\dfrac{\sigma^2}{n}\right)$，标准化后 $\dfrac{\bar X-\mu}{\sigma/\sqrt n}\sim N(0,1)$；<br>
+② $\dfrac{(n-1)S^2}{\sigma^2}=\dfrac{\sum(X_i-\bar X)^2}{\sigma^2}\sim\chi^2(n-1)$，且 <b>$\bar X$ 与 $S^2$ 相互独立</b>；<br>
+③ $\dfrac{\bar X-\mu}{S/\sqrt n}\sim t(n-1)$（<b>$\sigma$ 未知时用它</b>）；<br>
+④ 两总体：$\dfrac{S_1^2/\sigma_1^2}{S_2^2/\sigma_2^2}\sim F(n_1-1,\,n_2-1)$。<br>
+<b>陷阱：</b>②中自由度是 $n-1$（因为用了 $\bar X$）；③的分子分母都是"样本量"版本，注意 $S$ 在分母上。</td></tr>
+
+<tr><td class="num">6.5</td><td class="kp">分位数</td><td class="req">理解</td><td class="frq"><span class="star">★★★</span></td>
+<td>上 $\alpha$ 分位数 $u_\alpha$ 满足 $P(X&gt;u_\alpha)=\alpha$。<b>常用值：</b>$u_{0.025}=1.96$，$u_{0.05}=1.645$，$u_{0.005}=2.58$。<br>
+<b>对称性：</b>$u_{1-\alpha}=-u_\alpha$；$t_{1-\alpha}(n)=-t_\alpha(n)$；<b>$F_{1-\alpha}(n_1,n_2)=\dfrac{1}{F_\alpha(n_2,n_1)}$</b>（这条在区间估计里必用）。</td></tr>
+</table>
+
+<h3 class="k3">第 7 章　参数估计</h3>
+
+<p class="small"><b>这是统计部分的第一大考位</b>，几乎每年一道解答题（求矩估计与极大似然估计）。
+本章的题型极其固定，属于"必须满分"的部分。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">7.1</td><td class="kp">矩估计法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>原理：用样本矩代替总体矩。</b>步骤：<br>
+① 算总体的一阶矩 $E(X)$（含未知参数）；② 令 $E(X)=\bar X$，解出参数。<br>
+<b>两参数情形：</b>需用一阶矩与二阶矩，令 $E(X)=\bar X$、$E(X^2)=\frac1n\sum X_i^2$，联立求解。<br>
+<b>陷阱：</b>解出的估计量必须写成"$\hat\theta=$ 关于 $\bar X$ 的表达式"，不能留参数。</td></tr>
+
+<tr><td class="num">7.2</td><td class="kp">极大似然估计（MLE）</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>四步流程：</b><br>
+① 写似然函数 $L(\theta)=\prod\limits_{i=1}^{n}f(x_i;\theta)$（离散型用 $\prod p(x_i;\theta)$）；<br>
+② 取对数 $\ln L$；<br>
+③ 对 $\theta$ 求导并令其为 0，解出 $\hat\theta$；<br>
+④ <b>若 $\ln L$ 关于 $\theta$ 单调（无法求导得零）</b>，则 $\hat\theta$ 取 $\theta$ 的取值范围的端点——<b>这是最容易漏的情形</b>（如均匀分布 $U(0,\theta)$ 的 $\hat\theta=\max X_i$）。<br>
+<b>陷阱：</b>①密度函数的分段范围要写进似然函数（决定 $\theta$ 的可行域）；②极大似然估计具有"不变性"：若 $\hat\theta$ 是 $\theta$ 的 MLE，则 $g(\hat\theta)$ 是 $g(\theta)$ 的 MLE。</td></tr>
+
+<tr><td class="num">7.3</td><td class="kp">估计量的评选标准</td><td class="req">了解·会验证</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>无偏性：</b>$E(\hat\theta)=\theta$（$\bar X$ 是 $\mu$ 的无偏估计，$S^2$ 是 $\sigma^2$ 的无偏估计）。<br>
+<b>有效性：</b>两个无偏估计中方差小的更有效。<br>
+<b>一致性（相合性）：</b>$\hat\theta\xrightarrow{P}\theta$。<br>
+<b>常考：</b>给出 $\hat\theta_1=c_1\bar X+c_2 S^2$ 之类，问怎样取系数才无偏（令期望等于参数）。
+或问 $k\bar X$ 何时无偏（$k=1$）。</td></tr>
+
+<tr><td class="num">7.4</td><td class="kp">区间估计</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>单正态总体（四个必背公式）：</b><br>
+① $\mu$ 的置信区间（$\sigma^2$ 已知）：$\bar X\pm u_{\alpha/2}\dfrac{\sigma}{\sqrt n}$；<br>
+② $\mu$ 的置信区间（$\sigma^2$ 未知）：$\bar X\pm t_{\alpha/2}(n-1)\dfrac{S}{\sqrt n}$；<br>
+③ $\sigma^2$ 的置信区间：$\left(\dfrac{(n-1)S^2}{\chi^2_{\alpha/2}(n-1)},\ \dfrac{(n-1)S^2}{\chi^2_{1-\alpha/2}(n-1)}\right)$；<br>
+④ 两总体均值差、方差比：用 $t$ 与 $F$ 分布。<br>
+<b>陷阱：</b>③ 中两个分位数的下标是<b>反的</b>（大的在分母下、小的在分子上），这是全章最容易写反的地方。</td></tr>
+</table>
+
+<div class="warn">
+<b>统计部分的"三张表要背"：</b><br>
+① 四大抽样分布定理（6.4）；② 四个区间估计公式（7.4）；③ 常见分布的期望方差表（4.3）。<br>
+这三张表串起了统计四章的全部计算。<b>它们的共同特点是：不背就写不出，背了就是套公式。</b>
+</div>
+
+<h3 class="k3">第 8 章　假设检验</h3>
+
+<p class="small">本章是<b>数一与数三的差异点之一</b>（数三也考，但数一更常与区间估计合并出题）。
+分值约 5—11 分，题型固定为"写出检验统计量 → 定拒绝域 → 作判断"。<b>本章是统计部分套路最强的一章。</b></p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">8.1</td><td class="kp">基本思想与步骤</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>五步：</b>①提出 $H_0$ 与 $H_1$；②构造检验统计量；③给定显著性水平 $\alpha$，定拒绝域；④代入样本值算统计量；⑤比较并下结论。<br>
+<b>小概率原理：</b>小概率事件在一次试验中几乎不发生，故若发生则拒绝 $H_0$。<br>
+<b>关键：</b>$H_0$ 必须取"等号"（$\mu=\mu_0$），$H_1$ 取不等号或大于/小于。</td></tr>
+
+<tr><td class="num">8.2</td><td class="kp">两类错误</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>第一类错误（弃真）：</b>$H_0$ 为真却拒绝，概率 $=\alpha$；<br>
+<b>第二类错误（取伪）：</b>$H_0$ 为假却接受，概率 $=\beta$。<br>
+<b>结论：</b>样本容量固定时，$\alpha$ 减小则 $\beta$ 增大（不能同时减小）；要同时减小只能<b>增大样本容量</b>。<br>
+<b>陷阱：</b>"接受 $H_0$" 应说成"<b>不拒绝</b> $H_0$"（没有充分证据拒绝，不等于证明 $H_0$ 成立）。</td></tr>
+
+<tr><td class="num">8.3</td><td class="kp">单正态总体均值的检验</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>$\sigma^2$ 已知（$u$ 检验）：</b>$u=\dfrac{\bar X-\mu_0}{\sigma/\sqrt n}\sim N(0,1)$，双侧拒绝域 $|u|&gt;u_{\alpha/2}$。<br>
+<b>$\sigma^2$ 未知（$t$ 检验）：</b>$t=\dfrac{\bar X-\mu_0}{S/\sqrt n}\sim t(n-1)$，双侧拒绝域 $|t|&gt;t_{\alpha/2}(n-1)$。<br>
+<b>单侧检验：</b>$H_1:\mu&gt;\mu_0$ 时拒绝域 $t&gt;t_\alpha(n-1)$（<b>单侧用 $\alpha$ 不是 $\alpha/2$</b>）。<br>
+<b>陷阱：</b>用错 $u$ 还是 $t$（<b>看 $\sigma$ 是否已知</b>，这是唯一的判断依据）。</td></tr>
+
+<tr><td class="num">8.4</td><td class="kp">单正态总体方差的检验</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$\chi^2=\dfrac{(n-1)S^2}{\sigma_0^2}\sim\chi^2(n-1)$，双侧拒绝域：$\chi^2&gt;\chi^2_{\alpha/2}(n-1)$ 或 $\chi^2&lt;\chi^2_{1-\alpha/2}(n-1)$。<br>
+<b>陷阱：</b>卡方分布<b>不对称</b>，两个临界值不能像正态那样取对称点，必须分别查上下分位。</td></tr>
+
+<tr><td class="num">8.5</td><td class="kp">两个正态总体的检验</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>方差比（$F$ 检验）：</b>$F=\dfrac{S_1^2}{S_2^2}\sim F(n_1-1,n_2-1)$（在 $\sigma_1^2=\sigma_2^2$ 下）。<br>
+<b>均值差（$\sigma_1^2=\sigma_2^2$ 未知时）：</b>
+$t=\dfrac{(\bar X-\bar Y)-(\mu_1-\mu_2)}{S_w\sqrt{\frac1{n_1}+\frac1{n_2}}}$，其中 $S_w^2=\dfrac{(n_1-1)S_1^2+(n_2-1)S_2^2}{n_1+n_2-2}$，$t\sim t(n_1+n_2-2)$。<br>
+<b>实际考试的常见顺序：</b>先用 $F$ 检验判断两方差是否相等，再决定用哪种 $t$ 检验——<b>这个"先验方差再验均值"的链条是本章最完整的一种考法</b>。</td></tr>
+</table>
+
+<div class="tip">
+<b>检验与区间估计的"同构性"（理解这一点能省一半记忆）：</b><br>
+对同一个参数、同一个显著性水平 $\alpha$，<b>"$\mu_0$ 落在 $\mu$ 的 $1-\alpha$ 置信区间内" $\iff$ "不拒绝 $H_0:\mu=\mu_0$"</b>。<br>
+所以区间估计与假设检验不是两套东西，而是同一件事的两种说法。<b>记住一个，另一个自然就有。</b>
+</div>
+
+<h2 class="pb">五、数一专属考点清单（与数二、数三的分界线）</h2>
+
+<p>下面这些内容<b>只有数一考</b>。它们的特点是"分值集中、套路固定、一旦不熟就整题空白"。
+如果你是从数二、数三的资料转过来的，这一节就是必须补的缺口。</p>
+
+<table>
+<tr><th style="width:12%">模块</th><th style="width:26%">数一独有考点</th><th style="width:9%">典型分值</th><th>为什么重要 / 怎么考</th></tr>
+
+<tr><td class="k1"><b>空间解析几何</b></td><td>向量代数、平面与直线方程、二次曲面、空间曲线投影</td><td class="num">5 分</td>
+<td>单独命题少，但它是<b>曲线曲面积分的坐标系基础</b>。方向向量、法向量算错，后面大题连锁出错。</td></tr>
+
+<tr><td class="k1"><b>多元积分学</b></td><td>三重积分（柱面/球面坐标）、<b>两类曲线积分</b>、<b>两类曲面积分</b>、格林公式、高斯公式、斯托克斯公式、散度与旋度</td><td class="num">15—22 分</td>
+<td><b>数一最难、分值最重的模块，几乎必出一道解答题。</b>核心是"看到题目 30 秒内判断用哪个公式"（见第 6 章决策树）。</td></tr>
+
+<tr><td class="k1"><b>无穷级数</b></td><td><b>傅里叶级数</b>（狄利克雷定理、正弦/余弦级数）、幂级数求和、<b>积分判别法</b></td><td class="num">10—15 分</td>
+<td>幂级数求和是高频解答题；傅里叶级数每隔几年考一次，考法极其固定（求系数或求某点级数和）。</td></tr>
+
+<tr><td class="k1"><b>微分学补充</b></td><td>曲率与曲率半径、方向导数与梯度、多元函数二阶泰勒公式（了解）</td><td class="num">5 分</td>
+<td>曲率多在选择填空；方向导数与梯度常与"增长最快方向"结合出选择题。</td></tr>
+
+<tr><td class="k1"><b>微分方程</b></td><td><b>伯努利方程</b>、<b>全微分方程</b>、<b>欧拉方程</b>、可降阶高阶方程</td><td class="num">5—10 分</td>
+<td>数二、数三不考伯努利与欧拉方程（部分年份），数一必须掌握；欧拉方程用 $x=e^t$ 换元，一步到位。</td></tr>
+
+<tr><td class="k3"><b>概率统计</b></td><td><b>假设检验</b>（含两类错误）、<b>区间估计</b>（含双总体）、<b>二维正态分布</b>、<b>矩估计与极大似然</b></td><td class="num">11—15 分</td>
+<td>数一的统计部分比数三要求更全（尤其假设检验的两类错误、双总体区间估计）。这三块常合成一道大题。</td></tr>
+</table>
+
+<div class="warn">
+<b>如果你时间紧张，数一专属模块的投入顺序建议：</b><br>
+<b>① 曲线曲面积分</b>（20 分，必须）→ <b>② 幂级数求和</b>（12 分，必须）→ <b>③ 极大似然与区间估计</b>（12 分，必须）
+→ <b>④ 三重积分</b>（8 分）→ <b>⑤ 傅里叶级数</b>（10 分，套路固定，性价比高）→ <b>⑥ 假设检验</b>（5 分）→ <b>⑦ 曲率、散度旋度</b>（5 分，扫一眼即可）。<br>
+理由：前四项是"必考且分值大"，后三项是"低频或低分"。
+</div>
+
+<h2 class="pb">六、命题频率矩阵：优先级排序</h2>
+
+<p>下面把全书考点按"<b>分值权重 × 出现频率</b>"压成四个优先级。这不是知识分类，而是<b>时间分配表</b>。
+复习时间有限时，按 P0 → P1 → P2 → P3 的顺序投，是最不容易后悔的排法。</p>
+
+<h3>6.1　四档优先级总表</h3>
+
+<table>
+<tr><th style="width:9%">档位</th><th style="width:8%">占分比重</th><th style="width:34%">考点（按科目分组）</th><th>达标的判据（说得出＝达标）</th></tr>
+
+<tr><td><b style="color:#c0392b">P0<br>必须满分</b></td><td class="num">约 70—80 分</td>
+<td><b>高数：</b>极限的各种计算、一元函数积分（不定＋定＋应用）、二重与三重积分、曲线曲面积分、多元函数极值与条件极值、微分方程求解<br>
+<b>线代：</b>矩阵的秩与逆、线性方程组解的讨论与通解、特征值与相似对角化、二次型化标准形<br>
+<b>概率：</b>二维随机变量（联合/边缘/条件/独立）、数字特征计算、极大似然估计</td>
+<td>这类题<b>不允许"会但慢"</b>。达标标准是：拿到题能立刻说出第一步做什么，且计算过程不超过标准时间的 1.2 倍。<br>
+判断方法：<b>做 10 道同类题，如果能连续 8 道一次算对</b>，这一格才算过关。</td></tr>
+
+<tr><td><b style="color:#d35400">P1<br>熟练即可</b></td><td class="num">约 40—50 分</td>
+<td><b>高数：</b>中值定理证明（罗尔/拉格朗日构造）、导数应用（单调极值凹凸拐点）、级数敛散性判定、反常积分判敛、变限积分求导<br>
+<b>线代：</b>向量组线性相关性、伴随矩阵与行列式计算、相似与合同的辨析<br>
+<b>概率：</b>全概率与贝叶斯、一维分布与函数分布、抽样分布定理、区间估计</td>
+<td>这类题<b>允许慢一点，但不允许错</b>。达标标准是：能做对，且在 3 分钟内判断出用哪个公式。<br>
+它们大多出现在选择填空（5 分一题），所以"反应速度"比"推导能力"更重要。</td></tr>
+
+<tr><td><b style="color:#b8860b">P2<br>掌握套路</b></td><td class="num">约 25—30 分</td>
+<td><b>高数：</b>傅里叶级数、幂级数收敛域与端点、曲率、散度与旋度、欧拉方程、伯努利方程<br>
+<b>线代：</b>基变换与过渡矩阵、施密特正交化、分块矩阵<br>
+<b>概率：</b>大数定律与中心极限定理、假设检验、矩估计</td>
+<td>这类内容<b>题型极少但极固定</b>。达标标准是：能默写对应的固定流程（如傅里叶系数的三个公式、假设检验的五步）。<br>
+<b>不需要理解得很深，但必须记准。</b>它们的性价比高于"深挖冷门概念"。</td></tr>
+
+<tr><td><b style="color:#2e8b57">P3<br>扫一眼</b></td><td class="num">约 5—10 分</td>
+<td>二阶泰勒公式（多元）、经验分布函数、二维正态密度的完整形式、部分存在性定理的严格条件、
+随机变量序列的收敛性细节、某些"了解"级别的概念性描述</td>
+<td>这一档<b>不值得单独花时间</b>。冲刺阶段翻一遍，能认出概念即可。<br>
+若为这一档内容牺牲 P0 的熟练度，是本末倒置。</td></tr>
+</table>
+
+<h3>6.2　近十年"几乎年年见"的 18 个必考动作</h3>
+
+<p>这张表把 P0、P1 中真正的"高频动作"抽出来单列。它们的共同点是：<b>不依赖某一道特定题目，而是一种反复出现的操作</b>。</p>
+
+<table class="sm-t">
+<tr><th style="width:5%">#</th><th style="width:30%">必考动作</th><th style="width:8%">科目</th><th>典型出现位置</th></tr>
+<tr><td class="num">1</td><td>用等价替换／泰勒／洛必达组合求极限</td><td>高数</td><td>选择、填空必有一道；解答题第一小问的铺垫</td></tr>
+<tr><td class="num">2</td><td>变限积分求导（含被积函数含 $x$ 的处理）</td><td>高数</td><td>选择题高频；与单调性、最值结合出解答题</td></tr>
+<tr><td class="num">3</td><td>罗尔/拉格朗日定理构造辅助函数证等式</td><td>高数</td><td>证明题（10—12 分）</td></tr>
+<tr><td class="num">4</td><td>定积分几何应用（面积、旋转体体积）</td><td>高数</td><td>解答题，常与微分方程或极值结合</td></tr>
+<tr><td class="num">5</td><td>二重积分换序／极坐标化</td><td>高数</td><td>选择填空必有一道；解答题主体</td></tr>
+<tr><td class="num">6</td><td>三重积分选坐标系（柱面／球面）</td><td>高数</td><td>解答题</td></tr>
+<tr><td class="num">7</td><td>格林公式／高斯公式（含补线补面）</td><td>高数</td><td><b>解答题压轴常客</b></td></tr>
+<tr><td class="num">8</td><td>条件极值（拉格朗日乘数法）</td><td>高数</td><td>解答题，常与几何最值结合</td></tr>
+<tr><td class="num">9</td><td>幂级数求和函数</td><td>高数</td><td>解答题</td></tr>
+<tr><td class="num">10</td><td>一阶线性／二阶常系数非齐次方程求解</td><td>高数</td><td>填空或解答题小问</td></tr>
+<tr><td class="num">11</td><td>矩阵的秩与方程组解的讨论（含参数）</td><td>线代</td><td>解答题（12 分）</td></tr>
+<tr><td class="num">12</td><td>特征值、特征向量、相似对角化（含实对称正交化）</td><td>线代</td><td>解答题（12 分）</td></tr>
+<tr><td class="num">13</td><td>二次型化标准形（正交变换或配方法）</td><td>线代</td><td>解答题，常与 12 合并</td></tr>
+<tr><td class="num">14</td><td>判断向量组线性相关性／求极大无关组</td><td>线代</td><td>选择填空</td></tr>
+<tr><td class="num">15</td><td>二维连续型：联合→边缘→判独立→求概率</td><td>概率</td><td><b>解答题（12 分），几乎每年</b></td></tr>
+<tr><td class="num">16</td><td>全概率／贝叶斯</td><td>概率</td><td>选择填空</td></tr>
+<tr><td class="num">17</td><td>期望、方差、协方差、相关系数的计算与性质运用</td><td>概率</td><td>选择填空＋解答题小问</td></tr>
+<tr><td class="num">18</td><td>极大似然估计（含单调情形的端点解）</td><td>概率</td><td>解答题</td></tr>
+</table>
+
+<div class="tip">
+<b>这 18 条是整份总纲的"压缩版"。</b>如果只剩两周，就把这 18 条逐个做"能不能在 3 分钟内说出完整流程"的自测——
+能，就过了；不能，就回去翻对应章节。<b>这比重新读一遍全书有效得多。</b>
+</div>
+
+<h3>6.3　两个"不显眼但反复出现"的隐性动作</h3>
+
+<p>上面 18 条是明面上的高频。还有两个动作不构成独立题型，但<b>每年都以"某道大题的第（1）问"或者"某一步转折"的形式出现</b>，
+单独练它们的收益很高：</p>
+
+<table class="sm-t">
+<tr><th style="width:26%">隐性动作</th><th style="width:10%">科目</th><th>为什么值得单独练</th></tr>
+<tr><td><b>把结论"翻译"成方程</b></td><td>全科</td>
+<td>例如几何应用题里"曲线在点 $P$ 处的切线与 $x$ 轴交于 $A$，且 $|PA|=a$"——很多人不是不会解方程，
+而是<b>写不出"切线方程"这一步</b>。这类"文字→公式"的翻译动作，是应用题失分的第一现场。<br>
+<b>练法：</b>不求解，只写出方程。一题一分钟，练二十道，这一环就通了。</td></tr>
+<tr><td><b>先判"能不能化简"再动手</b></td><td>高数<br>线代</td>
+<td>拿到积分先看对称性与奇偶性；拿到行列式先看有没有成比例的行；拿到矩阵先看秩是否能从结构看出来。
+<b>省下的常常是整道题一半的时间。</b>不化简直接硬算的人，在 180 分钟里一定会不够用。<br>
+<b>练法：</b>每道题动笔前强制停 10 秒，问一句"有没有更简单的入口"。</td></tr>
+</table>
+
+<div class="box">
+<b>最后补一个关于"命题组合"的观察：</b>解答题的 6 道题，大致按"高数常规 → 高数常规 → 线代 → 高数较难 → 概率 → 高数压轴"的顺序排布。
+也就是说，<b>第 17、18 题（10＋12 分）通常是全卷最"该拿满"的两道</b>；而第 22 题（12 分）常是曲线曲面积分或级数这类数一专属内容。<br>
+这个顺序不是铁律，但<b>它决定了你的答题节奏</b>：前 40 分钟把 17、18 题稳稳拿下，比一上来死磕压轴题更划算。
+</div>
+
+<h2 class="pb">七、易错陷阱总清单</h2>
+
+<p>这一章是全篇<b>最该反复看的部分</b>。理由很简单：数学失分不是随机分布的，它高度集中在几十个固定模式上。
+下面 30 条几乎覆盖了"会做但做错"的全部情形——注意，它们<b>都不是"不会"</b>，而是"知道却在某一步翻车"。</p>
+
+<h3>7.1　高等数学（12 条）</h3>
+
+<table class="sm-t">
+<tr><th style="width:4%">#</th><th style="width:33%">错误做法（常见）</th><th>正确做法</th></tr>
+<tr><td class="num">1</td><td>在加减项中直接用等价无穷小替换</td><td>替换只用于<b>乘除因子</b>；加减型必须通分、提公因子或用泰勒展开到足够阶</td></tr>
+<tr><td class="num">2</td><td>参数方程求二阶导时直接对 $y'/x'$ 再求导</td><td>必须<b>先对 $t$ 求导，再除以 $x'(t)$</b>：$\frac{d^2y}{dx^2}=\frac{(y'/x')'_t}{x'(t)}$</td></tr>
+<tr><td class="num">3</td><td>由"函数连续"推出"函数可导"</td><td>方向反了：<b>可导 $\Rightarrow$ 连续</b>，反之不成立（$|x|$ 在 0 处）</td></tr>
+<tr><td class="num">4</td><td>$\int\frac{dx}{x}$ 写成 $\ln x+C$</td><td>必须是 $\ln|x|+C$，绝对值不能省</td></tr>
+<tr><td class="num">5</td><td>变限积分求导时漏掉上限的导数，或对"被积函数含 $x$"直接求导</td><td>$\frac{d}{dx}\int_a^{\varphi(x)}f(t)dt=f[\varphi(x)]\varphi'(x)$；被积函数含 $x$ 时先换元或提出</td></tr>
+<tr><td class="num">6</td><td>含瑕点的区间上直接用牛顿–莱布尼茨公式</td><td>先判敛、再拆段，每段单独算（如 $\int_{-1}^1\frac{dx}{x^2}$ 发散，不是 $-2$）</td></tr>
+<tr><td class="num">7</td><td>极坐标二重积分漏写雅可比因子 $r$</td><td>$d\sigma=r\,dr\,d\theta$；三重积分球坐标漏 $\rho^2\sin\varphi$（更常见）</td></tr>
+<tr><td class="num">8</td><td>用对称性简化积分前没验证区域是否对称</td><td>区域不对称时对称性<b>完全不成立</b>，套用必错</td></tr>
+<tr><td class="num">9</td><td>曲线积分与路径无关时忽略"单连通"前提</td><td>环域上即使 $P_y=Q_x$ 也可能绕奇点积分不为零，必须挖洞</td></tr>
+<tr><td class="num">10</td><td>第二类曲面积分三个分量都投影到 $xOy$ 面</td><td>$dydz$ 投 $yOz$、$dzdx$ 投 $zOx$、$dxdy$ 投 $xOy$；符号"上正下负、前正后负、右正左负"</td></tr>
+<tr><td class="num">11</td><td>方向导数用未单位化的方向向量代入</td><td>必须先用 $\vec e_l=\frac{\vec l}{|\vec l|}$ 单位化，否则结果放大 $|\vec l|$ 倍</td></tr>
+<tr><td class="num">12</td><td>幂级数只写收敛区间 $(x_0-R,x_0+R)$，不检验端点</td><td>端点必须单独代入判敛散，<b>收敛域可能包含端点</b></td></tr>
+</table>
+
+<h3>7.2　线性代数（9 条）</h3>
+
+<table class="sm-t">
+<tr><th style="width:4%">#</th><th style="width:33%">错误做法（常见）</th><th>正确做法</th></tr>
+<tr><td class="num">13</td><td>$|kA|=k|A|$</td><td>$|kA|=k^n|A|$（$n$ 为阶数）——这是最高频的符号错误之一</td></tr>
+<tr><td class="num">14</td><td>$|A+B|=|A|+|B|$</td><td>行列式对加法<b>不线性</b>，一般无法拆开；只能整体算或找关系</td></tr>
+<tr><td class="num">15</td><td>$(AB)^{-1}=A^{-1}B^{-1}$</td><td>必须是 $(AB)^{-1}=B^{-1}A^{-1}$（<b>顺序反转</b>）</td></tr>
+<tr><td class="num">16</td><td>$r(A)=n-1$ 时认为 $r(A^*)=n-1$</td><td>$r(A)=n-1$ 时 <b>$r(A^*)=1$</b>（$r(A)&lt;n-1$ 时为 0）</td></tr>
+<tr><td class="num">17</td><td>用 $AB=0$ 推出 $A=0$ 或 $B=0$</td><td>矩阵无零因子性质，$AB=0$ 只能推出 $r(A)+r(B)\le n$</td></tr>
+<tr><td class="num">18</td><td>判断相似时只看"特征值相同"</td><td>特征值相同只是必要条件；<b>还需都能对角化</b>（或直接找 $P$ 验证）</td></tr>
+<tr><td class="num">19</td><td>把"相似"与"合同"混为一谈</td><td>相似保特征值（$P^{-1}AP$）；合同保惯性指数（$C^TAC$）；<b>仅实对称下二者等价</b></td></tr>
+<tr><td class="num">20</td><td>求极大无关组时把行变换后的阶梯形向量直接当答案</td><td>必须回到<b>原向量</b>——行变换改变的是坐标，不是向量本身</td></tr>
+<tr><td class="num">21</td><td>基础解系个数写成 $r(A)$ 或 $n$</td><td>个数是 <b>$n-r(A)$</b>（$n$ 为未知数个数）</td></tr>
+</table>
+
+<h3>7.3　概率论与数理统计（9 条）</h3>
+
+<table class="sm-t">
+<tr><th style="width:4%">#</th><th style="width:33%">错误做法（常见）</th><th>正确做法</th></tr>
+<tr><td class="num">22</td><td>把"两两独立"当作"相互独立"</td><td>三事件相互独立需<b>四个等式</b>全成立（两两＋三重）</td></tr>
+<tr><td class="num">23</td><td>把"互斥"与"对立"混用</td><td>互斥：$AB=\varnothing$；对立：还要 $A\cup B=\Omega$。<b>对立必互斥，反之不然</b></td></tr>
+<tr><td class="num">24</td><td>认为 $P(A)=0$ 则 $A$ 是不可能事件</td><td>连续型随机变量取单点的概率为 0，但事件可能发生</td></tr>
+<tr><td class="num">25</td><td>$P(a&lt;X\le b)=F(b)-F(a)$ 套用到离散型的端点情形</td><td>含端点时：$P(a\le X\le b)=F(b)-F(a^-)$；连续型才可忽略端点</td></tr>
+<tr><td class="num">26</td><td>把密度函数值 $f(x)$ 当概率</td><td>$f(x)$ 可以大于 1；概率须<b>积分</b>得到</td></tr>
+<tr><td class="num">27</td><td>$D(X-Y)=D(X)-D(Y)$</td><td>$D(X\pm Y)=D(X)+D(Y)\pm2\mathrm{Cov}$，独立时<b>都是加号</b>（方差无方向）</td></tr>
+<tr><td class="num">28</td><td>由"不相关"推出"独立"</td><td>只有<b>二维正态</b>下二者等价；一般情形不相关 $\not\Rightarrow$ 独立</td></tr>
+<tr><td class="num">29</td><td>求 $S^2$ 时用 $\frac1n\sum(X_i-\bar X)^2$ 并认为无偏</td><td>无偏的是 $\frac{1}{n-1}$ 版本；$\frac1n$ 版本有偏</td></tr>
+<tr><td class="num">30</td><td>极大似然只讨论"导数为零"的情形</td><td>若 $\ln L$ 关于参数单调，<b>解在参数取值范围的端点</b>（如 $U(0,\theta)$ 的 $\hat\theta=\max X_i$）</td></tr>
+</table>
+
+<div class="warn">
+<b>关于这份清单的使用方式：</b>不要一次读完。每次做完一套卷，<b>把错题归到这 30 条里的某一条</b>，
+然后在对应条目旁边记一笔（第几次踩）。三套卷之后你会看到两三条形迹最密——<b>那几条才是你真正的薄弱点</b>，
+而不是你以为的"某个章节没学好"。<br>
+这也是我建议的复盘方式：<b>按错误类型归类，而不是按题目归类。</b>
+</div>
+
+<h3>7.4　错题归因记录表（建议复印使用）</h3>
+
+<p>下面这张表是上面那套方法的落地工具。<b>每做完一套卷，只填一行</b>——只需 3 分钟，但三套之后它给出的信息
+比任何"复习进度百分比"都准确。</p>
+
+<table class="sm-t">
+<tr><th style="width:9%">卷号/日期</th><th style="width:9%">题号</th><th style="width:8%">分值</th>
+<th style="width:12%">归入条目<br>（1—30）</th><th style="width:26%">具体错在哪一步</th><th style="width:9%">第几次踩</th><th>下次的防空措施</th></tr>
+<tr><td>卷 1 / 　/　</td><td></td><td></td><td>#</td><td style="color:#aaa">例：把参数方程二阶导直接对 $y'/x'$ 求导，忘了再除 $x'(t)$</td><td class="num">1</td><td style="color:#aaa">例：写二阶导前先在草稿上标"÷x'(t)"</td></tr>
+<tr><td>卷 1 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 2 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 2 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 3 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 3 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 4 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 4 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+</table>
+
+<p><b>怎么读这张表：</b>看"第几次踩"这一列。<b>同一个条目出现 2 次以上，就不再是"粗心"，而是"认知缺口"</b>——
+它说明你脑中的那个规则是错的或缺失的，必须回去重学，而不是"下次注意点"。<br>
+真正的粗心很少重复；<b>反复出现的"粗心"，基本都是没学透。</b></p>
+
+<div class="tip">
+<b>判断标准（避免自我安慰）：</b>如果同一类错在三次不同卷子里出现，那么它在考场上出现的概率接近 100%，
+且<b>你一定会在那道题上丢分</b>。这一类必须回到对应章节重做 10 道同类题，直到连续 8 道不出错。<br>
+这比"把整本书再看一遍"要有效得多——因为后者根本不针对你的真实缺口。
+</div>
+
+<h2 class="pb">八、考场策略与自测检查表</h2>
+
+<h3>8.1　分题型的得分策略</h3>
+
+<p><b>选择题（10 题 50 分）：目标是"快而准"，不是"严谨"。</b>选择题允许使用一切非常规手段——这是它和解答题最大的区别。</p>
+
+<table class="sm-t">
+<tr><th style="width:18%">手段</th><th style="width:30%">适用题目</th><th>具体做法</th></tr>
+<tr><td><b>特殊值法</b></td><td>含抽象函数、含参数的命题判断</td><td>取 $f(x)=x^2$、$x^3$、$e^x$、$\sin x$ 逐个代入，能秒杀一半的概念题</td></tr>
+<tr><td><b>排除法</b></td><td>四个选项中明显有错项</td><td>先用"必要条件"排（如连续、可导、奇偶性），再从剩余项中选</td></tr>
+<tr><td><b>图形法</b></td><td>积分大小比较、方程根的个数、极值点</td><td>画草图比大小，比算积分快 5 倍</td></tr>
+<tr><td><b>量纲/极限检验</b></td><td>求极限、求积分的选项</td><td>代入 $x=0$ 或 $x\to\infty$ 看选项是否退化成合理值</td></tr>
+<tr><td><b>对称性判断</b></td><td>奇偶函数积分、区域对称的二重积分</td><td>先看能否直接得 0，再看是否可减半计算</td></tr>
+</table>
+
+<p><b>填空题（6 题 30 分）：目标是"零失误"。</b>填空题只看结果，算错一步等于全错，没有步骤分。
+所以策略是：<b>算两遍</b>（第二遍用不同方法，如积分用求导验证、矩阵用代入验证）。这 30 分是全卷最容易拿也最容易丢的。</p>
+
+<p><b>解答题（6 题 70 分）：目标是"分段拿分"。</b>阅卷是<b>按步骤给分</b>的。所以：</p>
+<ul>
+<li><b>会做的题写完整：</b>每一步都要有依据（"由罗尔定理…""因为 $f$ 在 $[a,b]$ 连续…"），不要跳步。跳步在阅卷时会被视为"结论无依据"而扣分。</li>
+<li><b>不会的题也要写：</b>写出已知条件、写出要求的量、写出相关公式，都能拿 1—2 分。<b>空白是零分，写一步就有分。</b></li>
+<li><b>压轴题先做第（1）问：</b>12 分题的第（1）问通常 4—5 分且独立可解。拿下第（1）问再决定是否攻第（2）问。</li>
+<li><b>算出奇怪结果要停一下：</b>概率大于 1、面积为负、秩超过阶数——这些都是"前面某步错了"的信号。此时回头检查比继续往下算更划算。</li>
+</ul>
+
+<h3>8.2　三轮复习分别怎么用这份总纲</h3>
+
+<table>
+<tr><th style="width:12%">轮次</th><th style="width:22%">用哪几章</th><th>怎么用</th></tr>
+<tr><td><b>第一轮<br>（覆盖）</b></td><td>第二、三、四章的全部考点表</td><td>逐条读"命题落点"列，<b>不看"要求"列</b>（第一轮不需要区分等级，只需要知道有哪些东西）。
+每读完一章，合上文档，自己复述这一章的考点清单。<b>复述不出来的，就是没读进去。</b></td></tr>
+<tr><td><b>第二轮<br>（取舍）</b></td><td>第六章（频率矩阵）＋ 第五章（数一专属）</td><td>用四档优先级重排自己的复习计划。<b>这一轮的核心动作是"删"</b>——把 P3 的内容从计划里划掉，
+把时间腾给 P0。<b>不做取舍的第二轮等于把第一轮重做一遍。</b></td></tr>
+<tr><td><b>第三轮<br>（查漏）</b></td><td>第七章（30 条陷阱）＋ 第六章 6.2（18 个必考动作）</td><td>做整套卷 → 把每个错题归到 30 条里的某一条 → 统计哪几条被踩得最多 →
+只针对那几条回看对应章节。<b>这一轮不再追求"全面"，只追求"补洞"。</b></td></tr>
+</table>
+
+<h3>8.3　考点覆盖度自测表（考前一周用）</h3>
+
+<p>下面每一行代表一个必须能独立完成的动作。<b>请诚实打勾——一个勾不上的，就是一个可能的 10 分洞口。</b>
+不必全部打勾才算准备好，但如果某一科目里超过 3 个打不上勾，那一科需要回炉。</p>
+
+<table class="sm-t">
+<tr><th style="width:5%">✓</th><th style="width:31%">高等数学</th><th style="width:5%">✓</th><th style="width:30%">线性代数</th><th style="width:5%">✓</th><th>概率统计</th></tr>
+<tr><td></td><td>极限的各种类型都能在 3 分钟内算完</td><td></td><td>行列式能化三角并准确算值</td><td></td><td>能写出八个常见分布的名称与参数</td></tr>
+<tr><td></td><td>能默写罗尔/拉格朗日的三个条件</td><td></td><td>能求逆、求伴随、求秩（初等变换）</td><td></td><td>能由 $f(x,y)$ 求 $f_X,f_Y$ 并判独立</td></tr>
+<tr><td></td><td>不定积分四种基本方法能随时调用</td><td></td><td>能讨论含参方程组的解的情况</td><td></td><td>能默写期望方差表</td></tr>
+<tr><td></td><td>反常积分能判敛并分瑕点</td><td></td><td>能求特征值、特征向量并判可对角化</td><td></td><td>能算协方差与相关系数</td></tr>
+<tr><td></td><td>二重积分定限不错（含极坐标）</td><td></td><td>能对实对称矩阵做正交对角化</td><td></td><td>能默写四大抽样分布定理</td></tr>
+<tr><td></td><td>三重积分三种坐标能选对</td><td></td><td>能用正交变换化二次型为标准形</td><td></td><td>能写极大似然估计的完整四步</td></tr>
+<tr><td></td><td>曲线积分能判"用格林还是换路径"</td><td></td><td>能判断正定性（顺序主子式）</td><td></td><td>能写区间估计的四个公式</td></tr>
+<tr><td></td><td>曲面积分能判"用高斯还是补面"</td><td></td><td>能求向量组的秩与极大无关组</td><td></td><td>能写假设检验的五步流程</td></tr>
+<tr><td></td><td>幂级数能在 10 分钟内求和函数</td><td></td><td>能区分相似与合同</td><td></td><td>能判两类错误</td></tr>
+<tr><td></td><td>微分方程能按三问定类型</td><td></td><td>能默写可逆的等价链</td><td></td><td>能用切比雪夫不等式估界</td></tr>
+</table>
+
+<h3>8.4　最后一句</h3>
+
+<p>这份总纲把数学一的考点压成了一张表、一个优先级、一份陷阱清单。但<b>它不能替你做题</b>。</p>
+
+<p>数学有一个不太讲道理的地方：<b>看懂一个考点，和能在考场上 180 分钟内做对它，中间隔着一整个练习量。</b>
+总纲能缩短你"找方向"的时间，但"手熟"这一段路没有人能替你走。</p>
+
+<p>所以如果只带走一句话，我建议是这个：</p>
+
+<div class="box" style="border-width:1.2px;border-color:#1e5aa8">
+<b style="color:#12355b">先按第六章的四档优先级删掉一半内容，再把留下的那一半练到"不用想"。</b><br>
+大多数人的失败不是"学得太少"，而是"什么都学了一点，但没有任何一块到达条件反射的程度"——
+于是考场上每一题都要现场重新想一遍，180 分钟根本不够用。<br>
+<b>深度优先于广度，这在数学上比在任何科目上都成立。</b>
+</div>
+
+<p class="small" style="margin-top:14px">本总纲依据现行《全国硕士研究生招生考试数学考试大纲（数学一）》的结构与要求用词编写，
+考点分级与命题落点基于历年真题的分布规律。频率标记是统计性描述，不构成对具体年份的预测。
+书中未列入大纲之外的扩展工具（如 Γ 函数、双曲函数、Raabe 判别法、Wallis 公式等），
+——<b>用超纲工具得到的解答在阅卷中可能不予认可，请务必用大纲内的方法作答。</b></p>
+
+</body>
+</html>

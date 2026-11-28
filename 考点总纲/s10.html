@@ -1,0 +1,78 @@
+<h3 class="k1">第 8 章　常微分方程</h3>
+
+<p class="small">本章分值约 10—12 分，通常是一个填空 + 解答题的一个小问。<b>这是全书"套路化程度最高"的一章</b>——
+每一种方程都有固定解法，认对类型就等于做对一半。所以本章的核心能力是<b>识别类型</b>，不是计算。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">8.1</td><td class="kp">基本概念</td><td class="req">了解</td><td class="frq"><span class="star">★★</span></td>
+<td>阶＝最高阶导数的阶数；通解含<b>独立</b>任意常数个数＝阶数；特解由初始条件确定。<br>
+<b>陷阱：</b>"通解"必须包含全部解（如 $y'=0$ 的通解 $y=C$，不缺解）；奇解（如 $y'=\sqrt{y}$ 的 $y=0$）不包含在通解中。</td></tr>
+
+<tr><td class="num">8.2</td><td class="kp">可分离变量方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>形如 $\frac{dy}{dx}=f(x)g(y)$：分离为 $\frac{dy}{g(y)}=f(x)dx$ 再两边积分。<br>
+<b>陷阱：</b>分离时除以 $g(y)$ 会<b>丢掉 $g(y)=0$ 的解</b>，必须单独检查并补回。</td></tr>
+
+<tr><td class="num">8.3</td><td class="kp">齐次方程</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>形如 $\frac{dy}{dx}=\varphi\!\left(\frac yx\right)$：令 $u=\frac yx$，则 $y=ux$，$y'=u+xu'$，化为可分离方程。<br>
+<b>识别信号：</b>分子分母同为 $x,y$ 的同次齐次函数。</td></tr>
+
+<tr><td class="num">8.4</td><td class="kp">一阶线性微分方程</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>标准形 $y'+P(x)y=Q(x)$，通解公式：
+$$y=e^{-\int P(x)dx}\left[\int Q(x)e^{\int P(x)dx}dx+C\right]$$
+<b>这是本章唯一必须背的公式，也是最常考的一格。</b><br>
+<b>陷阱：</b>用前必须先化为标准形（把 $y'$ 的系数化为 1），否则 $P,Q$ 取错。</td></tr>
+
+<tr><td class="num">8.5</td><td class="kp">伯努利方程</td><td class="req">了解·会解</td><td class="frq"><span class="star">★★</span></td>
+<td>形如 $y'+P(x)y=Q(x)y^n$（$n\neq0,1$）：令 $z=y^{1-n}$，化为关于 $z$ 的一阶线性方程。<br>
+<b>注意：</b>$n&gt;0$ 时 $y=0$ 也是解。</td></tr>
+
+<tr><td class="num">8.6</td><td class="kp">全微分方程</td><td class="req">了解·会解</td><td class="frq"><span class="star">★★★</span></td>
+<td>$Pdx+Qdy=0$ 且 $\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}$，则存在 $u(x,y)$ 使 $du=Pdx+Qdy$，通解为 $u=C$。<br>
+（求 $u$ 的方法与第 6.13 条"全微分求积"完全一致，可交叉复习。）
+不满足条件时可找积分因子（如 $\frac{1}{x^2}$、$\frac{1}{y^2}$）——但这属于技巧，不必重点投入。</td></tr>
+
+<tr><td class="num">8.7</td><td class="kp">可降阶的高阶方程</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>三种固定形态：<br>
+<b>①</b> $y^{(n)}=f(x)$：直接连积 $n$ 次。<br>
+<b>②</b> $y''=f(x,y')$（<b>缺 $y$</b>）：令 $p=y'$，则 $y''=p'$，降为一阶。<br>
+<b>③</b> $y''=f(y,y')$（<b>缺 $x$</b>）：令 $p=y'$，则 $y''=p\frac{dp}{dy}$，以降 $y$ 为自变量。<br>
+<b>识别口诀：</b>"<b>缺谁，就以谁为自变量换元</b>"——这是判断用 ② 还是 ③ 的唯一依据。</td></tr>
+
+<tr><td class="num">8.8</td><td class="kp">线性方程解的结构</td><td class="req">理解</td><td class="frq"><span class="star">★★★★</span></td>
+<td><b>齐次：</b>解的任意线性组合仍是解（解空间是线性空间）。<br>
+<b>非齐次：</b>通解 ＝ 齐次通解 ＋ 非齐次一个特解。<br>
+<b>叠加原理：</b>若 $y_1,y_2$ 分别是右端为 $f_1,f_2$ 的方程的解，则 $y_1+y_2$ 是右端为 $f_1+f_2$ 的方程的解。<br>
+<b>常考：</b>给出三个特解，问通解形式——先取两两之差得齐次解，验证线性无关，再拼。</td></tr>
+
+<tr><td class="num">8.9</td><td class="kp">二阶常系数齐次线性</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$y''+py'+qy=0$，特征方程 $r^2+pr+q=0$，判别式 $\Delta=p^2-4q$：<br>
+<b>$\Delta&gt;0$：</b>$y=C_1e^{r_1x}+C_2e^{r_2x}$；<br>
+<b>$\Delta=0$：</b>$y=(C_1+C_2x)e^{rx}$（<b>多乘一个 $x$</b>）；<br>
+<b>$\Delta&lt;0$：</b>$y=e^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)$，$\alpha=-\frac p2,\ \beta=\frac{\sqrt{4q-p^2}}{2}$。<br>
+<b>高阶同理：</b>每个单实根给一项 $e^{rx}$，$k$ 重根给 $(C_1+C_2x+\cdots+C_kx^{k-1})e^{rx}$，一对共轭复根给两项。</td></tr>
+
+<tr><td class="num">8.10</td><td class="kp">二阶常系数非齐次（待定系数法）</td><td class="req">会</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>型一：</b>$f(x)=P_m(x)e^{\lambda x}$ → 设 $y^*=x^kQ_m(x)e^{\lambda x}$，其中 <b>$k$ ＝ $\lambda$ 作为特征根的重数（0 或 1，重根则 2）</b>。<br>
+<b>型二：</b>$f(x)=e^{\alpha x}\big[P_l(x)\cos\beta x+P_n(x)\sin\beta x\big]$ → 设
+$y^*=x^ke^{\alpha x}\big[R_m^{(1)}\cos\beta x+R_m^{(2)}\sin\beta x\big]$，$m=\max(l,n)$，$k$ 视 $\alpha\pm\beta i$ 是否为特征根取 0 或 1。<br>
+<b>陷阱：</b>①$k$ 取错是最常见的错误——务必先解特征方程比对；②型二中 $R^{(1)},R^{(2)}$ 都要写全（哪怕 $f$ 只含 $\cos$），否则待定系数会缺项。</td></tr>
+
+<tr><td class="num">8.11</td><td class="kp">欧拉方程</td><td class="req">会</td><td class="frq"><span class="star">★★</span></td>
+<td>形如 $x^2y''+pxy'+qy=f(x)$：令 $x=e^t$（$t=\ln x$），则 $xy'=\frac{dy}{dt}$，$x^2y''=\frac{d^2y}{dt^2}-\frac{dy}{dt}$，化为常系数。<br>
+<b>陷阱：</b>换元后别忘了把 $f(x)$ 中的 $x$ 也换成 $e^t$。</td></tr>
+
+<tr><td class="num">8.12</td><td class="kp">微分方程的应用</td><td class="req">会</td><td class="frq"><span class="star">★★★</span></td>
+<td>两类：<b>几何应用</b>（由切线、法线、曲率、面积等条件列方程）；<b>物理应用</b>（变化率正比、牛顿冷却、混合问题、抛体加阻力）。<br>
+<b>通用步骤：</b>设未知函数 → 用"变化率＝导数"翻译题设 → 定初始条件 → 解 → 用实际意义取舍。<br>
+<b>陷阱：</b>初始条件必须从题面明确给出，不能自行假设。</td></tr>
+</table>
+
+<div class="tip">
+<b>本章的识别流程图（做题时按顺序问自己三句）：</b><br>
+<b>①</b> 是一阶吗？能不能分离变量？→ 不能则看是否齐次（$\varphi(y/x)$）、是否线性（$y'+Py=Q$）、是否伯努利（$y^n$）。<br>
+<b>②</b> 是二阶可降阶吗？缺 $y$ 还是缺 $x$？→ 缺 $y$ 令 $p=y'$（$y''=p'$）；缺 $x$ 令 $p=y'$（$y''=p\frac{dp}{dy}$）。<br>
+<b>③</b> 是常系数线性吗？→ 先解特征方程，再按右端类型设特解，注意 $k$ 的取值。<br>
+这三问覆盖了考纲内所有方程类型。<b>把这三问背下来，比记住十个公式有用。</b>
+</div>

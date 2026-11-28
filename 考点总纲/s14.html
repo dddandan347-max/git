@@ -1,0 +1,67 @@
+<h2 class="pb">四、概率论与数理统计（约 20%，32 分）</h2>
+
+<p class="legend">共 8 章，前 5 章是概率、后 3 章是统计。<b>概率的特点是"模型化"</b>——
+所有题目都能归到有限的几个标准模型（古典概型、全概率、二维联合分布、正态抽样）。
+识别出模型，剩下的就是套流程。这一点与线代相似，比高数"友好"。</p>
+
+<div class="box">
+<b>概率的"最短路径"结构（先看这张图，再看各章细节）：</b><br>
+<b>概率（随机事件）</b> → 用<b>全概率/贝叶斯</b>算事件的概率；<br>
+<b>随机变量</b> → 用<b>分布函数 $F(x)$ 或密度 $f(x)$</b> 描述，概率＝积分；<br>
+<b>多维随机变量</b> → 用<b>联合分布</b>描述，独立性＝联合＝边缘之积；<br>
+<b>数字特征</b> → 用<b>期望与方差</b>概括分布（不必知道分布本身）；<br>
+<b>大数定律与中心极限定理</b> → 说明"大量独立试验之和"的近似行为；<br>
+<b>统计</b> → 从样本反推总体：<b>抽样分布</b>（$\chi^2,t,F$）→ <b>点估计</b>（矩估计、极大似然）→ <b>区间估计</b> → <b>假设检验</b>。<br>
+统计三章（6—8）本质上是同一条流水线上的三段，<b>不要求全掌握后再做，而应按"抽样分布→极大似然→区间估计"的顺序打通</b>，否则会出现"每一章都会一点，但一道统计大题写不完整"的情况。
+</div>
+
+<h3 class="k3">第 1 章　随机事件与概率</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">1.1</td><td class="kp">样本空间与事件的关系运算</td><td class="req">了解·掌握</td><td class="frq"><span class="star">★★★</span></td>
+<td>事件的并、交、差、对立、互斥；<b>德摩根律</b> $\overline{A\cup B}=\bar A\cap\bar B$。<br>
+<b>互斥 vs 对立（必考辨析）：</b>互斥是 $AB=\varnothing$；对立是 $AB=\varnothing$ 且 $A\cup B=\Omega$。<b>对立必互斥，互斥未必对立。</b></td></tr>
+
+<tr><td class="num">1.2</td><td class="kp">概率的定义与性质</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>非负性、规范性 $P(\Omega)=1$、可列可加性。<br>
+<b>常用公式：</b>$P(\bar A)=1-P(A)$；$P(A-B)=P(A)-P(AB)$；$P(A\cup B)=P(A)+P(B)-P(AB)$。<br>
+<b>陷阱：</b>$P(A)=0$ <b>不一定</b>推出 $A=\varnothing$（连续型随机变量取单点的概率为 0）；$P(A)=1$ 也不一定 $A=\Omega$。</td></tr>
+
+<tr><td class="num">1.3</td><td class="kp">古典概型与几何概型</td><td class="req">会</td><td class="frq"><span class="star">★★★★</span></td>
+<td>古典：$P=\frac{\text{有利基本事件数}}{\text{总基本事件数}}$，靠<b>排列组合</b>计数（分组、分配、相邻/不相邻问题）。<br>
+几何：$P=\frac{\text{有利区域测度}}{\text{总测度}}$（长度、面积、体积之比），关键是<b>把条件翻译成不等式并画图</b>。<br>
+<b>陷阱：</b>古典概型必须"有限、等可能"，题目给的样本点若不等可能就不能直接数。</td></tr>
+
+<tr><td class="num">1.4</td><td class="kp">条件概率</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$P(A\mid B)=\dfrac{P(AB)}{P(B)}$（$P(B)&gt;0$）。<br>
+<b>理解要点：</b>条件概率是把样本空间"缩小"到 $B$ 后重新分配概率，不是简单的除法技巧。</td></tr>
+
+<tr><td class="num">1.5</td><td class="kp">乘法公式与独立性</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$P(AB)=P(A)P(B\mid A)$。<br>
+<b>独立定义：</b>$P(AB)=P(A)P(B)$。<b>等价条件：</b>$P(A\mid B)=P(A)$（$P(B)&gt;0$）。<br>
+<b>三事件相互独立需四个式子同时成立</b>（两两独立＋$P(ABC)=P(A)P(B)P(C)$）——<b>"两两独立"推不出"相互独立"</b>，这是选择题的经典陷阱。<br>
+<b>常用结论：</b>若 $A,B$ 独立，则 $A$ 与 $\bar B$、$\bar A$ 与 $B$、$\bar A$ 与 $\bar B$ 也都独立。</td></tr>
+
+<tr><td class="num">1.6</td><td class="kp">全概率公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>若 $B_1,\dots,B_n$ 为完备事件组：$P(A)=\sum\limits_{i=1}^{n}P(B_i)P(A\mid B_i)$。<br>
+<b>识别信号：</b>题目出现"分几批/几个工厂/几种原因/两个阶段"，且要求"最终事件"的概率。<br>
+<b>解题模板：</b>设"原因"为 $B_i$ → 写 $P(B_i)$ → 写 $P(A\mid B_i)$ → 求和。</td></tr>
+
+<tr><td class="num">1.7</td><td class="kp">贝叶斯公式</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$P(B_i\mid A)=\dfrac{P(B_i)P(A\mid B_i)}{\sum_j P(B_j)P(A\mid B_j)}$。<br>
+<b>与全概率的分工：</b>全概率是"由因求果"（已知各原因，求结果概率）；贝叶斯是"由果溯因"（已知结果发生，反推某原因的概率）。<br>
+<b>做题判断：</b>看问题是"求 $P(A)$"还是"求 $P(B_i\mid A)$"——<b>这一步判断错，公式必用错。</b></td></tr>
+
+<tr><td class="num">1.8</td><td class="kp">独立重复试验（伯努利概型）</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$n$ 重伯努利试验中恰好成功 $k$ 次的概率：$P_n(k)=C_n^kp^k(1-p)^{n-k}$。<br>
+<b>常考：</b>"至少成功一次"＝ $1-(1-p)^n$（用对立事件算，不要逐项加）。</td></tr>
+</table>
+
+<div class="warn">
+<b>本章最容易失分的三处：</b><br>
+① <b>互斥与对立混淆</b>（互斥不含"覆盖全集"）；<br>
+② <b>两两独立误当相互独立</b>（三事件必须四个等式全成立）；<br>
+③ <b>全概率与贝叶斯用反</b>（看问题要的是"结果概率"还是"原因概率"）。
+</div>

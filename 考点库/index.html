@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>考研数学（一）考点库</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234ec9a5'/><text x='16' y='23' font-size='19' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23081110'>∫</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$']],
+      displayMath: [['$$', '$$']],
+      processEscapes: true,
+      packages: { '[+]': ['ams', 'noerrors', 'noundefined'] }
+    },
+    svg: { fontCache: 'local', scale: 1.03 },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+      ignoreHtmlClass: 'no-mathjax'
+    },
+    startup: { typeset: false }
+  };
+</script>
+<script src="assets/tex-svg-full.js"></script>
+</head>
+<body>
+<div class="app">
+
+  <header class="header">
+    <button class="icon-btn" id="btn-menu" style="display:none" title="目录">☰</button>
+    <div class="brand">
+      <span class="logo">∫</span>
+      <span>考点库<small>数学一</small></span>
+    </div>
+    <button class="search-trigger" id="search-trigger">
+      <span>搜索考点、题型、公式…</span>
+      <kbd>Ctrl K</kbd>
+    </button>
+    <div class="spacer"></div>
+    <nav class="viewtabs">
+      <button data-view="kb" class="on">考点库</button>
+      <button data-view="wb">错题本</button>
+      <button data-view="rv">复习</button>
+    </nav>
+    <button class="icon-btn" id="btn-theme" title="切换主题">☀</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-hd">
+        <span>目录</span>
+        <span class="counts" id="tree-counts"></span>
+      </div>
+      <div class="tree" id="tree"></div>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="empty"><div class="big">∫</div>正在载入考点库…</div>
+    </main>
+  </div>
+</div>
+
+<div class="mask" id="cmdk">
+  <div class="cmdk">
+    <input id="cmdk-input" placeholder="输入关键词：洛必达、变限积分、1-cos、泰勒、格林公式…" autocomplete="off">
+    <div class="cmdk-res" id="cmdk-res"></div>
+    <div class="cmdk-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+      <span><kbd>Enter</kbd> 打开</span>
+      <span><kbd>Esc</kbd> 关闭</span>
+      <span style="margin-left:auto">支持多关键词，空格分隔</span>
+    </div>
+  </div>
+</div>
+
+<div class="mask" id="modal"></div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/core.js"></script>
+<script src="data/meta.js"></script>
+<script src="data/gs-01.js"></script>
+<script src="data/zy-meta.js"></script>
+<script src="data/zy-gs18.js"></script>
+<script src="data/zy-gs18b.js"></script>
+<script src="data/zy-gs18c.js"></script>
+<script src="data/zy-gs18d.js"></script>
+<script src="data/zy-gs18e.js"></script>
+<script src="data/zy-gs18f.js"></script>
+<script src="data/zy-gs18g.js"></script>
+<script src="data/zy-xd9a.js"></script>
+<script src="data/zy-xd9b.js"></script>
+<script src="data/zy-xd9c.js"></script>
+<script src="data/zy-gl9a.js"></script>
+<script src="data/zy-gl9b.js"></script>
+<script src="data/zy-gl9c.js"></script>
+<script src="data/zy-daxuea.js"></script>
+<script src="data/zy-daxueb.js"></script>
+<script src="data/zy-daxuec.js"></script>
+<script src="data/zy-daxued.js"></script>
+<script src="data/zy-daxuee.js"></script>
+<script src="data/zy-daxuef.js"></script>
+<script src="data/zy-daxueg.js"></script>
+<script src="data/zy-daxueh.js"></script>
+<script src="data/zy-daxuei.js"></script>
+<script src="data/zy-daxuej.js"></script>
+<script src="data/prob-daxue13.js"></script>
+<script src="assets/zy.js"></script>
+<script src="assets/prob.js"></script>
+<script src="assets/wrongbook.js"></script>
+<script src="assets/ui.js"></script>
+<script>
+  // 窄屏显示菜单按钮
+  if (window.innerWidth <= 900) document.getElementById('btn-menu').style.display = 'grid';
+</script>
+</body>
+</html>

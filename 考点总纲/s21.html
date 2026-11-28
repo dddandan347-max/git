@@ -1,0 +1,87 @@
+<h2 class="pb">七、易错陷阱总清单</h2>
+
+<p>这一章是全篇<b>最该反复看的部分</b>。理由很简单：数学失分不是随机分布的，它高度集中在几十个固定模式上。
+下面 30 条几乎覆盖了"会做但做错"的全部情形——注意，它们<b>都不是"不会"</b>，而是"知道却在某一步翻车"。</p>
+
+<h3>7.1　高等数学（12 条）</h3>
+
+<table class="sm-t">
+<tr><th style="width:4%">#</th><th style="width:33%">错误做法（常见）</th><th>正确做法</th></tr>
+<tr><td class="num">1</td><td>在加减项中直接用等价无穷小替换</td><td>替换只用于<b>乘除因子</b>；加减型必须通分、提公因子或用泰勒展开到足够阶</td></tr>
+<tr><td class="num">2</td><td>参数方程求二阶导时直接对 $y'/x'$ 再求导</td><td>必须<b>先对 $t$ 求导，再除以 $x'(t)$</b>：$\frac{d^2y}{dx^2}=\frac{(y'/x')'_t}{x'(t)}$</td></tr>
+<tr><td class="num">3</td><td>由"函数连续"推出"函数可导"</td><td>方向反了：<b>可导 $\Rightarrow$ 连续</b>，反之不成立（$|x|$ 在 0 处）</td></tr>
+<tr><td class="num">4</td><td>$\int\frac{dx}{x}$ 写成 $\ln x+C$</td><td>必须是 $\ln|x|+C$，绝对值不能省</td></tr>
+<tr><td class="num">5</td><td>变限积分求导时漏掉上限的导数，或对"被积函数含 $x$"直接求导</td><td>$\frac{d}{dx}\int_a^{\varphi(x)}f(t)dt=f[\varphi(x)]\varphi'(x)$；被积函数含 $x$ 时先换元或提出</td></tr>
+<tr><td class="num">6</td><td>含瑕点的区间上直接用牛顿–莱布尼茨公式</td><td>先判敛、再拆段，每段单独算（如 $\int_{-1}^1\frac{dx}{x^2}$ 发散，不是 $-2$）</td></tr>
+<tr><td class="num">7</td><td>极坐标二重积分漏写雅可比因子 $r$</td><td>$d\sigma=r\,dr\,d\theta$；三重积分球坐标漏 $\rho^2\sin\varphi$（更常见）</td></tr>
+<tr><td class="num">8</td><td>用对称性简化积分前没验证区域是否对称</td><td>区域不对称时对称性<b>完全不成立</b>，套用必错</td></tr>
+<tr><td class="num">9</td><td>曲线积分与路径无关时忽略"单连通"前提</td><td>环域上即使 $P_y=Q_x$ 也可能绕奇点积分不为零，必须挖洞</td></tr>
+<tr><td class="num">10</td><td>第二类曲面积分三个分量都投影到 $xOy$ 面</td><td>$dydz$ 投 $yOz$、$dzdx$ 投 $zOx$、$dxdy$ 投 $xOy$；符号"上正下负、前正后负、右正左负"</td></tr>
+<tr><td class="num">11</td><td>方向导数用未单位化的方向向量代入</td><td>必须先用 $\vec e_l=\frac{\vec l}{|\vec l|}$ 单位化，否则结果放大 $|\vec l|$ 倍</td></tr>
+<tr><td class="num">12</td><td>幂级数只写收敛区间 $(x_0-R,x_0+R)$，不检验端点</td><td>端点必须单独代入判敛散，<b>收敛域可能包含端点</b></td></tr>
+</table>
+
+<h3>7.2　线性代数（9 条）</h3>
+
+<table class="sm-t">
+<tr><th style="width:4%">#</th><th style="width:33%">错误做法（常见）</th><th>正确做法</th></tr>
+<tr><td class="num">13</td><td>$|kA|=k|A|$</td><td>$|kA|=k^n|A|$（$n$ 为阶数）——这是最高频的符号错误之一</td></tr>
+<tr><td class="num">14</td><td>$|A+B|=|A|+|B|$</td><td>行列式对加法<b>不线性</b>，一般无法拆开；只能整体算或找关系</td></tr>
+<tr><td class="num">15</td><td>$(AB)^{-1}=A^{-1}B^{-1}$</td><td>必须是 $(AB)^{-1}=B^{-1}A^{-1}$（<b>顺序反转</b>）</td></tr>
+<tr><td class="num">16</td><td>$r(A)=n-1$ 时认为 $r(A^*)=n-1$</td><td>$r(A)=n-1$ 时 <b>$r(A^*)=1$</b>（$r(A)&lt;n-1$ 时为 0）</td></tr>
+<tr><td class="num">17</td><td>用 $AB=0$ 推出 $A=0$ 或 $B=0$</td><td>矩阵无零因子性质，$AB=0$ 只能推出 $r(A)+r(B)\le n$</td></tr>
+<tr><td class="num">18</td><td>判断相似时只看"特征值相同"</td><td>特征值相同只是必要条件；<b>还需都能对角化</b>（或直接找 $P$ 验证）</td></tr>
+<tr><td class="num">19</td><td>把"相似"与"合同"混为一谈</td><td>相似保特征值（$P^{-1}AP$）；合同保惯性指数（$C^TAC$）；<b>仅实对称下二者等价</b></td></tr>
+<tr><td class="num">20</td><td>求极大无关组时把行变换后的阶梯形向量直接当答案</td><td>必须回到<b>原向量</b>——行变换改变的是坐标，不是向量本身</td></tr>
+<tr><td class="num">21</td><td>基础解系个数写成 $r(A)$ 或 $n$</td><td>个数是 <b>$n-r(A)$</b>（$n$ 为未知数个数）</td></tr>
+</table>
+
+<h3>7.3　概率论与数理统计（9 条）</h3>
+
+<table class="sm-t">
+<tr><th style="width:4%">#</th><th style="width:33%">错误做法（常见）</th><th>正确做法</th></tr>
+<tr><td class="num">22</td><td>把"两两独立"当作"相互独立"</td><td>三事件相互独立需<b>四个等式</b>全成立（两两＋三重）</td></tr>
+<tr><td class="num">23</td><td>把"互斥"与"对立"混用</td><td>互斥：$AB=\varnothing$；对立：还要 $A\cup B=\Omega$。<b>对立必互斥，反之不然</b></td></tr>
+<tr><td class="num">24</td><td>认为 $P(A)=0$ 则 $A$ 是不可能事件</td><td>连续型随机变量取单点的概率为 0，但事件可能发生</td></tr>
+<tr><td class="num">25</td><td>$P(a&lt;X\le b)=F(b)-F(a)$ 套用到离散型的端点情形</td><td>含端点时：$P(a\le X\le b)=F(b)-F(a^-)$；连续型才可忽略端点</td></tr>
+<tr><td class="num">26</td><td>把密度函数值 $f(x)$ 当概率</td><td>$f(x)$ 可以大于 1；概率须<b>积分</b>得到</td></tr>
+<tr><td class="num">27</td><td>$D(X-Y)=D(X)-D(Y)$</td><td>$D(X\pm Y)=D(X)+D(Y)\pm2\mathrm{Cov}$，独立时<b>都是加号</b>（方差无方向）</td></tr>
+<tr><td class="num">28</td><td>由"不相关"推出"独立"</td><td>只有<b>二维正态</b>下二者等价；一般情形不相关 $\not\Rightarrow$ 独立</td></tr>
+<tr><td class="num">29</td><td>求 $S^2$ 时用 $\frac1n\sum(X_i-\bar X)^2$ 并认为无偏</td><td>无偏的是 $\frac{1}{n-1}$ 版本；$\frac1n$ 版本有偏</td></tr>
+<tr><td class="num">30</td><td>极大似然只讨论"导数为零"的情形</td><td>若 $\ln L$ 关于参数单调，<b>解在参数取值范围的端点</b>（如 $U(0,\theta)$ 的 $\hat\theta=\max X_i$）</td></tr>
+</table>
+
+<div class="warn">
+<b>关于这份清单的使用方式：</b>不要一次读完。每次做完一套卷，<b>把错题归到这 30 条里的某一条</b>，
+然后在对应条目旁边记一笔（第几次踩）。三套卷之后你会看到两三条形迹最密——<b>那几条才是你真正的薄弱点</b>，
+而不是你以为的"某个章节没学好"。<br>
+这也是我建议的复盘方式：<b>按错误类型归类，而不是按题目归类。</b>
+</div>
+
+<h3>7.4　错题归因记录表（建议复印使用）</h3>
+
+<p>下面这张表是上面那套方法的落地工具。<b>每做完一套卷，只填一行</b>——只需 3 分钟，但三套之后它给出的信息
+比任何"复习进度百分比"都准确。</p>
+
+<table class="sm-t">
+<tr><th style="width:9%">卷号/日期</th><th style="width:9%">题号</th><th style="width:8%">分值</th>
+<th style="width:12%">归入条目<br>（1—30）</th><th style="width:26%">具体错在哪一步</th><th style="width:9%">第几次踩</th><th>下次的防空措施</th></tr>
+<tr><td>卷 1 / 　/　</td><td></td><td></td><td>#</td><td style="color:#aaa">例：把参数方程二阶导直接对 $y'/x'$ 求导，忘了再除 $x'(t)$</td><td class="num">1</td><td style="color:#aaa">例：写二阶导前先在草稿上标"÷x'(t)"</td></tr>
+<tr><td>卷 1 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 2 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 2 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 3 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 3 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 4 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+<tr><td>卷 4 / 　/　</td><td></td><td></td><td>#</td><td></td><td class="num"></td><td></td></tr>
+</table>
+
+<p><b>怎么读这张表：</b>看"第几次踩"这一列。<b>同一个条目出现 2 次以上，就不再是"粗心"，而是"认知缺口"</b>——
+它说明你脑中的那个规则是错的或缺失的，必须回去重学，而不是"下次注意点"。<br>
+真正的粗心很少重复；<b>反复出现的"粗心"，基本都是没学透。</b></p>
+
+<div class="tip">
+<b>判断标准（避免自我安慰）：</b>如果同一类错在三次不同卷子里出现，那么它在考场上出现的概率接近 100%，
+且<b>你一定会在那道题上丢分</b>。这一类必须回到对应章节重做 10 道同类题，直到连续 8 道不出错。<br>
+这比"把整本书再看一遍"要有效得多——因为后者根本不针对你的真实缺口。
+</div>

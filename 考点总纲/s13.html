@@ -1,0 +1,99 @@
+<h3 class="k2">第 5 章　特征值与特征向量</h3>
+
+<p class="small">本章与第 6 章合计是线代解答题的<b>第二个必考位</b>。两章本质上是同一件事的两种语言：
+特征值问题是"把矩阵化简到对角形"，二次型是"用这套工具把曲面方程化简"。</p>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">5.1</td><td class="kp">定义与求法</td><td class="req">理解·会求</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$A\alpha=\lambda\alpha$（$\alpha\neq0$）。<b>求法：</b>解特征方程 $|A-\lambda E|=0$ 得特征值，再对每个 $\lambda$ 解 $(A-\lambda E)x=0$ 得特征向量。<br>
+<b>陷阱：</b>特征向量不能是零向量；同一特征值的特征向量任意非零线性组合仍是特征向量，但<b>不同特征值的特征向量之和不是特征向量</b>。</td></tr>
+
+<tr><td class="num">5.2</td><td class="kp">特征值的性质</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>必背三条：</b>①$\sum\lambda_i=\mathrm{tr}(A)=\sum a_{ii}$（迹）；②$\prod\lambda_i=|A|$；③不同特征值对应的特征向量<b>线性无关</b>。<br>
+<b>矩阵函数的特征值（高频）：</b>若 $\lambda$ 是 $A$ 的特征值，则<br>
+　$A^k\to\lambda^k$；$A^{-1}\to\frac1\lambda$；$A^*\to\frac{|A|}{\lambda}$；$f(A)\to f(\lambda)$；$A^T$ 与 $A$ 同特征值。<br>
+<b>陷阱：</b>特征值相同<b>不代表</b>矩阵相似；但若都可对角化且特征值相同，则相似。</td></tr>
+
+<tr><td class="num">5.3</td><td class="kp">相似矩阵</td><td class="req">理解</td><td class="frq"><span class="star">★★★★★</span></td>
+<td>$A\sim B$ 定义：存在可逆 $P$ 使 $P^{-1}AP=B$。<br>
+<b>相似不变量（必背）：</b>特征多项式、特征值、迹、行列式、秩（这些相同是"必要条件"）。<br>
+<b>陷阱：</b>这些量相同<b>不能</b>推出相似——判断相似的唯一可靠方法是"看是否都能对角化且特征值相同"。</td></tr>
+
+<tr><td class="num">5.4</td><td class="kp">可相似对角化的条件</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>充要条件：</b>$A$ 有 $n$ 个线性无关的特征向量。<br>
+<b>等价表述（最实用）：</b>对每个特征值，<b>几何重数 ＝ 代数重数</b>，即 $n-r(A-\lambda_iE)=m_i$（$m_i$ 为 $\lambda_i$ 的重数）。<br>
+<b>两个充分条件：</b>①$n$ 个特征值互不相同（必可对角化）；②$A$ 是实对称矩阵（必可正交对角化）。<br>
+<b>陷阱：</b>"有 $n$ 个特征值"不等于"可对角化"（重根情形需单独验）；"可对角化"也不要求特征值互异。</td></tr>
+
+<tr><td class="num">5.5</td><td class="kp">实对称矩阵</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>三条性质（每年必用）：</b><br>
+① 特征值<b>全为实数</b>；<br>
+② 不同特征值对应的特征向量<b>必正交</b>（不只是线性无关）；<br>
+③ 必存在<b>正交矩阵</b> $Q$ 使 $Q^{-1}AQ=Q^TAQ=\Lambda$（对角阵）。<br>
+<b>k 重特征值必有 k 个线性无关的特征向量</b>——这是实对称矩阵独有的、也是它能正交对角化的根本原因。<br>
+<b>操作要点：</b>同一特征值取多个特征向量时，<b>必须自己施密特正交化</b>；不同特征值的不用管（已正交）。</td></tr>
+</table>
+
+<h3 class="k2">第 6 章　二次型</h3>
+
+<table>
+<tr><th class="num">#</th><th class="kp">考点</th><th class="req">要求</th><th class="frq">频率</th><th class="pt">命题落点与关键结论</th></tr>
+
+<tr><td class="num">6.1</td><td class="kp">二次型及其矩阵表示</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$f(x_1,\dots,x_n)=x^TAx$，$A$ 为<b>对称矩阵</b>（$a_{ii}$ 是 $x_i^2$ 的系数，$a_{ij}=a_{ji}$ 是 $x_ix_j$ 系数的<b>一半</b>）。<br>
+<b>陷阱（最高频）：</b>交叉项系数必须除以 2 才写到 $a_{ij}$ 和 $a_{ji}$ 上——写成原系数是本章最常见的错误。</td></tr>
+
+<tr><td class="num">6.2</td><td class="kp">合同变换与合同矩阵</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>$A$ 与 $B$ 合同：存在可逆 $C$ 使 $C^TAC=B$。几何意义：同一二次型在两组基下的矩阵。<br>
+<b>关键区分（必考）：</b><br>
+　<b>相似</b> $P^{-1}AP=B$ —— 保持特征值；<br>
+　<b>合同</b> $C^TAC=B$ —— 保持正负惯性指数（不保持特征值）。<br>
+　实对称矩阵中：<b>相似 ⟺ 合同 ⟺ 特征值相同</b>（这条特殊结论要会区分一般情形）。</td></tr>
+
+<tr><td class="num">6.3</td><td class="kp">惯性定理与规范形</td><td class="req">了解</td><td class="frq"><span class="star">★★★★</span></td>
+<td>任一实二次型经可逆线性变换可化为标准形，且<b>正项个数 $p$（正惯性指数）与负项个数 $q$（负惯性指数）由二次型唯一确定</b>，与变换方式无关。<br>
+规范形：$y_1^2+\cdots+y_p^2-y_{p+1}^2-\cdots-y_{p+q}^2$，秩 $=p+q$。<br>
+<b>惯性指数与特征值的关系：</b>$p$ ＝ 正特征值个数，$q$ ＝ 负特征值个数。所以求惯性指数最省力的方法往往是先算特征值（或看顺序主子式符号）。</td></tr>
+
+<tr><td class="num">6.4</td><td class="kp">化标准形的两种方法</td><td class="req">掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>①正交变换法（首选）：</b>求 $A$ 的特征值 → 求特征向量 → 同特征值的正交化 → 单位化得 $Q$ → $x=Qy$，标准形为 $\lambda_1y_1^2+\cdots+\lambda_ny_n^2$。<br>
+　<b>优点：</b>系数就是特征值，且保持几何形状（旋转不改变形状）。<b>计算量大但流程固定。</b><br>
+<b>②配方法：</b>按 $x_1$ 配方（有平方项时）或先做一次变换制造平方项（无平方项时）。<b>优点快，但不保持正交性</b>，得到的系数不是特征值。<br>
+<b>选择依据：</b>题目要"正交变换"就必须用①；只要求"可逆线性变换"可用②。<b>看错这一点会白写十几分钟。</b></td></tr>
+
+<tr><td class="num">6.5</td><td class="kp">正定二次型与正定矩阵</td><td class="req">理解·掌握</td><td class="frq"><span class="star">★★★★★</span></td>
+<td><b>五个等价判据（必须全套掌握）：</b><br>
+① 对任意 $x\neq0$，$x^TAx&gt;0$；<br>
+② <b>所有特征值 $&gt;0$</b>；<br>
+③ <b>所有顺序主子式 $&gt;0$</b>（西尔维斯特判据，计算最快）；<br>
+④ 正惯性指数 $p=n$；<br>
+⑤ $A$ 与 $E$ 合同（即存在可逆 $C$ 使 $A=C^TC$）。<br>
+<b>两个便宜的检验：</b>正定 $\Rightarrow$ 主对角元全 $&gt;0$；正定 $\Rightarrow |A|&gt;0$。反例可快速否定。<br>
+<b>陷阱：</b>"所有主子式 $&gt;0$"与"所有顺序主子式 $&gt;0$"不同——判正定只需<b>顺序</b>主子式，但看半正定必须看所有主子式。</td></tr>
+</table>
+
+<h4>6.6　二次型与特征值的三种典型考法（解答题框架）</h4>
+
+<p>线代解答题常常不按章节出，而是把第 5、6 章扣在一起。常见三种组合，框架都是固定的：</p>
+
+<table class="sm-t">
+<tr><th style="width:24%">题型</th><th style="width:36%">题目特征</th><th>标准解法</th></tr>
+<tr><td><b>①正定参数题</b></td><td>给出含参数 $t$ 的二次型，问 $t$ 取何值时正定</td>
+<td>写出矩阵 $A$ → 算顺序主子式 $D_1,D_2,D_3$ → 令每个 $&gt;0$ → 取交集。<b>比求特征值快得多。</b></td></tr>
+<tr><td><b>②正交变换题</b></td><td>给出 $f$ 与"经正交变换化为 $\lambda_1y_1^2+\lambda_2y_2^2$"，求参数与变换矩阵</td>
+<td>由标准形系数反推特征值（系数和＝迹，乘积＝行列式）→ 定参数 → 求特征向量 → 同特征值正交化 → 单位化拼 $Q$。<br>
+<b>关键技巧：</b>不必真的算特征多项式，用"$\sum\lambda_i=\mathrm{tr}A$、$\prod\lambda_i=|A|$"反解参数更快。</td></tr>
+<tr><td><b>③矩阵等式题</b></td><td>给出 $A^2=A$、$A^2=E$、$A=\alpha\alpha^T$ 等关系，求特征值或判可对角化</td>
+<td>由等式两边同时作用特征向量：$A^2x=\lambda^2x$，与 $Ax=\lambda x$ 联立得 $\lambda^2=\lambda$（或 $=1$），
+解出 $\lambda$ 的可能取值 → 再判是否可对角化。<b>这类题考的是"特征值的代数来源"，不是计算。</b></td></tr>
+</table>
+
+<div class="warn">
+<b>线代的三个"必须成链"的记忆块：</b><br>
+<b>① 可逆链：</b>可逆 $\iff |A|\neq0$ $\iff r(A)=n$ $\iff$ 列向量组无关 $\iff Ax=0$ 仅零解 $\iff 0$ 非特征值 $\iff$ 与 $E$ 等价。<br>
+<b>② 对角化链：</b>可对角化 $\iff$ 有 $n$ 个无关特征向量 $\iff$ 各特征值几何重数＝代数重数。（实对称必满足）<br>
+<b>③ 相似 vs 合同：</b>相似保特征值；合同保惯性指数；实对称下二者等价。<br>
+把这三块默写出来，线代的选择填空基本就稳了。
+</div>
